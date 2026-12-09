@@ -1,0 +1,19 @@
+include::ROOT:partial$includes.adoc[]
+
+= Code sets
+
+The code sets of xref:terminology:iana-gen.adoc[IANA].
+
+[cols="3,4,1",options="header"]
+|===
+|Code set |Description |Codes
+
+|xref:terminology:iana-code_sets-character_sets-gen.adoc[character_sets]
+|IANA character sets
+|14
+
+|xref:terminology:iana-code_sets-media_types-gen.adoc[media_types]
+|IANA media types
+|112
+
+|===

@@ -1,0 +1,11 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|240
+|已签署
+
+|648
+|已见证
+
+|===

@@ -93,7 +93,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|setting_valid: TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_setting, setting.defining_code.code_string);
+2+a|setting_valid: xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-value_sets-setting-gen.adoc[Value_set_id_setting], setting.defining_code.code_string);
 
 h|
 2+a|participations_validity: ∃ participations ⇒ ¬ participations.is_empty();

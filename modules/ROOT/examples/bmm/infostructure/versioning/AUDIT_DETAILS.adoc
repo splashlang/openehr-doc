@@ -48,7 +48,7 @@ h|
 2+a|system_id_valid: ¬ system_id.is_empty();
 
 h|
-2+a|change_type_valid: TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_audit_change_type, change_type.defining_code.code_string);
+2+a|change_type_valid: xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-value_sets-audit_change_type-gen.adoc[Value_set_id_audit_change_type], change_type.defining_code.code_string);
 
 
 |===

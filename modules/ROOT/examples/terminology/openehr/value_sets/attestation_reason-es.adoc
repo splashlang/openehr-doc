@@ -1,0 +1,11 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|240
+|firmado
+
+|648
+|testigo
+
+|===

@@ -1,0 +1,26 @@
+[cols="2,4,2,1,1,2",options="header"]
+|===
+|Unit |Name |Conversion |Coefficient |Primary |UCUM
+
+|g/cm²·atm·s
+|
+|9.869
+|-5
+|
+|g/cm2.atm.s
+
+|kg/N·s
+|
+|1
+|
+|yes
+|kg/N.s
+
+|lbm/ft²·atm·h
+|
+|1.339
+|-8
+|
+|pass:c[[lb_av\]/[sft_i\].atm.h]
+
+|===

@@ -40,7 +40,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|relationship_valid: TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_subject_relationship, relationship.defining_code.code_string);
+2+a|relationship_valid: xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[Value_set_id_subject_relationship], relationship.defining_code.code_string);
 
 
 |===

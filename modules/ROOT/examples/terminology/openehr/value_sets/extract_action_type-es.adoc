@@ -1,0 +1,14 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|809
+|cancelación
+
+|810
+|reenvío
+
+|811
+|nuevo envío
+
+|===

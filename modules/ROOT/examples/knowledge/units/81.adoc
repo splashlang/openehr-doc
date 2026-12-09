@@ -1,0 +1,12 @@
+[cols="2,4,2,1,1,2",options="header"]
+|===
+|Unit |Name |Conversion |Coefficient |Primary |UCUM
+
+|dioptre
+|Dioptre (lens)
+|1
+|
+|yes
+|pass:c[[diop\]]
+
+|===

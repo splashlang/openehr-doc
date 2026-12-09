@@ -18,7 +18,7 @@ major version).
 
 h|prop +
   
-|*original_language*: xref:representation:builtin_types-gen.adoc#_class_terminology_code[Terminology_code] «iso.iso_639-1»
+|*original_language*: xref:representation:builtin_types-gen.adoc#_class_terminology_code[Terminology_code] «xref:terminology:iso-code_sets-iso_639-1-gen.adoc[iso.iso_639-1]»
 a|Language in which this resource was initially authored. Although there is no language
 primacy of resources overall, the language of original authoring is required to ensure
 natural language translations can preserve quality. Language is relevant in both the
@@ -58,7 +58,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|original_language_valid: TV.code_set(TV.Code_set_id_languages).has_code(original_language.code_string);
+2+a|original_language_valid: xref:representation:definitions-gen.adoc#_class_tv[TV].code_set(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:iso-code_sets-iso_639-1-gen.adoc[Code_set_id_languages]).has_code(original_language.code_string);
 
 h|
 2+a|translations_valid: ∃ translations ⇒ ¬ translations.is_empty() ∧ ¬ translations.has_key(original_language.code_string);

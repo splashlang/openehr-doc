@@ -118,7 +118,7 @@ h|
 2+a|is_simple_validity: (¬ ∃ normal_range ∧ ¬ ∃ other_reference_ranges) ⇒ is_simple();
 
 h|
-2+a|normal_status_validity: ∃ normal_status ⇒ TV.code_set(TV.Code_set_id_normal_statuses).has_code(normal_status.code_string);
+2+a|normal_status_validity: ∃ normal_status ⇒ xref:representation:definitions-gen.adoc#_class_tv[TV].code_set(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-code_sets-normal_statuses-gen.adoc[Code_set_id_normal_statuses]).has_code(normal_status.code_string);
 
 h|
 2+a|normal_range_and_status_consistency: (∃ normal_range ∧ ∃ normal_status) ⇒ (normal_status.code_string.is_equal("N") ⊻ ¬ normal_range.has(Self));

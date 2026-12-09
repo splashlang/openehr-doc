@@ -1,0 +1,43 @@
+include::ROOT:partial$includes.adoc[]
+
+= openEHR
+
+== Code sets
+
+* xref:terminology:openehr-code_sets-compression_algorithms-gen.adoc[compression_algorithms]: 5 codes
+* xref:terminology:openehr-code_sets-integrity_check_algorithms-gen.adoc[integrity_check_algorithms]: 7 codes
+* xref:terminology:openehr-code_sets-normal_statuses-gen.adoc[normal_statuses]: 7 codes
+
+== Terminology
+
+xref:terminology:openehr-terminology-gen.adoc[openEHR terminology]: 250 concepts, in en, es, ja, pt, zh; value sets:
+
+* xref:terminology:openehr-value_sets-attestation_reason-gen.adoc[attestation_reason]
+* xref:terminology:openehr-value_sets-audit_change_type-gen.adoc[audit_change_type]
+* xref:terminology:openehr-value_sets-composition_category-gen.adoc[composition_category]
+* xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+* xref:terminology:openehr-value_sets-extract_action_type-gen.adoc[extract_action_type]
+* xref:terminology:openehr-value_sets-extract_content_type-gen.adoc[extract_content_type]
+* xref:terminology:openehr-value_sets-extract_update_trigger_event_type-gen.adoc[extract_update_trigger_event_type]
+* xref:terminology:openehr-value_sets-instruction_states-gen.adoc[instruction_states]
+* xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+* xref:terminology:openehr-value_sets-null_flavours-gen.adoc[null_flavours]
+* xref:terminology:openehr-value_sets-participation_function-gen.adoc[participation_function]
+* xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+* xref:terminology:openehr-value_sets-property-gen.adoc[property]
+* xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+* xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+* xref:terminology:openehr-value_sets-term_mapping_purpose-gen.adoc[term_mapping_purpose]
+* xref:terminology:openehr-value_sets-version_lifecycle_state-gen.adoc[version_lifecycle_state]
+
+== Code systems
+
+[cols="3,4,4",options="header"]
+|===
+|Namespace |Description |URI
+
+|openehr
+|openEHR terminology and value sets (openEHR International)
+|http://openehr.org
+
+|===

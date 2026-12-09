@@ -24,14 +24,14 @@ h|
 
 h|prop +
   
-|*language*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «iso.iso_639-1»
+|*language*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «xref:terminology:iso-code_sets-iso_639-1-gen.adoc[iso.iso_639-1]»
 a|Mandatory indicator of the localised language in which this Composition is written. Coded
 from openEHR Code Set `languages`. The language of an Entry if different from the
 Composition is indicated in `ENTRY._language`.
 
 h|prop +
   
-|*territory*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «iso.iso_3166-1-alpha2»
+|*territory*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «xref:terminology:iso-code_sets-iso_3166-1-alpha2-gen.adoc[iso.iso_3166-1-alpha2]»
 a|Name of territory in which this Composition was written. Coded from openEHR countries code
 set, which is an expression of the ISO 3166 standard.
 
@@ -104,13 +104,13 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|category_validity: TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_composition_category, category.defining_code.code_string);
+2+a|category_validity: xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-value_sets-composition_category-gen.adoc[Value_set_id_composition_category], category.defining_code.code_string);
 
 h|
-2+a|territory_valid: TV.code_set(TV.Code_set_id_countries).has_code(territory.code_string);
+2+a|territory_valid: xref:representation:definitions-gen.adoc#_class_tv[TV].code_set(xref:representation:definitions-gen.adoc#_class_tv[TV].Code_set_id_countries).has_code(territory.code_string);
 
 h|
-2+a|language_valid: TV.code_set(TV.Code_set_id_languages).has_code(language.code_string);
+2+a|language_valid: xref:representation:definitions-gen.adoc#_class_tv[TV].code_set(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:iso-code_sets-iso_639-1-gen.adoc[Code_set_id_languages]).has_code(language.code_string);
 
 h|
 2+a|content_valid: ∃ content ⇒ ¬ content.is_empty();

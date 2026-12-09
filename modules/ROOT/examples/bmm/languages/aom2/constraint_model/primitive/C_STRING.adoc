@@ -49,7 +49,7 @@ h|override func
 |*any_allowed* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    result_valid: Result = constraint.is_empty() ∨ constraint.count() = 1 ∧ constraint.first().is_equal(BASIC_DEFINITIONS.Regex_any_string);
+    result_valid: Result = constraint.is_empty() ∨ constraint.count() = 1 ∧ constraint.first().is_equal(xref:representation:definitions-gen.adoc#_class_basic_definitions[BASIC_DEFINITIONS].Regex_any_string);
 
 a|True if `constraint` is empty or else contains one String for the regex 'any' pattern.
 

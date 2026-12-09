@@ -1,0 +1,23 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|803
+|HCE openEHR
+
+|804
+|Demográficos openEHR
+
+|805
+|Sincronización openEHR
+
+|806
+|Genérico openEHR
+
+|807
+|HCE genérica
+
+|808
+|otro
+
+|===

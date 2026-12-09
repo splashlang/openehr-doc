@@ -1,0 +1,17 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|271
+|no information
+
+|253
+|unknown
+
+|272
+|masked
+
+|273
+|not applicable
+
+|===

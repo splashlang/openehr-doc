@@ -1,0 +1,29 @@
+include::ROOT:partial$includes.adoc[]
+
+= setting
+
+A value set of the xref:terminology:openehr-terminology-gen.adoc[openEHR terminology]: 14 concepts.
+
+[tabs%sync,sync-group-id=language]
+====
+en::
++
+include::ROOT:example$terminology/openehr/value_sets/setting-en.adoc[]
+
+es::
++
+include::ROOT:example$terminology/openehr/value_sets/setting-es.adoc[]
+
+ja::
++
+include::ROOT:example$terminology/openehr/value_sets/setting-ja.adoc[]
+
+pt::
++
+include::ROOT:example$terminology/openehr/value_sets/setting-pt.adoc[]
+
+zh::
++
+include::ROOT:example$terminology/openehr/value_sets/setting-zh.adoc[]
+
+====

@@ -1,0 +1,14 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|812
+|cualquier cambio
+
+|813
+|corrección
+
+|814
+|actualización
+
+|===

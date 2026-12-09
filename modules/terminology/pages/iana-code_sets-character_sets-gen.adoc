@@ -1,0 +1,30 @@
+include::ROOT:partial$includes.adoc[]
+
+= character_sets
+
+A code set of xref:terminology:iana-gen.adoc[IANA]: 14 codes.
+
+[cols="1,4"]
+|===
+|*Namespace*
+|pass:c[character_sets]
+
+|*Description*
+|IANA character sets
+
+|*URI*
+|pass:c[http://iana.org/code_sets/character_sets]
+
+|*Code URI root*
+|pass:c[http://iana.org/code_sets/character_sets/]
+
+|*FHIR*
+|http://terminology.hl7.org/CodeSystem/v3-Charset
+
+|===
+
+Also named `IANA_character-sets`.
+
+== Codes
+
+include::ROOT:example$terminology/iana/code_sets/character_sets.adoc[]

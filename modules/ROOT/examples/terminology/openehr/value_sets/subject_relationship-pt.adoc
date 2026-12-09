@@ -1,0 +1,113 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|0
+|próprio
+
+|3
+|feto
+
+|10
+|mãe
+
+|9
+|pai
+
+|6
+|dador
+
+|253
+|desconhecido
+
+|261
+|filha adoptiva
+
+|260
+|filho adoptivo
+
+|259
+|pai adoptivo
+
+|258
+|mãe adoptiva
+
+|256
+|pai biológico
+
+|255
+|mãe biológica
+
+|23
+|irmão
+
+|28
+|filho
+
+|265
+|coabitante
+
+|257
+|primo(a)
+
+|29
+|filha
+
+|264
+|guardião(ã)
+
+|39
+|tia materna
+
+|8
+|avô materno
+
+|7
+|avó materna
+
+|38
+|tio materno
+
+|189
+|recém-nascido
+
+|254
+|pai/mãe
+
+|22
+|companheiro/cônjuge
+
+|41
+|tia paterna
+
+|36
+|avô paterno
+
+|37
+|avó paterna
+
+|40
+|tio paterno
+
+|27
+|irmão(ã)
+
+|24
+|irmã
+
+|31
+|filho
+
+|263
+|padrasto
+
+|262
+|madrasta
+
+|25
+|meio-irmão
+
+|26
+|meia-irmã
+
+|===

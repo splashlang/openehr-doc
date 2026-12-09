@@ -1,0 +1,19 @@
+[cols="2,4,2,1,1,2",options="header"]
+|===
+|Unit |Name |Conversion |Coefficient |Primary |UCUM
+
+|Hz/s
+|Hertz per second
+|1
+|
+|
+|Hz/s
+
+|kHz/s
+|Kilohertz per second
+|
+|
+|
+|kHz/s
+
+|===

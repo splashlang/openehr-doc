@@ -81,10 +81,10 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|current_state_valid: TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_instruction_states, current_state.defining_code.code_string);
+2+a|current_state_valid: xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-value_sets-instruction_states-gen.adoc[Value_set_id_instruction_states], current_state.defining_code.code_string);
 
 h|
-2+a|transition_valid: ∃ transition ⇒ TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_instruction_transitions, transition.defining_code.code_string);
+2+a|transition_valid: ∃ transition ⇒ xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[Value_set_id_instruction_transitions], transition.defining_code.code_string);
 
 
 |===

@@ -22,7 +22,7 @@ feature_group ("access")
     prop result : BMM_RESULT;
 
 invariant
-    operator_validity: ∃ operator_definition ⇒ org.splashform.elModel.expression.ElMatches@71370fec;
+    operator_validity: ∃ operator_definition ⇒ org.splashform.elModel.expression.ElMatches@629a9f26;
     inv_result_type: type = result.type;
 
 end

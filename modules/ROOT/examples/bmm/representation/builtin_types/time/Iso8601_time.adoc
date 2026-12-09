@@ -65,16 +65,16 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|hour_valid: Time_definitions.valid_hour(hour(), minute(), second());
+2+a|hour_valid: xref:representation:definitions-gen.adoc#_class_time_definitions[Time_definitions].valid_hour(hour(), minute(), second());
 
 h|
-2+a|minute_valid: ¬ minute_unknown() ⇒ Time_definitions.valid_minute(minute());
+2+a|minute_valid: ¬ minute_unknown() ⇒ xref:representation:definitions-gen.adoc#_class_time_definitions[Time_definitions].valid_minute(minute());
 
 h|
-2+a|second_valid: ¬ second_unknown() ⇒ Time_definitions.valid_second(second());
+2+a|second_valid: ¬ second_unknown() ⇒ xref:representation:definitions-gen.adoc#_class_time_definitions[Time_definitions].valid_second(second());
 
 h|
-2+a|fractional_second_valid: has_fractional_second() ⇒ (¬ second_unknown() ∧ Time_definitions.valid_fractional_second(fractional_second()));
+2+a|fractional_second_valid: has_fractional_second() ⇒ (¬ second_unknown() ∧ xref:representation:definitions-gen.adoc#_class_time_definitions[Time_definitions].valid_fractional_second(fractional_second()));
 
 h|
 2+a|partial_validity: minute_unknown() ⇒ second_unknown();

@@ -132,7 +132,7 @@ h|
 2+a|inv_null_flavour_indicated: is_null() ⊻ ¬ ∃ null_flavour;
 
 h|
-2+a|inv_null_flavour_valid: is_null() ⇒ TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_null_flavour, null_flavour.defining_code.code_string);
+2+a|inv_null_flavour_valid: is_null() ⇒ xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].Value_set_id_null_flavour, null_flavour.defining_code.code_string);
 
 h|
 2+a|inv_null_reason_valid: ∃ null_reason ⇒ is_null();

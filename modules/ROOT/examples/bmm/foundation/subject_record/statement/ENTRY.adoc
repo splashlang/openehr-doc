@@ -46,13 +46,13 @@ composer and other participants are assumed.
 
 h|prop +
   
-|*language*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «iso.iso_639-1»
+|*language*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «xref:terminology:iso-code_sets-iso_639-1-gen.adoc[iso.iso_639-1]»
 a|Mandatory indicator of the localised language in which this Entry is written. Coded from
 openEHR Code Set languages .
 
 h|prop +
   
-|*encoding*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «iana.character-sets»
+|*encoding*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «xref:terminology:iana-code_sets-character_sets-gen.adoc[iana.character_sets]»
 a|Name of character set in which text values in this Entry are encoded. Coded from openEHR
 Code Set character sets.
 
@@ -71,7 +71,7 @@ h|func
 |*subject_is_self* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    type_validity: Result ⇒ subject.generating_type() = "PARTY_SELF";
+    type_validity: Result ⇒ subject is_a xref:representation:data_structures-gen.adoc#_class_party_self[PARTY_SELF];
 
 a|Returns True if this Entry is about the subject of the EHR, in which case the subject
 attribute is of type PARTY_SELF.
@@ -80,13 +80,13 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|language_valid: TV.code_set(TV.Code_set_id_languages).has_code(language.code_string);
+2+a|language_valid: xref:representation:definitions-gen.adoc#_class_tv[TV].code_set(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:iso-code_sets-iso_639-1-gen.adoc[Code_set_id_languages]).has_code(language.code_string);
 
 h|
-2+a|encoding_valid: TV.code_set(TV.Code_set_id_character_sets).has_code(encoding.code_string);
+2+a|encoding_valid: xref:representation:definitions-gen.adoc#_class_tv[TV].code_set(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:iana-code_sets-character_sets-gen.adoc[Code_set_id_character_sets]).has_code(encoding.code_string);
 
 h|
-2+a|subject_validity: subject_is_self() ⇒ subject.generating_type() = "PARTY_SELF";
+2+a|subject_validity: subject_is_self() ⇒ subject is_a xref:representation:data_structures-gen.adoc#_class_party_self[PARTY_SELF];
 
 h|
 2+a|other_participations_valid: ∃ other_participations ⇒ ¬ other_participations.is_empty();

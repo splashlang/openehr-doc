@@ -1,0 +1,29 @@
+include::ROOT:partial$includes.adoc[]
+
+= instruction_transitions
+
+A value set of the xref:terminology:openehr-terminology-gen.adoc[openEHR terminology]: 20 concepts.
+
+[tabs%sync,sync-group-id=language]
+====
+en::
++
+include::ROOT:example$terminology/openehr/value_sets/instruction_transitions-en.adoc[]
+
+es::
++
+include::ROOT:example$terminology/openehr/value_sets/instruction_transitions-es.adoc[]
+
+ja::
++
+include::ROOT:example$terminology/openehr/value_sets/instruction_transitions-ja.adoc[]
+
+pt::
++
+include::ROOT:example$terminology/openehr/value_sets/instruction_transitions-pt.adoc[]
+
+zh::
++
+include::ROOT:example$terminology/openehr/value_sets/instruction_transitions-zh.adoc[]
+
+====

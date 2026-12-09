@@ -1,0 +1,82 @@
+[cols="2,4,2,1,1,2",options="header"]
+|===
+|Unit |Name |Conversion |Coefficient |Primary |UCUM
+
+|pass:c[{128/128}]
+|pass:c[{Time/Time}]
+|0
+|
+|
+|
+
+|h/d
+|hours per day
+|4.167
+|-2
+|
+|h/d
+
+|h/wk
+|hours per week
+|5.952
+|-3
+|
+|h/wk
+
+|h/mo
+|hours per month
+|1.369
+|-3
+|
+|h/mo
+
+|h/a
+|hours per year
+|1.141
+|-4
+|
+|h/a
+
+|d/wk
+|days per week
+|1.429
+|-1
+|
+|d/wk
+
+|d/mo
+|days per month
+|3.285
+|-2
+|
+|d/mo
+
+|d/a
+|days per year
+|2.738
+|-3
+|
+|d/a
+
+|wk/mo
+|weeks per month
+|2.3
+|-1
+|
+|wk/mo
+
+|wk/a
+|weeks per year
+|1.916
+|-2
+|
+|wk/a
+
+|mo/a
+|months per year
+|8.333
+|-2
+|
+|mo/a
+
+|===

@@ -1,0 +1,29 @@
+include::ROOT:partial$includes.adoc[]
+
+= property
+
+A value set of the xref:terminology:openehr-terminology-gen.adoc[openEHR terminology]: 91 concepts.
+
+[tabs%sync,sync-group-id=language]
+====
+en::
++
+include::ROOT:example$terminology/openehr/value_sets/property-en.adoc[]
+
+es::
++
+include::ROOT:example$terminology/openehr/value_sets/property-es.adoc[]
+
+ja::
++
+include::ROOT:example$terminology/openehr/value_sets/property-ja.adoc[]
+
+pt::
++
+include::ROOT:example$terminology/openehr/value_sets/property-pt.adoc[]
+
+zh::
++
+include::ROOT:example$terminology/openehr/value_sets/property-zh.adoc[]
+
+====

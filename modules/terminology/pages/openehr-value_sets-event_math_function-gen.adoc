@@ -1,0 +1,29 @@
+include::ROOT:partial$includes.adoc[]
+
+= event_math_function
+
+A value set of the xref:terminology:openehr-terminology-gen.adoc[openEHR terminology]: 11 concepts.
+
+[tabs%sync,sync-group-id=language]
+====
+en::
++
+include::ROOT:example$terminology/openehr/value_sets/event_math_function-en.adoc[]
+
+es::
++
+include::ROOT:example$terminology/openehr/value_sets/event_math_function-es.adoc[]
+
+ja::
++
+include::ROOT:example$terminology/openehr/value_sets/event_math_function-ja.adoc[]
+
+pt::
++
+include::ROOT:example$terminology/openehr/value_sets/event_math_function-pt.adoc[]
+
+zh::
++
+include::ROOT:example$terminology/openehr/value_sets/event_math_function-zh.adoc[]
+
+====

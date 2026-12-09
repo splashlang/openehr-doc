@@ -92,7 +92,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|inv_signature_not_routine: ¬ signature() is_a BMM_ROUTINE_TYPE;
+2+a|inv_signature_not_routine: ¬ signature() is_a xref:languages:bmm-gen.adoc#_class_bmm_routine_type[BMM_ROUTINE_TYPE];
 
 
 |===

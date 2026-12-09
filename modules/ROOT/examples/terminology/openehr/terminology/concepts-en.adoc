@@ -1,0 +1,1005 @@
+[cols="1,5,3",options="header"]
+|===
+|Concept |Rubric |Value sets
+
+|0
+|self
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|3
+|foetus
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|6
+|donor
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|7
+|maternal grandmother
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|8
+|maternal grandfather
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|9
+|father
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|10
+|mother
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|22
+|partner/spouse
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|23
+|brother
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|24
+|sister
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|25
+|step or half brother
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|26
+|step or half sister
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|27
+|sibling
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|28
+|child
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|29
+|daughter
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|31
+|son
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|36
+|paternal grandfather
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|37
+|paternal grandmother
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|38
+|maternal uncle
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|39
+|maternal aunt
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|40
+|paternal uncle
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|41
+|paternal aunt
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|118
+|pass:c[<not set>]
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|119
+|Concentration
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|121
+|Energy
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|122
+|Length
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|123
+|Loudness
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|124
+|Mass
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|125
+|Pressure
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|126
+|Flow rate, volume
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|127
+|Temperature
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|128
+|Time
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|129
+|Volume
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|130
+|Work
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|144
+|maximum
+|xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+
+|145
+|minimum
+|xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+
+|146
+|mean
+|xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+
+|147
+|change
+|xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+
+|148
+|total
+|xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+
+|149
+|variation
+|xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+
+|166
+|cancel
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|189
+|neonate
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|193
+|not specified
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|194
+|asynchronous audiovisual; recorded video
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|195
+|live audiovisual; videoconference; videophone
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|196
+|recorded video
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|197
+|videophone
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|198
+|videoconferencing
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|199
+|asynchronous audio-only; dictated; voice mail
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|200
+|dictated
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|201
+|voice-mail
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|202
+|live audio-only; telephone; internet phone; teleconference
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|203
+|teleconference
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|204
+|telephone
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|205
+|internet telephone
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|206
+|asynchronous text; email; fax; letter; handwritten note; SMS message
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|207
+|email
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|208
+|facsimile/telefax
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|209
+|SMS message
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|210
+|printed/typed letter
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|211
+|handwritten note
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|212
+|live text-only; internet chat; SMS chat; interactive written note
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|213
+|internet chat
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|214
+|SMS chat
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|215
+|interactive written note
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|216
+|face-to-face communication
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|217
+|signing (face-to-face)
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|218
+|signing over video
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|219
+|physically present
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|220
+|physically remote
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|221
+|translated text
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|222
+|interpreted audio-only
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|223
+|interpreted face-to-face communication
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|224
+|interpreted video communication
+|xref:terminology:openehr-value_sets-participation_mode-gen.adoc[participation_mode]
+
+|225
+|home
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|227
+|emergency care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|228
+|primary medical care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|229
+|primary nursing care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|230
+|primary allied health care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|231
+|midwifery care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|232
+|secondary medical care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|233
+|secondary nursing care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|234
+|secondary allied health care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|235
+|complementary health care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|236
+|dental care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|237
+|nursing home care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|238
+|other care
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|240
+|signed
+|xref:terminology:openehr-value_sets-attestation_reason-gen.adoc[attestation_reason]
+
+|245
+|active
+|xref:terminology:openehr-value_sets-instruction_states-gen.adoc[instruction_states]
+
+|249
+|creation
+|xref:terminology:openehr-value_sets-audit_change_type-gen.adoc[audit_change_type]
+
+|250
+|amendment
+|xref:terminology:openehr-value_sets-audit_change_type-gen.adoc[audit_change_type]
+
+|251
+|modification
+|xref:terminology:openehr-value_sets-audit_change_type-gen.adoc[audit_change_type]
+
+|252
+|synthesis
+|xref:terminology:openehr-value_sets-audit_change_type-gen.adoc[audit_change_type]
+
+|253
+|unknown
+|xref:terminology:openehr-value_sets-audit_change_type-gen.adoc[audit_change_type], xref:terminology:openehr-value_sets-null_flavours-gen.adoc[null_flavours], xref:terminology:openehr-value_sets-participation_function-gen.adoc[participation_function], xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|254
+|parent
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|255
+|biological mother
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|256
+|biological father
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|257
+|cousin
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|258
+|adoptive mother
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|259
+|adoptive father
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|260
+|adopted son
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|261
+|adopted daughter
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|262
+|step mother
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|263
+|step father
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|264
+|guardian
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|265
+|cohabitee
+|xref:terminology:openehr-value_sets-subject_relationship-gen.adoc[subject_relationship]
+
+|267
+|mode
+|xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+
+|268
+|median
+|xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+
+|271
+|no information
+|xref:terminology:openehr-value_sets-null_flavours-gen.adoc[null_flavours]
+
+|272
+|masked
+|xref:terminology:openehr-value_sets-null_flavours-gen.adoc[null_flavours]
+
+|273
+|not applicable
+|xref:terminology:openehr-value_sets-null_flavours-gen.adoc[null_flavours]
+
+|334
+|Electric current
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|335
+|Area
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|336
+|Specific volume
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|337
+|Specific surface
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|338
+|Velocity
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|339
+|Acceleration
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|340
+|Momentum
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|341
+|Velocity, angular
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|342
+|Acceleration, angular
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|343
+|Momentum, angular
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|344
+|Moment inertia, area
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|345
+|Moment inertia, mass
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|346
+|Momentum flow rate
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|347
+|Flow rate, mass
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|348
+|Flux, mass
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|349
+|Mass per area
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|350
+|Density
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|351
+|Flow rate, mass/volume
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|352
+|Flow rate, mass/force
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|354
+|Specific weight
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|355
+|Force
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|356
+|Surface tension
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|357
+|Force, body
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|358
+|Force per mass
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|359
+|Torque
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|360
+|Viscosity, dynamic
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|361
+|Viscosity, kinematic
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|362
+|Diffusion coefficient
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|363
+|Power
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|364
+|Energy, linear
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|365
+|Energy per area
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|366
+|Energy density
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|367
+|Power, linear
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|368
+|Power flux
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|369
+|Power density
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|370
+|Specific energy
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|371
+|Specific heat, gas constant
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|372
+|Thermal conductivity
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|373
+|Heat transfer coefficient
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|374
+|Electric potential
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|375
+|Resistance
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|377
+|Electric field strength
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|378
+|Magnetic flux
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|379
+|Inductance
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|380
+|Qualified real
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|381
+|Amount (Eq)
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|382
+|Frequency
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|384
+|Amount (mole)
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|385
+|Mass (IU)
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|431
+|persistent
+|xref:terminology:openehr-value_sets-composition_category-gen.adoc[composition_category]
+
+|433
+|event
+|xref:terminology:openehr-value_sets-composition_category-gen.adoc[composition_category]
+
+|445
+|Mass (Units)
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|451
+|episodic
+|xref:terminology:openehr-value_sets-composition_category-gen.adoc[composition_category]
+
+|497
+|Angle, plane
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|498
+|Electric charge
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|499
+|Light intensity
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|500
+|Angle, solid
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|501
+|Electric capacitance
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|502
+|Electric conductance
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|503
+|Magnetic flux density
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|504
+|Luminous flux
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|505
+|Illuminance
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|506
+|Radioactivity
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|507
+|Proportion
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|508
+|Energy dose
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|521
+|decrease
+|xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+
+|522
+|increase
+|xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+
+|523
+|deleted
+|xref:terminology:openehr-value_sets-audit_change_type-gen.adoc[audit_change_type], xref:terminology:openehr-value_sets-version_lifecycle_state-gen.adoc[version_lifecycle_state]
+
+|524
+|initial
+|xref:terminology:openehr-value_sets-instruction_states-gen.adoc[instruction_states]
+
+|526
+|planned
+|xref:terminology:openehr-value_sets-instruction_states-gen.adoc[instruction_states]
+
+|527
+|postponed
+|xref:terminology:openehr-value_sets-instruction_states-gen.adoc[instruction_states]
+
+|528
+|cancelled
+|xref:terminology:openehr-value_sets-instruction_states-gen.adoc[instruction_states]
+
+|529
+|scheduled
+|xref:terminology:openehr-value_sets-instruction_states-gen.adoc[instruction_states]
+
+|530
+|suspended
+|xref:terminology:openehr-value_sets-instruction_states-gen.adoc[instruction_states]
+
+|531
+|aborted
+|xref:terminology:openehr-value_sets-instruction_states-gen.adoc[instruction_states]
+
+|532
+|complete
+|xref:terminology:openehr-value_sets-instruction_states-gen.adoc[instruction_states], xref:terminology:openehr-value_sets-version_lifecycle_state-gen.adoc[version_lifecycle_state]
+
+|533
+|expired
+|xref:terminology:openehr-value_sets-instruction_states-gen.adoc[instruction_states]
+
+|534
+|scheduled step
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|535
+|initiate
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|536
+|plan step
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|537
+|postpone
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|538
+|restore
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|539
+|schedule
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|540
+|start
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|541
+|do
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|542
+|postponed step
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|543
+|active step
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|544
+|suspend
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|545
+|suspended step
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|546
+|resume
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|547
+|abort
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|548
+|finish
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|549
+|time out
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|550
+|notify aborted
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|551
+|notify completed
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|552
+|notify cancelled
+|xref:terminology:openehr-value_sets-instruction_transitions-gen.adoc[instruction_transitions]
+
+|553
+|incomplete
+|xref:terminology:openehr-value_sets-version_lifecycle_state-gen.adoc[version_lifecycle_state]
+
+|586
+|Glomerular filtration rate
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|640
+|actual
+|xref:terminology:openehr-value_sets-event_math_function-gen.adoc[event_math_function]
+
+|648
+|witnessed
+|xref:terminology:openehr-value_sets-attestation_reason-gen.adoc[attestation_reason]
+
+|655
+|Electric potential time
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|666
+|attestation
+|xref:terminology:openehr-value_sets-audit_change_type-gen.adoc[audit_change_type]
+
+|669
+|public health
+|xref:terminology:openehr-value_sets-term_mapping_purpose-gen.adoc[term_mapping_purpose]
+
+|670
+|reimbursement
+|xref:terminology:openehr-value_sets-term_mapping_purpose-gen.adoc[term_mapping_purpose]
+
+|671
+|research study
+|xref:terminology:openehr-value_sets-term_mapping_purpose-gen.adoc[term_mapping_purpose]
+
+|672
+|interoperability
+|xref:terminology:openehr-value_sets-term_mapping_purpose-gen.adoc[term_mapping_purpose]
+
+|685
+|Refractive power
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|708
+|Rate of change, pressure
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|709
+|Time fraction
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|754
+|Rate of change, frequency
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|755
+|Arbitrary
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|756
+|Medication dose rate
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|757
+|Spectral power
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|758
+|Spectral power density
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|759
+|Pace
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|760
+|Enzyme activity
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|761
+|Flow rate (volume) per area
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|762
+|Volume per area
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|763
+|Mitotic count
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|764
+|Length per area
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|765
+|Concentration per volume
+|xref:terminology:openehr-value_sets-property-gen.adoc[property]
+
+|800
+|inactive
+|xref:terminology:openehr-value_sets-version_lifecycle_state-gen.adoc[version_lifecycle_state]
+
+|801
+|abandoned
+|xref:terminology:openehr-value_sets-version_lifecycle_state-gen.adoc[version_lifecycle_state]
+
+|802
+|mental healthcare
+|xref:terminology:openehr-value_sets-setting-gen.adoc[setting]
+
+|803
+|openEHR EHR
+|xref:terminology:openehr-value_sets-extract_content_type-gen.adoc[extract_content_type]
+
+|804
+|openEHR Demographic
+|xref:terminology:openehr-value_sets-extract_content_type-gen.adoc[extract_content_type]
+
+|805
+|openEHR synchronisation
+|xref:terminology:openehr-value_sets-extract_content_type-gen.adoc[extract_content_type]
+
+|806
+|openEHR generic
+|xref:terminology:openehr-value_sets-extract_content_type-gen.adoc[extract_content_type]
+
+|807
+|generic EMR
+|xref:terminology:openehr-value_sets-extract_content_type-gen.adoc[extract_content_type]
+
+|808
+|other
+|xref:terminology:openehr-value_sets-extract_content_type-gen.adoc[extract_content_type]
+
+|809
+|cancel
+|xref:terminology:openehr-value_sets-extract_action_type-gen.adoc[extract_action_type]
+
+|810
+|resend
+|xref:terminology:openehr-value_sets-extract_action_type-gen.adoc[extract_action_type]
+
+|811
+|send new
+|xref:terminology:openehr-value_sets-extract_action_type-gen.adoc[extract_action_type]
+
+|812
+|any change
+|xref:terminology:openehr-value_sets-extract_update_trigger_event_type-gen.adoc[extract_update_trigger_event_type]
+
+|813
+|correction
+|xref:terminology:openehr-value_sets-extract_update_trigger_event_type-gen.adoc[extract_update_trigger_event_type]
+
+|814
+|update
+|xref:terminology:openehr-value_sets-extract_update_trigger_event_type-gen.adoc[extract_update_trigger_event_type]
+
+|815
+|report
+|xref:terminology:openehr-value_sets-composition_category-gen.adoc[composition_category]
+
+|816
+|restoration
+|xref:terminology:openehr-value_sets-audit_change_type-gen.adoc[audit_change_type]
+
+|817
+|format conversion
+|xref:terminology:openehr-value_sets-audit_change_type-gen.adoc[audit_change_type]
+
+|===

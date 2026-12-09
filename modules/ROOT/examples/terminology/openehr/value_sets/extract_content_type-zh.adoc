@@ -1,0 +1,23 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|803
+|openEHR EHR
+
+|804
+|openEHR 人口统计学信息
+
+|805
+|openEHR 同步化
+
+|806
+|openEHR 通用
+
+|807
+|通用 EMR
+
+|808
+|其他
+
+|===

@@ -29,7 +29,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|operator_validity: ∃ operator_definition ⇒ org.splashform.elModel.expression.ElMatches@71370fec;
+2+a|operator_validity: ∃ operator_definition ⇒ org.splashform.elModel.expression.ElMatches@629a9f26;
 
 h|
 2+a|inv_result_type: type = result.type;

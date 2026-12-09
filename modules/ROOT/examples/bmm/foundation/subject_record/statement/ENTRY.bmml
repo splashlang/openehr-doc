@@ -50,7 +50,7 @@ feature_group ("attributes")
     | Name of character set in which text values in this Entry are encoded. Coded from openEHR
     | Code Set character sets.
     | 
-    prop encoding : CODE_PHRASE «iana.character-sets»;
+    prop encoding : CODE_PHRASE «iana.character_sets»;
 
     | 
     | Other participations at `ENTRY` level.
@@ -69,13 +69,13 @@ feature_group ("attributes")
     | 
     func subject_is_self: Boolean
         post_cond
-            type_validity: Result ⇒ subject.generating_type() = "PARTY_SELF";
+            type_validity: Result ⇒ subject is_a PARTY_SELF;
         ;
 
 invariant
     language_valid: TV.code_set(TV.Code_set_id_languages).has_code(language.code_string);
     encoding_valid: TV.code_set(TV.Code_set_id_character_sets).has_code(encoding.code_string);
-    subject_validity: subject_is_self() ⇒ subject.generating_type() = "PARTY_SELF";
+    subject_validity: subject_is_self() ⇒ subject is_a PARTY_SELF;
     other_participations_valid: ∃ other_participations ⇒ ¬ other_participations.is_empty();
     is_archetype_root: is_archetype_root();
 

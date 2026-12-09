@@ -1,0 +1,19 @@
+[cols="2,4,2,1,1,2",options="header"]
+|===
+|Unit |Name |Conversion |Coefficient |Primary |UCUM
+
+|pass:c[7.72E+08·rad/h²]
+|
+|2.78
+|-4
+|
+|pass:c[772.10+6.rad/h2]
+
+|rad/s²
+|
+|1
+|
+|yes
+|rad/s2
+
+|===

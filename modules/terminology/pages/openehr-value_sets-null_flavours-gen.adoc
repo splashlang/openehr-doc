@@ -1,0 +1,29 @@
+include::ROOT:partial$includes.adoc[]
+
+= null_flavours
+
+A value set of the xref:terminology:openehr-terminology-gen.adoc[openEHR terminology]: 4 concepts.
+
+[tabs%sync,sync-group-id=language]
+====
+en::
++
+include::ROOT:example$terminology/openehr/value_sets/null_flavours-en.adoc[]
+
+es::
++
+include::ROOT:example$terminology/openehr/value_sets/null_flavours-es.adoc[]
+
+ja::
++
+include::ROOT:example$terminology/openehr/value_sets/null_flavours-ja.adoc[]
+
+pt::
++
+include::ROOT:example$terminology/openehr/value_sets/null_flavours-pt.adoc[]
+
+zh::
++
+include::ROOT:example$terminology/openehr/value_sets/null_flavours-zh.adoc[]
+
+====

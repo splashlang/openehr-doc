@@ -1,0 +1,75 @@
+[cols="2,4,2,1,1,2",options="header"]
+|===
+|Unit |Name |Conversion |Coefficient |Primary |UCUM
+
+|B
+|bel sound pressure
+|1
+|
+|yes
+|pass:c[B[SPL\]]
+
+|dB SPL
+|decibel sound pressure
+|1
+|-1
+|
+|pass:c[dB[SPL\]]
+
+|dB HL
+|decibel hearing level
+|1
+|-1
+|
+|pass:c[dB[SPL\]{HL}]
+
+|dB nHL
+|decibel normal hearing level
+|1
+|-1
+|
+|pass:c[dB[SPL\]{nHL}]
+
+|dB SL
+|decibel sensation level
+|1
+|-1
+|
+|pass:c[dB[SPL\]{SL}]
+
+|dB SNR
+|decibel signal-to-noise ratio
+|1
+|-1
+|
+|pass:c[dB[SPL\]{SNR}]
+
+|dB A
+|decibel A-weighting
+|1
+|-1
+|
+|pass:c[dB[SPL\]{A}]
+
+|dB B
+|decibel B-weighting
+|1
+|-1
+|
+|pass:c[dB[SPL\]{B}]
+
+|dB C
+|decibel C-weighting
+|1
+|-1
+|
+|pass:c[dB[SPL\]{C}]
+
+|dB
+|decibel
+|1
+|-1
+|
+|dB
+
+|===

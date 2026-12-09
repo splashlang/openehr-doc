@@ -1,0 +1,65 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|535
+|iniciar
+
+|536
+|paso del plan
+
+|537
+|postponer
+
+|538
+|restaurar
+
+|166
+|cancelar
+
+|542
+|paso postpuesto
+
+|539
+|coordinar
+
+|534
+|paso coordinado
+
+|540
+|comienzar
+
+|541
+|realizar
+
+|543
+|paso activo
+
+|544
+|suspender
+
+|545
+|paso suspendido
+
+|546
+|reanudar
+
+|547
+|abortar
+
+|548
+|terminar
+
+|549
+|se acabó el tiempo
+
+|550
+|notificar abortado
+
+|551
+|notificar completado
+
+|552
+|notificar cancelado
+
+|===

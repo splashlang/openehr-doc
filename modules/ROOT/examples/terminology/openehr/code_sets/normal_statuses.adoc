@@ -1,0 +1,26 @@
+[cols="1,4",options="header"]
+|===
+|Code |Description
+
+|HHH
+|
+
+|HH
+|
+
+|H
+|
+
+|N
+|
+
+|L
+|
+
+|LL
+|
+
+|LLL
+|
+
+|===

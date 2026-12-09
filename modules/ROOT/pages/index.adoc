@@ -8,15 +8,43 @@ include::ROOT:partial$includes.adoc[]
 
 = Generated UML and Specifications
 
+== Release history
+
+=== v1.1.2 (09-12-2026)
+
+==== BMM class model
+
+All expressions in invariants, pre- and post-conditions now compile against their referents in the model base. This necessitated fixing many invariants, including:
+
+* type tests are now written 'val is_a TYPE' - see e.g. https://openehr.arssemantica.com/openehr-doc/latest/foundation/subject_record-gen.html#_class_entry[ENTRY] invariants;
+* a new class https://openehr.arssemantica.com/openehr-doc/latest/representation/definitions-gen.html#_class_tv[TV] (Terminology validator) is used in many invariants to qualify references to various code and value sets.
+* numerous typos fixed (https://github.com/splashlang/openehr-bmm/commit/7182ec001ed7c331b91f63d384d70f2e18626b20[Github^]).
+
+Some other changes, which are slight deviations from the official published specifications are made to support formal verification, which can be found among the commit history of the openehr-bmm repo, including:
+
+* making `OBJECT_REF` a generic class on its resolved type (https://github.com/splashlang/openehr-bmm/commit/5e3eef60bb8dc04c63e8097f761a2cce12d1fbf3[Github^]);
+* implement openEHR CR SPECRM-124 - Remove PARTY.reverse_relationships attribute (https://github.com/splashlang/openehr-bmm/commit/b3697894b855f4ef80b285a6cd7f867ecd5ca610[Github^]);
+* Add new `EVALUATION.time_asserted` property per openEHR Jira issue SPECRM-121 (https://github.com/splashlang/openehr-bmm/commit/bb397f535047c38a66b9a0eb2df419b438eb6abe[Github^])
+
+There is now an amm_profile.json file in every BMM repository as well, carrying type conversion information needed for correct compiling of archetypes. (https://github.com/splashlang/openehr-bmm/blob/main/amm_profile.json[Github^]).
+
+==== Terminology and Knowledge Resources
+
+https://openehr.arssemantica.com/openehr-doc/latest/terminology/code_systems-gen.html[Code systems, Terminology and value-sets] added to the site.
+
+Other https://openehr.arssemantica.com/openehr-doc/latest/knowledge/units-gen.html[knowledge resources], currently physical properties and units added to the site.
+
 == Website Contents
 
-This website contains an automated rendering of the openEHR models, from source files expressed in BMML (BMM Language), a more advanced form of the BMM language in use in the openEHR specifications.
+This website contains an automated rendering of the openEHR reference model and other information models,
+
+The source files expressed in BMML4 (BMM Language), a more advanced form of the BMM language in use in the openEHR specifications.
 
 Currently, the main openEHR RM, BASE and LANG models are represented.
 
 == Source Files
 
-The BMML source files may currently be found in https://github.com/wolandscat/openehr-bmm[this Github repo^]. The form of BMM Language used in these files is reminiscent of a programming language, and includes a full representation of functions, invariants, pre- and post-conditions, along with build in void-safety and other features.
+The BMML source files may currently be found in https://github.com/splashlang/openehr-bmm[this Github repo^]. The form of BMM Language used in these files is reminiscent of a programming language, and includes a full representation of functions, invariants, pre- and post-conditions, along with build in void-safety and other features.
 
 The source files can be edited within IntelliJ with a plugin that performs the usual functions of refactoring, inheritance visualisation and so on.
 

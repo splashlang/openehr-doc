@@ -8,7 +8,7 @@ skinparam citedClassColor #FDFDFD
 
 abstract class DV_ENCAPSULATED [[/openehr-doc/latest/representation/data_types-gen.html#_class_dv_encapsulated]] {
         .. access ..
-        charset :? CODE_PHRASE «iana.character-sets»
+        charset :? CODE_PHRASE «iana.character_sets»
         language :? CODE_PHRASE «iso.iso_639-1»
 }
 

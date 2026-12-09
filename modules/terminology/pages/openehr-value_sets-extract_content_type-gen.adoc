@@ -1,0 +1,29 @@
+include::ROOT:partial$includes.adoc[]
+
+= extract_content_type
+
+A value set of the xref:terminology:openehr-terminology-gen.adoc[openEHR terminology]: 6 concepts.
+
+[tabs%sync,sync-group-id=language]
+====
+en::
++
+include::ROOT:example$terminology/openehr/value_sets/extract_content_type-en.adoc[]
+
+es::
++
+include::ROOT:example$terminology/openehr/value_sets/extract_content_type-es.adoc[]
+
+ja::
++
+include::ROOT:example$terminology/openehr/value_sets/extract_content_type-ja.adoc[]
+
+pt::
++
+include::ROOT:example$terminology/openehr/value_sets/extract_content_type-pt.adoc[]
+
+zh::
++
+include::ROOT:example$terminology/openehr/value_sets/extract_content_type-zh.adoc[]
+
+====

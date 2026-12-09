@@ -1,0 +1,101 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|193
+|no especificado
+
+|216
+|comunicación cara a cara
+
+|223
+|comunicación cara a cara interpretada
+
+|217
+|firma (cara a cara)
+
+|195
+|audiovisuales en vivo; video conferencia; video llamada
+
+|198
+|video conferencia
+
+|197
+|video llamada
+
+|218
+|firma sobre video
+
+|224
+|comunicación por video interpretada
+
+|194
+|audiovisual asíncrona; video grabado
+
+|196
+|video grabado
+
+|202
+|sólo audio en vivo; teléfono; teléfono de internet; tele-conferencia
+
+|204
+|teléfono
+
+|203
+|tele-conferencia
+
+|205
+|teléfono de internet
+
+|222
+|sólo audio interpretado
+
+|199
+|sólo audio asíncrono; dictado; correo de voz
+
+|200
+|dictado
+
+|201
+|correo de voz
+
+|212
+|sólo texto en vivo; charla de texto por internet; charla por SMS; nota escrita interactiva
+
+|213
+|charla (texto) por internet
+
+|214
+|charla por SMS
+
+|215
+|nota escrita interactiva
+
+|206
+|texto asíncrono; correo electrónico; fax; carta; nota manuscrita; mensaje SMS
+
+|211
+|nota manuscrita
+
+|210
+|carta impresa/escrita
+
+|207
+|correo electrónico
+
+|208
+|facsímil/telefax
+
+|221
+|texto traducido
+
+|209
+|mensajería SMS
+
+|219
+|físicamente presente
+
+|220
+|físicamente remoto
+
+|===

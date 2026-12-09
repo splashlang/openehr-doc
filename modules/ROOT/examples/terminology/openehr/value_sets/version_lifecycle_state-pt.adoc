@@ -1,0 +1,20 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|532
+|completo
+
+|553
+|incompleto
+
+|523
+|eliminado
+
+|800
+|inativo
+
+|801
+|abandonado
+
+|===

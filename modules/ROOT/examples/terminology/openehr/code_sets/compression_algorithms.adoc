@@ -1,0 +1,20 @@
+[cols="1,4",options="header"]
+|===
+|Code |Description
+
+|compress
+|
+
+|deflate
+|
+
+|gzip
+|
+
+|zlib
+|
+
+|other
+|
+
+|===

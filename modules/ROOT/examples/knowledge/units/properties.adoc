@@ -1,0 +1,460 @@
+[cols="3,1,1,2",options="header"]
+|===
+|Property |openEHR code |Units |Primary unit
+
+|<<units_0,Length>>
+|122
+|15
+|m
+
+|<<units_1,Mass>>
+|124
+|20
+|kg
+
+|<<units_2,Time>>
+|128
+|10
+|s
+
+|<<units_3,Temperature>>
+|127
+|4
+|K
+
+|<<units_4,Electric current>>
+|334
+|3
+|A
+
+|<<units_5,Area>>
+|335
+|18
+|m²
+
+|<<units_6,Volume>>
+|129
+|24
+|m³
+
+|<<units_7,Flow Rate, Volume>>
+|126
+|16
+|m³/s
+
+|<<units_8,Specific Volume>>
+|336
+|4
+|m³/kg
+
+|<<units_9,Specific Surface>>
+|337
+|4
+|m²/kg
+
+|<<units_10,Velocity>>
+|338
+|16
+|m/s
+
+|<<units_11,Acceleration>>
+|339
+|7
+|m/s²
+
+|<<units_12,Momentum>>
+|340
+|4
+|kg·m/s
+
+|<<units_13,Velocity, Angular>>
+|341
+|4
+|rad/s
+
+|<<units_14,Acceleration, Angular>>
+|342
+|2
+|rad/s²
+
+|<<units_15,Momentum, Angular>>
+|343
+|4
+|kg·m²/s
+
+|<<units_16,Moment Inertia, Area>>
+|344
+|4
+|m4
+
+|<<units_17,Moment Inertia, Mass>>
+|345
+|5
+|kg·m²
+
+|<<units_18,Momentum Flow Rate>>
+|346
+|4
+|kg·m/s²
+
+|<<units_19,Flow Rate, Mass>>
+|347
+|30
+|kg/s
+
+|<<units_20,Flux, Mass>>
+|348
+|7
+|kg/m²·s
+
+|<<units_21,Mass per Area>>
+|349
+|9
+|kg/m²
+
+|<<units_22,Density>>
+|350
+|6
+|kg/m³
+
+|<<units_23,Flow Rate, Mass/Volume>>
+|351
+|7
+|kg/m³·s
+
+|<<units_24,Flow Rate, Mass/Force>>
+|352
+|3
+|kg/N·s
+
+|<<units_26,Specific Weight>>
+|354
+|3
+|N/m³
+
+|<<units_27,Force>>
+|355
+|9
+|N
+
+|<<units_28,Surface Tension>>
+|356
+|4
+|N/m
+
+|<<units_29,Pressure>>
+|125
+|21
+|N/m²
+
+|<<units_30,Force, Body>>
+|357
+|6
+|N/m³
+
+|<<units_31,Force per Mass>>
+|358
+|3
+|N/kg
+
+|<<units_32,Torque>>
+|359
+|5
+|N·m
+
+|<<units_33,Viscosity, Dynamic>>
+|360
+|8
+|kg/m·s
+
+|<<units_34,Viscosity, Kinematic>>
+|361
+|5
+|m²/s
+
+|<<units_36,Diffusion Coefficient>>
+|362
+|5
+|m²/s
+
+|<<units_37,Energy>>
+|121
+|14
+|J
+
+|<<units_38,Power>>
+|363
+|14
+|W
+
+|<<units_39,Energy, Linear>>
+|364
+|8
+|J/m
+
+|<<units_40,Energy per Area>>
+|365
+|9
+|J/m²
+
+|<<units_41,Energy Density>>
+|366
+|9
+|J/m³
+
+|<<units_42,Power, Linear>>
+|367
+|6
+|W/m
+
+|<<units_43,Power Flux>>
+|368
+|9
+|W/m2
+
+|<<units_44,Power Density>>
+|369
+|9
+|W/m³
+
+|<<units_45,Specific Energy>>
+|370
+|8
+|J/kg
+
+|<<units_46,Specific Heat, Gas Constant>>
+|371
+|6
+|J/kg·K
+
+|<<units_47,Thermal Conductivity>>
+|372
+|7
+|W/m·K
+
+|<<units_48,Heat Transfer Coefficient>>
+|373
+|6
+|W/m²·K
+
+|<<units_49,Electric Potential>>
+|374
+|9
+|V
+
+|<<units_50,Resistance>>
+|375
+|5
+|Ω
+
+|<<units_52,Electric Field Strength>>
+|377
+|6
+|V/m
+
+|<<units_53,Magnetic Flux>>
+|378
+|3
+|Wb
+
+|<<units_54,Inductance>>
+|379
+|6
+|H
+
+|<<units_56,Qualified real>>
+|380
+|6
+|1
+
+|<<units_57,Mass (IU)>>
+|385
+|3
+|IU
+
+|<<units_58,Amount (mole)>>
+|384
+|7
+|mol
+
+|<<units_59,Concentration>>
+|119
+|27
+|
+
+|<<units_60,Frequency>>
+|382
+|12
+|/min
+
+|<<units_61,Sound pressure level>>
+|123
+|10
+|B
+
+|<<units_62,Amount (Eq)>>
+|381
+|2
+|Eq
+
+|<<units_63,Work>>
+|130
+|3
+|
+
+|<<units_64,<not set>>>
+|118
+|0
+|
+
+|<<units_65,Mass (Units)>>
+|445
+|2
+|u
+
+|<<units_66,Electric charge>>
+|498
+|6
+|C
+
+|<<units_67,Light intensity>>
+|499
+|1
+|cd
+
+|<<units_68,Angle, plane>>
+|497
+|4
+|rad
+
+|<<units_69,Angle, solid>>
+|500
+|1
+|sr
+
+|<<units_70,Electric capacitance>>
+|501
+|3
+|F
+
+|<<units_71,Electric conductance>>
+|502
+|4
+|S
+
+|<<units_72,Magnetic flux density>>
+|503
+|1
+|T
+
+|<<units_73,Luminous flux>>
+|504
+|1
+|lm
+
+|<<units_74,Illuminance>>
+|505
+|1
+|lx
+
+|<<units_75,Radioactivity>>
+|506
+|1
+|Bq
+
+|<<units_76,Energy dose>>
+|508
+|7
+|Gy
+
+|<<units_77,Proportion>>
+|507
+|5
+|1
+
+|<<units_78,Glomerular filtration rate>>
+|586
+|1
+|ml/min/1.73m²
+
+|<<units_79,Electric Potential Time>>
+|655
+|5
+|V·s
+
+|<<units_80,Time Fraction>>
+|709
+|11
+|
+
+|<<units_81,Refractive power>>
+|685
+|1
+|dioptre
+
+|<<units_82,Rate of Change, Pressure>>
+|708
+|4
+|
+
+|<<units_84,Rate of Change, Frequency>>
+|754
+|2
+|
+
+|<<units_85,Arbitrary>>
+|755
+|8
+|U
+
+|<<units_86,Medication dose rate>>
+|756
+|4
+|
+
+|<<units_87,Spectral power>>
+|757
+|1
+|µV²
+
+|<<units_88,Spectral power density>>
+|758
+|1
+|µV²/Hz
+
+|<<units_89,Pace>>
+|759
+|3
+|s/m
+
+|<<units_90,Enzyme activity>>
+|760
+|2
+|µmol/min
+
+|<<units_91,Flow rate (volume) per area>>
+|761
+|1
+|
+
+|<<units_92,Volume per area>>
+|762
+|1
+|
+
+|<<units_93,Mitotic count>>
+|763
+|9
+|
+
+|<<units_94,Length per area>>
+|764
+|2
+|
+
+|<<units_95,Concentration per volume>>
+|765
+|3
+|
+
+|===

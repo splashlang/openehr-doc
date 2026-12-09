@@ -1,0 +1,11 @@
+include::ROOT:partial$includes.adoc[]
+
+= integrity_check_algorithms
+
+A code set of xref:terminology:openehr-gen.adoc[openEHR]: 7 codes.
+
+Also named `openehr_integrity_check_algorithms`.
+
+== Codes
+
+include::ROOT:example$terminology/openehr/code_sets/integrity_check_algorithms.adoc[]

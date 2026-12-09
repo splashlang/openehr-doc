@@ -176,7 +176,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|original_language_validity: TV.code_set(TV.Code_set_id_languages).has_code(original_language);
+2+a|original_language_validity: xref:representation:definitions-gen.adoc#_class_tv[TV].code_set(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:iso-code_sets-iso_639-1-gen.adoc[Code_set_id_languages]).has_code(original_language);
 
 h|
 2+a|concept_code_validity: id_codes().has(concept_code);

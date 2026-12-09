@@ -1,0 +1,24 @@
+include::ROOT:partial$includes.adoc[]
+
+= IANA
+
+== Code sets
+
+* xref:terminology:iana-code_sets-character_sets-gen.adoc[character_sets]: 14 codes
+* xref:terminology:iana-code_sets-media_types-gen.adoc[media_types]: 112 codes
+
+== Code systems
+
+[cols="3,4,4",options="header"]
+|===
+|Namespace |Description |URI
+
+|xref:terminology:iana-code_sets-media_types-gen.adoc[media_types]
+|IANA media types
+|pass:c[http://iana.org/code_sets/media_types]
+
+|xref:terminology:iana-code_sets-character_sets-gen.adoc[character_sets]
+|IANA character sets
+|pass:c[http://iana.org/code_sets/character_sets]
+
+|===

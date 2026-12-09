@@ -1,0 +1,29 @@
+include::ROOT:partial$includes.adoc[]
+
+= term_mapping_purpose
+
+A value set of the xref:terminology:openehr-terminology-gen.adoc[openEHR terminology]: 4 concepts.
+
+[tabs%sync,sync-group-id=language]
+====
+en::
++
+include::ROOT:example$terminology/openehr/value_sets/term_mapping_purpose-en.adoc[]
+
+es::
++
+include::ROOT:example$terminology/openehr/value_sets/term_mapping_purpose-es.adoc[]
+
+ja::
++
+include::ROOT:example$terminology/openehr/value_sets/term_mapping_purpose-ja.adoc[]
+
+pt::
++
+include::ROOT:example$terminology/openehr/value_sets/term_mapping_purpose-pt.adoc[]
+
+zh::
++
+include::ROOT:example$terminology/openehr/value_sets/term_mapping_purpose-zh.adoc[]
+
+====

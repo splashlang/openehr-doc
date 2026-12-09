@@ -128,7 +128,7 @@ abstract class ENTRY [[/openehr-doc/latest/foundation/subject_record-gen.html#_c
         subject : PARTY_PROXY
         provider :? PARTY_PROXY
         language : CODE_PHRASE «iso.iso_639-1»
-        encoding : CODE_PHRASE «iana.character-sets»
+        encoding : CODE_PHRASE «iana.character_sets»
         workflow_id :? HIER_OBJECT_ID
         subject_is_self: Boolean
 }

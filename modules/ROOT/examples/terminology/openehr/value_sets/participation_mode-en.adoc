@@ -1,0 +1,101 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|193
+|not specified
+
+|216
+|face-to-face communication
+
+|223
+|interpreted face-to-face communication
+
+|217
+|signing (face-to-face)
+
+|195
+|live audiovisual; videoconference; videophone
+
+|198
+|videoconferencing
+
+|197
+|videophone
+
+|218
+|signing over video
+
+|224
+|interpreted video communication
+
+|194
+|asynchronous audiovisual; recorded video
+
+|196
+|recorded video
+
+|202
+|live audio-only; telephone; internet phone; teleconference
+
+|204
+|telephone
+
+|203
+|teleconference
+
+|205
+|internet telephone
+
+|222
+|interpreted audio-only
+
+|199
+|asynchronous audio-only; dictated; voice mail
+
+|200
+|dictated
+
+|201
+|voice-mail
+
+|212
+|live text-only; internet chat; SMS chat; interactive written note
+
+|213
+|internet chat
+
+|214
+|SMS chat
+
+|215
+|interactive written note
+
+|206
+|asynchronous text; email; fax; letter; handwritten note; SMS message
+
+|211
+|handwritten note
+
+|210
+|printed/typed letter
+
+|207
+|email
+
+|208
+|facsimile/telefax
+
+|221
+|translated text
+
+|209
+|SMS message
+
+|219
+|physically present
+
+|220
+|physically remote
+
+|===

@@ -131,7 +131,7 @@ major version).
 
 h|prop +
   
-|*original_language*: xref:representation:builtin_types-gen.adoc#_class_terminology_code[Terminology_code] «iso.iso_639-1»
+|*original_language*: xref:representation:builtin_types-gen.adoc#_class_terminology_code[Terminology_code] «xref:terminology:iso-code_sets-iso_639-1-gen.adoc[iso.iso_639-1]»
 a|Language in which this resource was initially authored. Although there is no language
 primacy of resources overall, the language of original authoring is required to ensure
 natural language translations can preserve quality. Language is relevant in both the
@@ -171,10 +171,10 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|invariant_adl_version_validity: BASIC_DEFINITIONS.valid_version(adl_version);
+2+a|invariant_adl_version_validity: xref:representation:definitions-gen.adoc#_class_basic_definitions[BASIC_DEFINITIONS].valid_version(adl_version);
 
 h|
-2+a|invariant_rm_release: BASIC_DEFINITIONS.valid_version(rm_release);
+2+a|invariant_rm_release: xref:representation:definitions-gen.adoc#_class_basic_definitions[BASIC_DEFINITIONS].valid_version(rm_release);
 
 h|
 2+a|description_validity: ∃ description;

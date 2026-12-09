@@ -1,0 +1,26 @@
+[cols="2,4,2,1,1,2",options="header"]
+|===
+|Unit |Name |Conversion |Coefficient |Primary |UCUM
+
+|min/km
+|minutes per kilometer
+|0.06
+|
+|
+|min/km
+
+|min/mile
+|minutes per mile
+|0.0372822715
+|
+|
+|pass:c[min/[mi_i\]]
+
+|s/m
+|seconds per meter
+|
+|
+|yes
+|s/m
+
+|===

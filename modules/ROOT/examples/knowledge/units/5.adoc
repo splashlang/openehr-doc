@@ -1,0 +1,131 @@
+[cols="2,4,2,1,1,2",options="header"]
+|===
+|Unit |Name |Conversion |Coefficient |Primary |UCUM
+
+|% body
+|
+|1
+|
+|
+|pass:c[%{Body}]
+
+|% head, neck
+|
+|0.11
+|
+|
+|pass:c[%{HeadNeck}]
+
+|% lower limb
+|
+|0.22
+|
+|
+|pass:c[%{LowerLimb}]
+
+|% trunk
+|
+|0.22
+|
+|
+|pass:c[%{Trunk}]
+
+|% upper limb
+|
+|0.11
+|
+|
+|pass:c[%{UpperLimb}]
+
+|acre (Imperial)
+|
+|4047
+|
+|
+|pass:c[[acr_br\]]
+
+|acre (US)
+|
+|4047
+|
+|
+|pass:c[[acr_US\]]
+
+|ar
+|are
+|1
+|
+|
+|ar
+
+|cm²
+|
+|1
+|-4
+|
+|cm2
+
+|ft²
+|
+|0.0929
+|
+|
+|pass:c[[sft_i\]]
+
+|hectare
+|hectare
+|1
+|5
+|
+|har
+
+|in²
+|
+|6.452
+|-4
+|
+|pass:c[[sin_i\]]
+
+|mile² (US)
+|square mile (US)
+|2.59
+|6
+|
+|pass:c[[smi_us\]]
+
+|mm²
+|
+|1
+|-6
+|
+|mm2
+
+|m²
+|square meter
+|1
+|
+|yes
+|m2
+
+|yd²
+|
+|0.8361
+|
+|
+|pass:c[[syd_i\]]
+
+|µm²
+|
+|1
+|-12
+|
+|um2
+
+|HPF
+|High power field
+|0
+|
+|
+|pass:c[[HPF\]]
+
+|===

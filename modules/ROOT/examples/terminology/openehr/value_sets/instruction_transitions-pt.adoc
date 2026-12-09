@@ -1,0 +1,65 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|535
+|iniciar
+
+|536
+|planear etapa
+
+|537
+|adiar
+
+|538
+|restaurar
+
+|166
+|cancelar
+
+|542
+|etapa adiada
+
+|539
+|agendar
+
+|534
+|etapa agendada
+
+|540
+|iniciar
+
+|541
+|executar
+
+|543
+|etapa activa
+
+|544
+|suspender
+
+|545
+|etapa suspensa
+
+|546
+|retomar
+
+|547
+|abortar
+
+|548
+|terminar
+
+|549
+|tempo esgotado
+
+|550
+|notificação abortada
+
+|551
+|notificação concluída
+
+|552
+|notificação cancelada
+
+|===

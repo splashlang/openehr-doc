@@ -1,0 +1,29 @@
+include::ROOT:partial$includes.adoc[]
+
+= openEHR terminology
+
+The concepts of the terminology of xref:terminology:openehr-gen.adoc[openEHR], with their rubrics, in each language, and their value sets.
+
+[tabs%sync,sync-group-id=language]
+====
+en::
++
+include::ROOT:example$terminology/openehr/terminology/concepts-en.adoc[]
+
+es::
++
+include::ROOT:example$terminology/openehr/terminology/concepts-es.adoc[]
+
+ja::
++
+include::ROOT:example$terminology/openehr/terminology/concepts-ja.adoc[]
+
+pt::
++
+include::ROOT:example$terminology/openehr/terminology/concepts-pt.adoc[]
+
+zh::
++
+include::ROOT:example$terminology/openehr/terminology/concepts-zh.adoc[]
+
+====

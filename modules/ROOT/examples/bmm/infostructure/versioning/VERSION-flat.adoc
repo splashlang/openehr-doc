@@ -52,7 +52,7 @@ h|
 2+a|preceding_version_uid_validity: uid.version_tree_id().is_first() ⊻ ∃ preceding_version_uid;
 
 h|
-2+a|lifecycle_state__valid: ∃ lifecycle_state ∧ TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_version_lifecycle_state, lifecycle_state.defining_code.code_string);
+2+a|lifecycle_state__valid: ∃ lifecycle_state ∧ xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-value_sets-version_lifecycle_state-gen.adoc[Value_set_id_version_lifecycle_state], lifecycle_state.defining_code.code_string);
 
 
 |===

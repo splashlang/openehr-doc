@@ -52,7 +52,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|result_valid: schema_id = BMM_DEFINITIONS.create_schema_id(meta_data.item_at_key(BMM_DEFINITIONS.Metadata_rm_publisher), meta_data.item_at_key(BMM_DEFINITIONS.Metadata_schema_name), meta_data.item_at_key(BMM_DEFINITIONS.Metadata_rm_release));
+2+a|result_valid: schema_id = xref:languages:bmm-gen.adoc#_class_bmm_definitions[BMM_DEFINITIONS].create_schema_id(meta_data.item_at_key(xref:languages:bmm-gen.adoc#_class_bmm_definitions[BMM_DEFINITIONS].Metadata_rm_publisher), meta_data.item_at_key(xref:languages:bmm-gen.adoc#_class_bmm_definitions[BMM_DEFINITIONS].Metadata_schema_name), meta_data.item_at_key(xref:languages:bmm-gen.adoc#_class_bmm_definitions[BMM_DEFINITIONS].Metadata_rm_release));
 
 
 |===

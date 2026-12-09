@@ -15,14 +15,14 @@ h|
 
 h|prop +
   0..1
-|*charset*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «iana.character-sets»
+|*charset*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «xref:terminology:iana-code_sets-character_sets-gen.adoc[iana.character_sets]»
 a|Name of character encoding scheme in which this value is encoded. Coded from openEHR Code
 Set character sets . Unicode is the default assumption in openEHR, with UTF-8 being the
 assumed encoding. This attribute allows for variations from these assumptions.
 
 h|prop +
   0..1
-|*language*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «iso.iso_639-1»
+|*language*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «xref:terminology:iso-code_sets-iso_639-1-gen.adoc[iso.iso_639-1]»
 a|Optional indicator of the localised language in which the data is written, if relevant.
 Coded from openEHR Code Set `languages`.
 
@@ -30,10 +30,10 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|language_valid: ∃ language ⇒ TV.code_set(TV.Code_set_id_languages).has_code(language.code_string);
+2+a|language_valid: ∃ language ⇒ xref:representation:definitions-gen.adoc#_class_tv[TV].code_set(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:iso-code_sets-iso_639-1-gen.adoc[Code_set_id_languages]).has_code(language.code_string);
 
 h|
-2+a|charset_valid: ∃ charset ⇒ TV.code_set(TV.Code_set_id_character_sets).has_code(charset.code_string);
+2+a|charset_valid: ∃ charset ⇒ xref:representation:definitions-gen.adoc#_class_tv[TV].code_set(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:iana-code_sets-character_sets-gen.adoc[Code_set_id_character_sets]).has_code(charset.code_string);
 
 
 |===

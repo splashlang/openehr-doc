@@ -1,0 +1,153 @@
+include::ROOT:partial$includes.adoc[]
+
+= Code systems
+
+The code systems of the terminology repository (`code_systems.csv`), and their other names (`code_system_aliases.csv`).
+
+== Registry
+
+[cols="2,3,4,4,4",options="header"]
+|===
+|Issuer |Namespace |Description |URI |FHIR
+
+|xref:terminology:iso-gen.adoc[iso]
+|xref:terminology:iso-code_sets-iso_3166-1-alpha2-gen.adoc[iso_3166-1-alpha2]
+|2-character ISO country codes
+|pass:c[http://iso.org/code_sets/iso_3166-1-alpha2]
+|http://hl7.org/fhir/ValueSet/iso3166-1-2
+
+|xref:terminology:iso-gen.adoc[iso]
+|pass:c[iso_3166-1-alpha3]
+|3-character ISO country codes
+|pass:c[http://iso.org/code_sets/iso_3166-1-alpha3]
+|http://hl7.org/fhir/ValueSet/iso3166-1-3
+
+|xref:terminology:iso-gen.adoc[iso]
+|xref:terminology:iso-code_sets-iso_639-1-gen.adoc[iso_639-1]
+|2-character ISO language codes
+|pass:c[http://iso.org/code_sets/iso_639-1]
+|http://terminology.hl7.org/CodeSystem/iso639-1
+
+|xref:terminology:iso-gen.adoc[iso]
+|pass:c[iso_639-3]
+|3-character ISO language codes
+|pass:c[http://iso.org/code_sets/iso_639-3]
+|http://terminology.hl7.org/CodeSystem/iso639-3
+
+|xref:terminology:iana-gen.adoc[iana]
+|xref:terminology:iana-code_sets-media_types-gen.adoc[media_types]
+|IANA media types
+|pass:c[http://iana.org/code_sets/media_types]
+|http://terminology.hl7.org/CodeSystem/v3-mediaType
+
+|xref:terminology:iana-gen.adoc[iana]
+|xref:terminology:iana-code_sets-character_sets-gen.adoc[character_sets]
+|IANA character sets
+|pass:c[http://iana.org/code_sets/character_sets]
+|http://terminology.hl7.org/CodeSystem/v3-Charset
+
+|loinc
+|loinc
+|LOINC terminology system (Regenstrief)
+|http://loinc.org
+|
+
+|snomed
+|snomed
+|SNOMED terminology system (SNOMED International)
+|http://snomed.info/sct
+|
+
+|rxnorm
+|rxnorm
+|RxNorm medications terminology (NLM)
+|http://www.nlm.nih.gov/research/umls/rxnorm
+|
+
+|hl7
+|cvx
+|CDC CVX vaccine terminology (HL7)
+|http://hl7.org/fhir/sid/cvx
+|http://hl7.org/fhir/sid/cvx/
+
+|hl7
+|ndc
+|FDA NDC drug codes terminology (HL7)
+|http://hl7.org/fhir/sid/ndc
+|http://hl7.org/fhir/sid/ndc/
+
+|xref:terminology:openehr-gen.adoc[openehr]
+|openehr
+|openEHR terminology and value sets (openEHR International)
+|http://openehr.org
+|
+
+|ucum
+|ucum
+|Unified Code for Units of Measure (Regenstrief.org)
+|http://ucum.org
+|
+
+|splash
+|splash
+|SPLASH terminology and value sets (SPLASH)
+|http://splashform.org
+|
+
+|===
+
+== Aliases
+
+[cols="3,2,3",options="header"]
+|===
+|Alias |Issuer |Namespace
+
+|SNOMED-CT
+|snomed
+|snomed
+
+|pass:c[SNOMED_CT]
+|snomed
+|snomed
+
+|SNOMEDCT
+|snomed
+|snomed
+
+|LNC
+|loinc
+|loinc
+
+|LNC205
+|loinc
+|loinc
+
+|pass:c[ISO_3166-1]
+|xref:terminology:iso-gen.adoc[iso]
+|xref:terminology:iso-code_sets-iso_3166-1-alpha2-gen.adoc[iso_3166-1-alpha2]
+
+|pass:c[ISO_3166-1-alpha-2]
+|xref:terminology:iso-gen.adoc[iso]
+|xref:terminology:iso-code_sets-iso_3166-1-alpha2-gen.adoc[iso_3166-1-alpha2]
+
+|pass:c[IANA_media-types]
+|xref:terminology:iana-gen.adoc[iana]
+|xref:terminology:iana-code_sets-media_types-gen.adoc[media_types]
+
+|pass:c[IANA_character-sets]
+|xref:terminology:iana-gen.adoc[iana]
+|xref:terminology:iana-code_sets-character_sets-gen.adoc[character_sets]
+
+|pass:c[openehr_compression_algorithms]
+|xref:terminology:openehr-gen.adoc[openehr]
+|xref:terminology:openehr-code_sets-compression_algorithms-gen.adoc[compression_algorithms]
+
+|pass:c[openehr_integrity_check_algorithms]
+|xref:terminology:openehr-gen.adoc[openehr]
+|xref:terminology:openehr-code_sets-integrity_check_algorithms-gen.adoc[integrity_check_algorithms]
+
+|pass:c[openehr_normal_statuses]
+|xref:terminology:openehr-gen.adoc[openehr]
+|xref:terminology:openehr-code_sets-normal_statuses-gen.adoc[normal_statuses]
+
+|===

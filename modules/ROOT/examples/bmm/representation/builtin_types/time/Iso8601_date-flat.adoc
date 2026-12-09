@@ -126,13 +126,13 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|year_valid: Time_definitions.valid_year(year());
+2+a|year_valid: xref:representation:definitions-gen.adoc#_class_time_definitions[Time_definitions].valid_year(year());
 
 h|
-2+a|month_valid: ¬ month_unknown() ⇒ Time_definitions.valid_month(month());
+2+a|month_valid: ¬ month_unknown() ⇒ xref:representation:definitions-gen.adoc#_class_time_definitions[Time_definitions].valid_month(month());
 
 h|
-2+a|day_valid: ¬ day_unknown() ⇒ Time_definitions.valid_day(year(), month(), day());
+2+a|day_valid: ¬ day_unknown() ⇒ xref:representation:definitions-gen.adoc#_class_time_definitions[Time_definitions].valid_day(year(), month(), day());
 
 h|
 2+a|partial_validity: month_unknown() ⇒ day_unknown();

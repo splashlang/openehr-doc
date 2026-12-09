@@ -1,0 +1,65 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|535
+|initiate
+
+|536
+|plan step
+
+|537
+|postpone
+
+|538
+|restore
+
+|166
+|cancel
+
+|542
+|postponed step
+
+|539
+|schedule
+
+|534
+|scheduled step
+
+|540
+|start
+
+|541
+|do
+
+|543
+|active step
+
+|544
+|suspend
+
+|545
+|suspended step
+
+|546
+|resume
+
+|547
+|abort
+
+|548
+|finish
+
+|549
+|time out
+
+|550
+|notify aborted
+
+|551
+|notify completed
+
+|552
+|notify cancelled
+
+|===

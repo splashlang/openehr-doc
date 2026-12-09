@@ -1,0 +1,29 @@
+include::ROOT:partial$includes.adoc[]
+
+= participation_function
+
+A value set of the xref:terminology:openehr-terminology-gen.adoc[openEHR terminology]: 1 concepts.
+
+[tabs%sync,sync-group-id=language]
+====
+en::
++
+include::ROOT:example$terminology/openehr/value_sets/participation_function-en.adoc[]
+
+es::
++
+include::ROOT:example$terminology/openehr/value_sets/participation_function-es.adoc[]
+
+ja::
++
+include::ROOT:example$terminology/openehr/value_sets/participation_function-ja.adoc[]
+
+pt::
++
+include::ROOT:example$terminology/openehr/value_sets/participation_function-pt.adoc[]
+
+zh::
++
+include::ROOT:example$terminology/openehr/value_sets/participation_function-zh.adoc[]
+
+====

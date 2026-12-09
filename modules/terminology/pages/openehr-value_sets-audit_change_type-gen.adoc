@@ -1,0 +1,29 @@
+include::ROOT:partial$includes.adoc[]
+
+= audit_change_type
+
+A value set of the xref:terminology:openehr-terminology-gen.adoc[openEHR terminology]: 9 concepts.
+
+[tabs%sync,sync-group-id=language]
+====
+en::
++
+include::ROOT:example$terminology/openehr/value_sets/audit_change_type-en.adoc[]
+
+es::
++
+include::ROOT:example$terminology/openehr/value_sets/audit_change_type-es.adoc[]
+
+ja::
++
+include::ROOT:example$terminology/openehr/value_sets/audit_change_type-ja.adoc[]
+
+pt::
++
+include::ROOT:example$terminology/openehr/value_sets/audit_change_type-pt.adoc[]
+
+zh::
++
+include::ROOT:example$terminology/openehr/value_sets/audit_change_type-zh.adoc[]
+
+====

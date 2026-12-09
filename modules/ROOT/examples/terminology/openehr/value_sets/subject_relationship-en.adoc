@@ -1,0 +1,113 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|0
+|self
+
+|3
+|foetus
+
+|10
+|mother
+
+|9
+|father
+
+|6
+|donor
+
+|253
+|unknown
+
+|261
+|adopted daughter
+
+|260
+|adopted son
+
+|259
+|adoptive father
+
+|258
+|adoptive mother
+
+|256
+|biological father
+
+|255
+|biological mother
+
+|23
+|brother
+
+|28
+|child
+
+|265
+|cohabitee
+
+|257
+|cousin
+
+|29
+|daughter
+
+|264
+|guardian
+
+|39
+|maternal aunt
+
+|8
+|maternal grandfather
+
+|7
+|maternal grandmother
+
+|38
+|maternal uncle
+
+|189
+|neonate
+
+|254
+|parent
+
+|22
+|partner/spouse
+
+|41
+|paternal aunt
+
+|36
+|paternal grandfather
+
+|37
+|paternal grandmother
+
+|40
+|paternal uncle
+
+|27
+|sibling
+
+|24
+|sister
+
+|31
+|son
+
+|263
+|step father
+
+|262
+|step mother
+
+|25
+|step or half brother
+
+|26
+|step or half sister
+
+|===

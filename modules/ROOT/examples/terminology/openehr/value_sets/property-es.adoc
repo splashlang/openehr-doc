@@ -1,0 +1,278 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|339
+|Aceleración
+
+|342
+|Aceleración, angular
+
+|381
+|Cantidad (equivalente)
+
+|384
+|Cantidad (mol)
+
+|497
+|Ángulo, plano
+
+|500
+|Ángulo, sólido
+
+|335
+|Área
+
+|119
+|Concentración
+
+|765
+|Concentración por volumen
+
+|350
+|Densidad
+
+|362
+|Coeficiente de difusión
+
+|501
+|Capacidad eléctrica
+
+|498
+|Carga eléctrica
+
+|502
+|Conductancia eléctrica
+
+|334
+|Corriente eléctrica
+
+|377
+|Intensidad del campo eléctrico
+
+|655
+|Potencial eléctrico
+
+|121
+|Energía
+
+|366
+|Densidad de energía
+
+|508
+|Dosis de energía
+
+|365
+|Energía por área
+
+|364
+|Energía, lineal
+
+|761
+|Caudal (volumen) por área
+
+|347
+|Caudal, masa
+
+|352
+|Caudal, masa/fuerza
+
+|351
+|Caudal, amsa/volumen
+
+|126
+|Caudal, volumen
+
+|348
+|Flujo, masa
+
+|355
+|Fuerza
+
+|358
+|Fuerza por masa
+
+|357
+|Fuerza, cuerpo
+
+|382
+|Frecuencia
+
+|586
+|Tasa de filtración glomerular
+
+|373
+|Coeficiente de transferencia de calor
+
+|505
+|Iluminancia
+
+|379
+|Inductancia
+
+|122
+|Longitud
+
+|764
+|Longitud por área
+
+|499
+|Intensidad de luz
+
+|123
+|Volumen sonoro
+
+|504
+|Flujo luminoso
+
+|378
+|Flujo magnético
+
+|503
+|Densidad de flujo magnético
+
+|124
+|Masa
+
+|385
+|Masa (IU)
+
+|445
+|Masa (Unidades)
+
+|349
+|Masa por área
+
+|763
+|Recuento mitótico
+
+|344
+|Momento de inercia, área
+
+|345
+|Momento de inercia, masa
+
+|340
+|Impulso
+
+|346
+|Impulso, caudal
+
+|343
+|Impulso, angular
+
+|363
+|Potencia
+
+|369
+|Densidad de potencia
+
+|368
+|Flujo de potencia
+
+|367
+|Potencia, lineal
+
+|125
+|Presión
+
+|507
+|Proporción
+
+|380
+|Real calificado
+
+|506
+|Radioactividad
+
+|375
+|Resistencia
+
+|370
+|Energía específica
+
+|371
+|Calor específico, constante de gas
+
+|337
+|Superficie específica
+
+|336
+|Volumen específico
+
+|354
+|Peso específico
+
+|356
+|Tensión superficial
+
+|127
+|Temperatura
+
+|372
+|Conductividad térmica
+
+|128
+|Tiempo
+
+|359
+|Torque
+
+|338
+|Velocidad
+
+|341
+|Velocidad, angular
+
+|360
+|Viscosidad, dinámica
+
+|361
+|Viscosidad, cinemática
+
+|374
+|Voltaje, eléctrico
+
+|129
+|Volumen
+
+|762
+|Volumen por área
+
+|130
+|Trabajo
+
+|685
+|Poder refractivo
+
+|118
+|pass:c[<no asignado>]
+
+|709
+|Fracción de tiempo
+
+|708
+|Tasa de variación, presión
+
+|754
+|Tasa de variación, frecuencia
+
+|755
+|Arbitrario
+
+|756
+|Dosis de medicación
+
+|757
+|Potencia espectral
+
+|758
+|Densidad espectral de potencia
+
+|759
+|Ritmo
+
+|760
+|Actividad enzimática
+
+|===

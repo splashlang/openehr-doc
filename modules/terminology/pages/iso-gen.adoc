@@ -1,0 +1,32 @@
+include::ROOT:partial$includes.adoc[]
+
+= ISO
+
+== Code sets
+
+* xref:terminology:iso-code_sets-iso_3166-1-alpha2-gen.adoc[iso_3166-1-alpha2]: 250 codes
+* xref:terminology:iso-code_sets-iso_639-1-gen.adoc[iso_639-1]: 255 codes
+
+== Code systems
+
+[cols="3,4,4",options="header"]
+|===
+|Namespace |Description |URI
+
+|xref:terminology:iso-code_sets-iso_3166-1-alpha2-gen.adoc[iso_3166-1-alpha2]
+|2-character ISO country codes
+|pass:c[http://iso.org/code_sets/iso_3166-1-alpha2]
+
+|pass:c[iso_3166-1-alpha3]
+|3-character ISO country codes
+|pass:c[http://iso.org/code_sets/iso_3166-1-alpha3]
+
+|xref:terminology:iso-code_sets-iso_639-1-gen.adoc[iso_639-1]
+|2-character ISO language codes
+|pass:c[http://iso.org/code_sets/iso_639-1]
+
+|pass:c[iso_639-3]
+|3-character ISO language codes
+|pass:c[http://iso.org/code_sets/iso_639-3]
+
+|===

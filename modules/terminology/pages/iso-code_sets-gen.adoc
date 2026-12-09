@@ -1,0 +1,19 @@
+include::ROOT:partial$includes.adoc[]
+
+= Code sets
+
+The code sets of xref:terminology:iso-gen.adoc[ISO].
+
+[cols="3,4,1",options="header"]
+|===
+|Code set |Description |Codes
+
+|xref:terminology:iso-code_sets-iso_3166-1-alpha2-gen.adoc[iso_3166-1-alpha2]
+|2-character ISO country codes
+|250
+
+|xref:terminology:iso-code_sets-iso_639-1-gen.adoc[iso_639-1]
+|2-character ISO language codes
+|255
+
+|===

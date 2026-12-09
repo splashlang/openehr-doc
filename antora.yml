@@ -7,6 +7,8 @@ nav:
   - modules/domain-healthcare/nav-gen.adoc
   - modules/infostructure/nav-gen.adoc
   - modules/languages/nav-gen.adoc
+  - modules/terminology/nav-gen.adoc
+  - modules/knowledge/nav-gen.adoc
 
 asciidoc:
   attributes:
@@ -17,6 +19,4 @@ asciidoc:
     chapter-refsig: Section
     xrefstyle: short
     icons: font
-
-
 

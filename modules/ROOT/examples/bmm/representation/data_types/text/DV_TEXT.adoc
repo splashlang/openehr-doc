@@ -81,10 +81,10 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|language_valid: ∃ language ⇒ TV.code_set(TV.Code_set_id_languages).has_code(language.code_string);
+2+a|language_valid: ∃ language ⇒ xref:representation:definitions-gen.adoc#_class_tv[TV].code_set(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:iso-code_sets-iso_639-1-gen.adoc[Code_set_id_languages]).has_code(language.code_string);
 
 h|
-2+a|encoding_valid: ∃ encoding ⇒ TV.code_set(TV.Code_set_id_character_sets).has_code(encoding.code_string);
+2+a|encoding_valid: ∃ encoding ⇒ xref:representation:definitions-gen.adoc#_class_tv[TV].code_set(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:iana-code_sets-character_sets-gen.adoc[Code_set_id_character_sets]).has_code(encoding.code_string);
 
 h|
 2+a|mappings_valid: ∃ mappings ⇒ ¬ mappings.is_empty();

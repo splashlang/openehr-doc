@@ -1,0 +1,23 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|803
+|registo de saúde electrónico em openEHR
+
+|804
+|openEHR demográfico
+
+|805
+|Sincronização openEHR
+
+|806
+|openEHR genérico
+
+|807
+|Registro electrónico médico genérico
+
+|808
+|Outro
+
+|===

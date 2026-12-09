@@ -1,0 +1,152 @@
+[cols="2,4,2,1,1,2",options="header"]
+|===
+|Unit |Name |Conversion |Coefficient |Primary |UCUM
+
+|atm
+|
+|1.01325
+|5
+|
+|atm
+
+|bar
+|bar
+|1
+|5
+|
+|bar
+
+|mmH₂O
+|millimeters of water column
+|9.80665
+|
+|
+|pass:c[mm[H2O\]]
+
+|cmH₂O
+|centimeters of water column
+|98.0665
+|
+|
+|pass:c[cm[H2O\]]
+
+|mH₂O
+|meters of water column
+|9806.65
+|
+|
+|pass:c[m[H2O\]]
+
+|dyn/cm²
+|
+|1
+|-1
+|
+|dyn/cm2
+
+|ftH₂O
+|feet of water column
+|2989.06692
+|
+|
+|pass:c[[ft_i'H2O\]]
+
+|inHg
+|inches of mercury
+|3386.3788
+|
+|
+|pass:c[[in_i'Hg\]]
+
+|inH₂O
+|inches of water column
+|249.08891
+|
+|
+|pass:c[[in_i'H2O\]]
+
+|kgf/m²
+|kilogram force per square meter
+|9.80665
+|
+|
+|kgf/m2
+
+|daPa
+|decaPascal
+|1
+|1
+|
+|daPa
+
+|hPa
+|hectoPascal
+|1
+|2
+|
+|hPa
+
+|kPa
+|kiloPascal
+|1
+|3
+|
+|kPa
+
+|lbf/ft²
+|pounds force per square foot
+|47.88
+|
+|
+|pass:c[[lbf_av\]/[ft_i\]2]
+
+|psi
+|pounds per square inch
+|6894.75729316836
+|
+|
+|pass:c[[psi\]]
+
+|mbar
+|millibar
+|1
+|2
+|
+|mbar
+
+|mmHg
+|millimeters of mercury
+|133.322
+|
+|
+|pass:c[mm[Hg\]]
+
+|N/m²
+|Newtons per square meter
+|
+|
+|yes
+|N/m2
+
+|Pa
+|Pascal
+|1
+|
+|
+|Pa
+
+|pdl/ft²
+|poundal per square foot
+|1.48816394356955
+|
+|
+|pass:c[([lb_av\].[ft_i\]/s2)/[sft_i\]]
+
+|ton/in²
+|short tons force per square inch
+|13789514.5863367
+|
+|
+|pass:c[2000[lbf_av\]/[sin_i\]]
+
+|===

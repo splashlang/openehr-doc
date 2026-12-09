@@ -1,0 +1,30 @@
+include::ROOT:partial$includes.adoc[]
+
+= iso_3166-1-alpha2
+
+A code set of xref:terminology:iso-gen.adoc[ISO]: 250 codes.
+
+[cols="1,4"]
+|===
+|*Namespace*
+|pass:c[iso_3166-1-alpha2]
+
+|*Description*
+|2-character ISO country codes
+
+|*URI*
+|pass:c[http://iso.org/code_sets/iso_3166-1-alpha2]
+
+|*Code URI root*
+|pass:c[http://iso.org/code_sets/iso_3166-1-alpha2/]
+
+|*FHIR*
+|http://hl7.org/fhir/ValueSet/iso3166-1-2
+
+|===
+
+Also named `ISO_3166-1`, `ISO_3166-1-alpha-2`.
+
+== Codes
+
+include::ROOT:example$terminology/iso/code_sets/iso_3166-1-alpha2.adoc[]

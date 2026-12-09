@@ -1,0 +1,17 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|669
+|salud pública
+
+|670
+|reembolso
+
+|671
+|investigación
+
+|672
+|interoperabilidad
+
+|===

@@ -154,7 +154,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|math_function_validity: TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_event_math_function, math_function.defining_code.code_string);
+2+a|math_function_validity: xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-value_sets-event_math_function-gen.adoc[Value_set_id_event_math_function], math_function.defining_code.code_string);
 
 h|
 2+a|interval_start_time_valid: interval_start_time() = time - width;

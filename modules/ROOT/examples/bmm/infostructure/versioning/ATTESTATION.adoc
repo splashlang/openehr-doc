@@ -57,7 +57,7 @@ h|
 2+a|items_valid: ∃ items ⇒ ¬ items.is_empty();
 
 h|
-2+a|reason_valid: reason is_a DV_CODED_TEXT ⇒ TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_attestation_reason, reason.defining_code.code_string);
+2+a|reason_valid: reason is_a xref:representation:data_types-gen.adoc#_class_dv_coded_text[DV_CODED_TEXT] ⇒ xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-value_sets-attestation_reason-gen.adoc[Value_set_id_attestation_reason], reason.defining_code.code_string);
 
 
 |===

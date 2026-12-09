@@ -1,0 +1,23 @@
+include::ROOT:partial$includes.adoc[]
+
+= Code sets
+
+The code sets of xref:terminology:openehr-gen.adoc[openEHR].
+
+[cols="3,4,1",options="header"]
+|===
+|Code set |Description |Codes
+
+|xref:terminology:openehr-code_sets-compression_algorithms-gen.adoc[compression_algorithms]
+|
+|5
+
+|xref:terminology:openehr-code_sets-integrity_check_algorithms-gen.adoc[integrity_check_algorithms]
+|
+|7
+
+|xref:terminology:openehr-code_sets-normal_statuses-gen.adoc[normal_statuses]
+|
+|7
+
+|===

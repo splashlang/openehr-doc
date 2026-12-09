@@ -1,0 +1,30 @@
+include::ROOT:partial$includes.adoc[]
+
+= media_types
+
+A code set of xref:terminology:iana-gen.adoc[IANA]: 112 codes.
+
+[cols="1,4"]
+|===
+|*Namespace*
+|pass:c[media_types]
+
+|*Description*
+|IANA media types
+
+|*URI*
+|pass:c[http://iana.org/code_sets/media_types]
+
+|*Code URI root*
+|pass:c[http://iana.org/code_sets/media_types/]
+
+|*FHIR*
+|http://terminology.hl7.org/CodeSystem/v3-mediaType
+
+|===
+
+Also named `IANA_media-types`.
+
+== Codes
+
+include::ROOT:example$terminology/iana/code_sets/media_types.adoc[]

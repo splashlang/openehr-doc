@@ -71,7 +71,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|type_validity: PROPORTION_KIND.valid_value(type);
+2+a|type_validity: xref:representation:data_types-gen.adoc#_class_proportion_kind[PROPORTION_KIND].valid_value(type);
 
 h|
 2+a|precision_validity: precision = 0 ⇒ is_integral();
@@ -80,13 +80,13 @@ h|
 2+a|is_integral_validity: is_integral() ⇒ (numerator.floor() = numerator ∧ denominator.floor() = denominator);
 
 h|
-2+a|fraction_validity: (type = PROPORTION_KIND.pk_fraction ∨ type = PROPORTION_KIND.pk_integer_fraction) ⇒ is_integral();
+2+a|fraction_validity: (type = xref:representation:data_types-gen.adoc#_class_proportion_kind[PROPORTION_KIND].pk_fraction ∨ type = xref:representation:data_types-gen.adoc#_class_proportion_kind[PROPORTION_KIND].pk_integer_fraction) ⇒ is_integral();
 
 h|
-2+a|unitary_validity: type = PROPORTION_KIND.pk_unitary ⇒ denominator = 1;
+2+a|unitary_validity: type = xref:representation:data_types-gen.adoc#_class_proportion_kind[PROPORTION_KIND].pk_unitary ⇒ denominator = 1;
 
 h|
-2+a|percent_validity: type = PROPORTION_KIND.pk_percent ⇒ denominator = 100;
+2+a|percent_validity: type = xref:representation:data_types-gen.adoc#_class_proportion_kind[PROPORTION_KIND].pk_percent ⇒ denominator = 100;
 
 h|
 2+a|valid_denominator: denominator ≠ 0.0;

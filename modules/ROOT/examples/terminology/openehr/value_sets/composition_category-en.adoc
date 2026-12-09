@@ -1,0 +1,17 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|431
+|persistent
+
+|451
+|episodic
+
+|433
+|event
+
+|815
+|report
+
+|===

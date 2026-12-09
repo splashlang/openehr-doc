@@ -1,0 +1,11 @@
+include::ROOT:partial$includes.adoc[]
+
+= normal_statuses
+
+A code set of xref:terminology:openehr-gen.adoc[openEHR]: 7 codes.
+
+Also named `openehr_normal_statuses`.
+
+== Codes
+
+include::ROOT:example$terminology/openehr/code_sets/normal_statuses.adoc[]

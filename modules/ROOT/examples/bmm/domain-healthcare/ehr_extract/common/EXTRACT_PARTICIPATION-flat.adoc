@@ -44,10 +44,10 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|function_valid: ∃ function ∧ function is_a DV_CODED_TEXT ⇒ TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_participation_function, function.defining_code.code_string);
+2+a|function_valid: ∃ function ∧ function is_a xref:representation:data_types-gen.adoc#_class_dv_coded_text[DV_CODED_TEXT] ⇒ xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-value_sets-participation_function-gen.adoc[Value_set_id_participation_function], function.defining_code.code_string);
 
 h|
-2+a|mode_valid: ∃ mode ∧ TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_participation_mode, mode.defining_code.code_string);
+2+a|mode_valid: ∃ mode ∧ xref:representation:definitions-gen.adoc#_class_tv[TV].has_value_set_code(xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-gen.adoc[Terminology_id_openehr], xref:representation:definitions-gen.adoc#_class_tv[TV].xref:terminology:openehr-value_sets-participation_mode-gen.adoc[Value_set_id_participation_mode], mode.defining_code.code_string);
 
 
 |===

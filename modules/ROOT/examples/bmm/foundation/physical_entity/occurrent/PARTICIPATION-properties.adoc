@@ -9,14 +9,14 @@ h|
 2+^h|*access*
 
 h|1
-|*function*: xref:representation:data_types-gen.adoc#_class_dv_text[DV_TEXT] «openehr.Participation_function»
+|*function*: xref:representation:data_types-gen.adoc#_class_dv_text[DV_TEXT] «xref:terminology:openehr-value_sets-participation_function-gen.adoc[openehr.Participation_function]»
 a|The function of the Party in this participation (note that a given party might participate
 in more than one way in a particular activity). This attribute should be coded, but cannot
 be limited to the HL7v3:ParticipationFunction vocabulary, since it is too limited and
 hospital-oriented.
 
 h|0..1
-|*mode*: xref:representation:data_types-gen.adoc#_class_dv_coded_text[DV_CODED_TEXT] «openehr.Participation_mode»
+|*mode*: xref:representation:data_types-gen.adoc#_class_dv_coded_text[DV_CODED_TEXT] «xref:terminology:openehr-value_sets-participation_mode-gen.adoc[openehr.Participation_mode]»
 a|Optional field for recording the 'mode' of the performer / activity interaction, e.g.
 present, by telephone, by email etc.
 

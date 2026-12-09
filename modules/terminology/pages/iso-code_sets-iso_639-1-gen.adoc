@@ -1,0 +1,28 @@
+include::ROOT:partial$includes.adoc[]
+
+= iso_639-1
+
+A code set of xref:terminology:iso-gen.adoc[ISO]: 255 codes.
+
+[cols="1,4"]
+|===
+|*Namespace*
+|pass:c[iso_639-1]
+
+|*Description*
+|2-character ISO language codes
+
+|*URI*
+|pass:c[http://iso.org/code_sets/iso_639-1]
+
+|*Code URI root*
+|pass:c[http://iso.org/code_sets/iso_639-1/]
+
+|*FHIR*
+|http://terminology.hl7.org/CodeSystem/iso639-1
+
+|===
+
+== Codes
+
+include::ROOT:example$terminology/iso/code_sets/iso_639-1.adoc[]

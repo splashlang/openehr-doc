@@ -1,0 +1,47 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|225
+|hogar
+
+|227
+|atención de emergencia
+
+|228
+|atención médica primaria
+
+|229
+|atención primaria de enfermería
+
+|230
+|atención primaria de trabajadores de la salud
+
+|231
+|atención de partera
+
+|232
+|atención médica secundaria
+
+|233
+|atención secundaria de enfermería
+
+|234
+|atención secundaria de trabajadores de la salud
+
+|235
+|atención complementaria
+
+|236
+|atención dental
+
+|237
+|atención en casa de salud
+
+|802
+|salud mental
+
+|238
+|otros cuidados
+
+|===

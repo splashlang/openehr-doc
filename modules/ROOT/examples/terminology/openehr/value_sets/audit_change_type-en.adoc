@@ -1,0 +1,32 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|249
+|creation
+
+|250
+|amendment
+
+|251
+|modification
+
+|252
+|synthesis
+
+|523
+|deleted
+
+|666
+|attestation
+
+|816
+|restoration
+
+|817
+|format conversion
+
+|253
+|unknown
+
+|===

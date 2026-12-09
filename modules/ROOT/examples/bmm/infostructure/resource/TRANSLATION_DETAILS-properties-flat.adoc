@@ -9,7 +9,7 @@ h|
 2+^h|*access*
 
 h|1
-|*language*: xref:representation:builtin_types-gen.adoc#_class_terminology_code[Terminology_code] «iso.iso_639-1»
+|*language*: xref:representation:builtin_types-gen.adoc#_class_terminology_code[Terminology_code] «xref:terminology:iso-code_sets-iso_639-1-gen.adoc[iso.iso_639-1]»
 a|Language of the translation, encoded following the RFC 5646 standard, using ISO 639-1
 (two-character) language codes, e.g. "en". It may include a region subtag conforming to
 ISO 3166-1 alpha-2 (two-character country codes), e.g. "pt-br" for Brazilian Portuguese.

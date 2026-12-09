@@ -1,0 +1,47 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|225
+|cuidados domiciliários
+
+|227
+|cuidados de emergência
+
+|228
+|cuidados médicos primários
+
+|229
+|cuidados de enfermagem primários
+
+|230
+|cuidados de saúde primários
+
+|231
+|cuidados de obstetrícia
+
+|232
+|cuidados médicos secundários
+
+|233
+|cuidados de enfermagem secundários
+
+|234
+|cuidados de saúde especializada
+
+|235
+|cuidados de saúde complementares
+
+|236
+|cuidados dentários
+
+|237
+|cuidados em lares residenciais
+
+|802
+|cuidados de saúde mental
+
+|238
+|outros cuidados
+
+|===

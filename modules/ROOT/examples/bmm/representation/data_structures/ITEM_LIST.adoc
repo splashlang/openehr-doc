@@ -52,7 +52,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|valid_structure: ∀ i:items ¦ i is_a ELEMENT;
+2+a|valid_structure: ∀ i:items ¦ i is_a xref:representation:data_structures-gen.adoc#_class_element[ELEMENT];
 
 
 |===

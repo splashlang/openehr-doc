@@ -181,7 +181,7 @@ h|func
 other: xref:languages:aom2-gen.adoc#_class_c_object[C_OBJECT]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    result_valid: Result = ADL_CODE_DEFINITIONS.codes_conformant(node_id, other.node_id);
+    result_valid: Result = xref:languages:aom2-gen.adoc#_class_adl_code_definitions[ADL_CODE_DEFINITIONS].codes_conformant(node_id, other.node_id);
 
 a|True if this node id conforms to `other.node_id`, which includes the ids being
 identical; `other` is assumed to be in a flat archetype.

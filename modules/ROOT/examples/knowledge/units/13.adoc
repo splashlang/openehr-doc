@@ -1,0 +1,33 @@
+[cols="2,4,2,1,1,2",options="header"]
+|===
+|Unit |Name |Conversion |Coefficient |Primary |UCUM
+
+|rad/h
+|
+|2.78
+|-4
+|
+|rad/h
+
+|rad/min
+|
+|0.01667
+|
+|
+|rad/min
+
+|rad/s
+|
+|1
+|
+|yes
+|rad/s
+
+|rev/min
+|revolutions per minute
+|0.1047
+|
+|
+|pass:c[2[pi\]rad/min]
+
+|===

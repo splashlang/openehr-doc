@@ -1,0 +1,61 @@
+[cols="2,4,2,1,1,2",options="header"]
+|===
+|Unit |Name |Conversion |Coefficient |Primary |UCUM
+
+|U
+|enzyme unit
+|1
+|
+|yes
+|U
+
+|arb. unit
+|arbitrary unit
+|1
+|
+|yes
+|pass:c[[arb'U\]]
+
+|p.d.u.
+|procedure defined unit
+|1
+|
+|yes
+|pass:c[[arb'U\]{p.d.u.}]
+
+|SQ-U
+|standardized quality unit
+|1
+|
+|yes
+|pass:c[[arb'U\]{SQ-U}]
+
+|SQ-T
+|standardized quality unit tablet
+|1
+|
+|yes
+|pass:c[[arb'U\]{SQ-T}]
+
+|SQ-HDM
+|standardized quality unit house dust mite
+|1
+|
+|yes
+|pass:c[[arb'U\]{SQ-HDM}]
+
+|SQ-Bet
+|standardized quality unit betula
+|1
+|
+|yes
+|pass:c[[arb'U\]{SQ-Bet}]
+
+|CU
+|categorical unit
+|0
+|
+|yes
+|pass:c[[arb'U\]{CU}]
+
+|===

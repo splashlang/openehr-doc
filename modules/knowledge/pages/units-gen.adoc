@@ -1,0 +1,467 @@
+include::ROOT:partial$includes.adoc[]
+
+= Units
+
+The units of the measurable properties: 91 properties, 599 units.
+
+== Properties
+
+include::ROOT:example$knowledge/units/properties.adoc[]
+
+== Units
+
+[#units_0]
+=== Length
+
+include::ROOT:example$knowledge/units/0.adoc[]
+
+[#units_1]
+=== Mass
+
+include::ROOT:example$knowledge/units/1.adoc[]
+
+[#units_2]
+=== Time
+
+include::ROOT:example$knowledge/units/2.adoc[]
+
+[#units_3]
+=== Temperature
+
+include::ROOT:example$knowledge/units/3.adoc[]
+
+[#units_4]
+=== Electric current
+
+include::ROOT:example$knowledge/units/4.adoc[]
+
+[#units_5]
+=== Area
+
+include::ROOT:example$knowledge/units/5.adoc[]
+
+[#units_6]
+=== Volume
+
+include::ROOT:example$knowledge/units/6.adoc[]
+
+[#units_7]
+=== Flow Rate, Volume
+
+include::ROOT:example$knowledge/units/7.adoc[]
+
+[#units_8]
+=== Specific Volume
+
+include::ROOT:example$knowledge/units/8.adoc[]
+
+[#units_9]
+=== Specific Surface
+
+include::ROOT:example$knowledge/units/9.adoc[]
+
+[#units_10]
+=== Velocity
+
+include::ROOT:example$knowledge/units/10.adoc[]
+
+[#units_11]
+=== Acceleration
+
+include::ROOT:example$knowledge/units/11.adoc[]
+
+[#units_12]
+=== Momentum
+
+include::ROOT:example$knowledge/units/12.adoc[]
+
+[#units_13]
+=== Velocity, Angular
+
+include::ROOT:example$knowledge/units/13.adoc[]
+
+[#units_14]
+=== Acceleration, Angular
+
+include::ROOT:example$knowledge/units/14.adoc[]
+
+[#units_15]
+=== Momentum, Angular
+
+include::ROOT:example$knowledge/units/15.adoc[]
+
+[#units_16]
+=== Moment Inertia, Area
+
+include::ROOT:example$knowledge/units/16.adoc[]
+
+[#units_17]
+=== Moment Inertia, Mass
+
+include::ROOT:example$knowledge/units/17.adoc[]
+
+[#units_18]
+=== Momentum Flow Rate
+
+include::ROOT:example$knowledge/units/18.adoc[]
+
+[#units_19]
+=== Flow Rate, Mass
+
+include::ROOT:example$knowledge/units/19.adoc[]
+
+[#units_20]
+=== Flux, Mass
+
+include::ROOT:example$knowledge/units/20.adoc[]
+
+[#units_21]
+=== Mass per Area
+
+include::ROOT:example$knowledge/units/21.adoc[]
+
+[#units_22]
+=== Density
+
+include::ROOT:example$knowledge/units/22.adoc[]
+
+[#units_23]
+=== Flow Rate, Mass/Volume
+
+include::ROOT:example$knowledge/units/23.adoc[]
+
+[#units_24]
+=== Flow Rate, Mass/Force
+
+include::ROOT:example$knowledge/units/24.adoc[]
+
+[#units_26]
+=== Specific Weight
+
+include::ROOT:example$knowledge/units/26.adoc[]
+
+[#units_27]
+=== Force
+
+include::ROOT:example$knowledge/units/27.adoc[]
+
+[#units_28]
+=== Surface Tension
+
+include::ROOT:example$knowledge/units/28.adoc[]
+
+[#units_29]
+=== Pressure
+
+include::ROOT:example$knowledge/units/29.adoc[]
+
+[#units_30]
+=== Force, Body
+
+include::ROOT:example$knowledge/units/30.adoc[]
+
+[#units_31]
+=== Force per Mass
+
+include::ROOT:example$knowledge/units/31.adoc[]
+
+[#units_32]
+=== Torque
+
+include::ROOT:example$knowledge/units/32.adoc[]
+
+[#units_33]
+=== Viscosity, Dynamic
+
+include::ROOT:example$knowledge/units/33.adoc[]
+
+[#units_34]
+=== Viscosity, Kinematic
+
+include::ROOT:example$knowledge/units/34.adoc[]
+
+[#units_36]
+=== Diffusion Coefficient
+
+include::ROOT:example$knowledge/units/36.adoc[]
+
+[#units_37]
+=== Energy
+
+include::ROOT:example$knowledge/units/37.adoc[]
+
+[#units_38]
+=== Power
+
+include::ROOT:example$knowledge/units/38.adoc[]
+
+[#units_39]
+=== Energy, Linear
+
+include::ROOT:example$knowledge/units/39.adoc[]
+
+[#units_40]
+=== Energy per Area
+
+include::ROOT:example$knowledge/units/40.adoc[]
+
+[#units_41]
+=== Energy Density
+
+include::ROOT:example$knowledge/units/41.adoc[]
+
+[#units_42]
+=== Power, Linear
+
+include::ROOT:example$knowledge/units/42.adoc[]
+
+[#units_43]
+=== Power Flux
+
+include::ROOT:example$knowledge/units/43.adoc[]
+
+[#units_44]
+=== Power Density
+
+include::ROOT:example$knowledge/units/44.adoc[]
+
+[#units_45]
+=== Specific Energy
+
+include::ROOT:example$knowledge/units/45.adoc[]
+
+[#units_46]
+=== Specific Heat, Gas Constant
+
+include::ROOT:example$knowledge/units/46.adoc[]
+
+[#units_47]
+=== Thermal Conductivity
+
+include::ROOT:example$knowledge/units/47.adoc[]
+
+[#units_48]
+=== Heat Transfer Coefficient
+
+include::ROOT:example$knowledge/units/48.adoc[]
+
+[#units_49]
+=== Electric Potential
+
+include::ROOT:example$knowledge/units/49.adoc[]
+
+[#units_50]
+=== Resistance
+
+include::ROOT:example$knowledge/units/50.adoc[]
+
+[#units_52]
+=== Electric Field Strength
+
+include::ROOT:example$knowledge/units/52.adoc[]
+
+[#units_53]
+=== Magnetic Flux
+
+include::ROOT:example$knowledge/units/53.adoc[]
+
+[#units_54]
+=== Inductance
+
+include::ROOT:example$knowledge/units/54.adoc[]
+
+[#units_56]
+=== Qualified real
+
+include::ROOT:example$knowledge/units/56.adoc[]
+
+[#units_57]
+=== Mass (IU)
+
+include::ROOT:example$knowledge/units/57.adoc[]
+
+[#units_58]
+=== Amount (mole)
+
+include::ROOT:example$knowledge/units/58.adoc[]
+
+[#units_59]
+=== Concentration
+
+include::ROOT:example$knowledge/units/59.adoc[]
+
+[#units_60]
+=== Frequency
+
+include::ROOT:example$knowledge/units/60.adoc[]
+
+[#units_61]
+=== Sound pressure level
+
+include::ROOT:example$knowledge/units/61.adoc[]
+
+[#units_62]
+=== Amount (Eq)
+
+include::ROOT:example$knowledge/units/62.adoc[]
+
+[#units_63]
+=== Work
+
+include::ROOT:example$knowledge/units/63.adoc[]
+
+[#units_64]
+=== <not set>
+
+include::ROOT:example$knowledge/units/64.adoc[]
+
+[#units_65]
+=== Mass (Units)
+
+include::ROOT:example$knowledge/units/65.adoc[]
+
+[#units_66]
+=== Electric charge
+
+include::ROOT:example$knowledge/units/66.adoc[]
+
+[#units_67]
+=== Light intensity
+
+include::ROOT:example$knowledge/units/67.adoc[]
+
+[#units_68]
+=== Angle, plane
+
+include::ROOT:example$knowledge/units/68.adoc[]
+
+[#units_69]
+=== Angle, solid
+
+include::ROOT:example$knowledge/units/69.adoc[]
+
+[#units_70]
+=== Electric capacitance
+
+include::ROOT:example$knowledge/units/70.adoc[]
+
+[#units_71]
+=== Electric conductance
+
+include::ROOT:example$knowledge/units/71.adoc[]
+
+[#units_72]
+=== Magnetic flux density
+
+include::ROOT:example$knowledge/units/72.adoc[]
+
+[#units_73]
+=== Luminous flux
+
+include::ROOT:example$knowledge/units/73.adoc[]
+
+[#units_74]
+=== Illuminance
+
+include::ROOT:example$knowledge/units/74.adoc[]
+
+[#units_75]
+=== Radioactivity
+
+include::ROOT:example$knowledge/units/75.adoc[]
+
+[#units_76]
+=== Energy dose
+
+include::ROOT:example$knowledge/units/76.adoc[]
+
+[#units_77]
+=== Proportion
+
+include::ROOT:example$knowledge/units/77.adoc[]
+
+[#units_78]
+=== Glomerular filtration rate
+
+include::ROOT:example$knowledge/units/78.adoc[]
+
+[#units_79]
+=== Electric Potential Time
+
+include::ROOT:example$knowledge/units/79.adoc[]
+
+[#units_80]
+=== Time Fraction
+
+include::ROOT:example$knowledge/units/80.adoc[]
+
+[#units_81]
+=== Refractive power
+
+include::ROOT:example$knowledge/units/81.adoc[]
+
+[#units_82]
+=== Rate of Change, Pressure
+
+include::ROOT:example$knowledge/units/82.adoc[]
+
+[#units_84]
+=== Rate of Change, Frequency
+
+include::ROOT:example$knowledge/units/84.adoc[]
+
+[#units_85]
+=== Arbitrary
+
+include::ROOT:example$knowledge/units/85.adoc[]
+
+[#units_86]
+=== Medication dose rate
+
+include::ROOT:example$knowledge/units/86.adoc[]
+
+[#units_87]
+=== Spectral power
+
+include::ROOT:example$knowledge/units/87.adoc[]
+
+[#units_88]
+=== Spectral power density
+
+include::ROOT:example$knowledge/units/88.adoc[]
+
+[#units_89]
+=== Pace
+
+include::ROOT:example$knowledge/units/89.adoc[]
+
+[#units_90]
+=== Enzyme activity
+
+include::ROOT:example$knowledge/units/90.adoc[]
+
+[#units_91]
+=== Flow rate (volume) per area
+
+include::ROOT:example$knowledge/units/91.adoc[]
+
+[#units_92]
+=== Volume per area
+
+include::ROOT:example$knowledge/units/92.adoc[]
+
+[#units_93]
+=== Mitotic count
+
+include::ROOT:example$knowledge/units/93.adoc[]
+
+[#units_94]
+=== Length per area
+
+include::ROOT:example$knowledge/units/94.adoc[]
+
+[#units_95]
+=== Concentration per volume
+
+include::ROOT:example$knowledge/units/95.adoc[]
+

@@ -43,7 +43,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|value_valid: Time_definitions.valid_iso8601_date(value);
+2+a|value_valid: xref:representation:definitions-gen.adoc#_class_time_definitions[Time_definitions].valid_iso8601_date(value);
 
 
 |===

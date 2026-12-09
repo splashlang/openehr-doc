@@ -1,0 +1,23 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|803
+|openEHR EHR
+
+|804
+|openEHR Demographic
+
+|805
+|openEHR synchronisation
+
+|806
+|openEHR generic
+
+|807
+|generic EMR
+
+|808
+|other
+
+|===

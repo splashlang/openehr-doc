@@ -1,0 +1,11 @@
+include::ROOT:partial$includes.adoc[]
+
+= compression_algorithms
+
+A code set of xref:terminology:openehr-gen.adoc[openEHR]: 5 codes.
+
+Also named `openehr_compression_algorithms`.
+
+== Codes
+
+include::ROOT:example$terminology/openehr/code_sets/compression_algorithms.adoc[]

@@ -1,0 +1,17 @@
+[cols="1,5",options="header"]
+|===
+|Concept |Rubric
+
+|669
+|public health
+
+|670
+|reimbursement
+
+|671
+|research study
+
+|672
+|interoperability
+
+|===
