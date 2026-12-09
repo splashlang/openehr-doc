@@ -1,0 +1,23 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|builtin   *class Pair<T, U>*
+
+h|*Description*
+2+a|Ordered container that may contain duplicates.
+
+h|
+2+^h|*access*
+
+h|prop +
+  
+|*first*: T
+a|Return first element.
+
+h|prop +
+  
+|*second*: U
+a|Return second element.
+
+|===

@@ -13,6 +13,11 @@ h|*Inherit*
 h|
 2+^h|*access*
 
+h|override prop +
+  0..1
+|*parent*: xref:languages:aom2-gen.adoc#_class_c_complex_object[C_COMPLEX_OBJECT]
+a|
+
 h|prop +
   
 |*rm_attribute_name*: xref:representation:builtin_types-gen.adoc#_class_string[String]
@@ -56,7 +61,7 @@ h|func
 |*any_allowed* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    valid_result: Result = children.is_empty ∧ ¬ is_prohibited;
+    valid_result: Result = children.is_empty() ∧ ¬ is_prohibited();
 
 a|True if there is no effective constraint on the children of the RM attribute to which this
 `C_ATTRIBUTE` refers.
@@ -65,7 +70,7 @@ h|func
 |*is_mandatory* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    valid_result: Result = ∃ existence ∧ existence.is_mandatory;
+    valid_result: Result = ∃ existence ∧ existence.is_mandatory();
 
 a|True if this `C_ATTRIBUTE` has an existence constraint of 1..1, i.e. mandation.
 
@@ -81,10 +86,10 @@ a|True if this node logically represents a single-valued attribute. Evaluated as
 
 h|override func
 |*c_congruent_to* ( +
-other: xref:languages:aom2-gen.adoc#_class_archetype_constraint[ARCHETYPE_CONSTRAINT]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+other: xref:languages:aom2-gen.adoc#_class_c_attribute[C_ATTRIBUTE]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    valid_result: Result = ¬ ∃ existence ∧ (is_single ∧ other.is_single ∨ is_multiple ∧ other.is_multiple ∧ ¬ ∃ cardinality);
+    valid_result: Result = ¬ ∃ existence ∧ (is_single() ∧ other.is_single() ∨ is_multiple ∧ other.is_multiple ∧ ¬ ∃ cardinality);
 
 a|True if constraints represented by this node contain no further redefinitions with respect
 to the node other, with the exception of `node_id` redefinition in `C_OBJECT` nodes.
@@ -93,11 +98,11 @@ Typically used to test if an inherited node locally contains any constraints.
 
 h|override func
 |*c_conforms_to* ( +
-other: xref:languages:aom2-gen.adoc#_class_archetype_constraint[ARCHETYPE_CONSTRAINT], +
-rmcc: (String, String) -> Boolean): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+other: xref:languages:aom2-gen.adoc#_class_c_attribute[C_ATTRIBUTE], +
+rmcc: (xref:representation:builtin_types-gen.adoc#_class_string[String], xref:representation:builtin_types-gen.adoc#_class_string[String]) -> xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    valid_result: Result = existence_conforms_to(other) ∧ (is_single ∧ other.is_single ∨ is_multiple ∧ cardinality_conforms_to(other));
+    valid_result: Result = existence_conforms_to(other) ∧ (is_single() ∧ other.is_single() ∨ is_multiple ∧ cardinality_conforms_to(other));
 
 a|True if constraints represented by this node, ignoring any sub-parts, are narrower or the
 same as other. Typically used during validation of specialised archetype nodes.
@@ -106,7 +111,7 @@ h|override func
 |*is_prohibited* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    valid_result: Result = ∃ existence ∧ existence.is_prohibited;
+    valid_result: Result = ∃ existence ∧ existence.is_prohibited();
 
 a|True if this `C_ATTRIBUTE` has an existence constraint of `0..0`, i.e. prohibition.
 
@@ -119,5 +124,10 @@ h|func
 |*cardinality_conforms_to* ( +
 other: xref:languages:aom2-gen.adoc#_class_c_attribute[C_ATTRIBUTE]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if the cardinality of this node conforms to other.cardinality, if it exists
+
+h|func
+|*child_reuse_count* ( +
+nodeId: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_integer[Integer]
+a|Number of children with either [nodeId] or specialisations of [nodeId].
 
 |===

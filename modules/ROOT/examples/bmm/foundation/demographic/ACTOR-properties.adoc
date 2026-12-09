@@ -14,7 +14,7 @@ a|Languages which can be used to communicate with this actor, in preferred order
 known, else order irrelevant).
 
 h|0..1
-|*roles*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:identification-gen.adoc#_class_party_ref[PARTY_REF]>
+|*roles*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:foundation:demographic-gen.adoc#_class_party_ref[PARTY_REF]>
 a|Identifiers of the Version container for each Role played by this Party.
 
 |===

@@ -87,7 +87,7 @@ h|func
  +
  +
   *post_cond* +
-    range_normal: ∃ normal_range ⇒ Result = normal_range.has(self); +
+    range_normal: ∃ normal_range ⇒ Result = normal_range.has(Self); +
     normal_asserted: ∃ normal_status ⇒ normal_status.code_string.is_equal("N");
 
 a|Value is in the normal range, determined by comparison of the value to `normal_range` if
@@ -103,7 +103,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: ¬ (other < self);
+    valid_result: ¬ (other < Self);
 
 a|True if current object less than or equal to `other`.
 
@@ -114,7 +114,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other < self);
+    valid_result: Result = (other < Self);
 
 a|True if current object greater than `other`.
 
@@ -125,7 +125,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other <= self);
+    valid_result: Result = (other <= Self);
 
 a|True if current object greater than or equal to `other`.
 

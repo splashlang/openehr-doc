@@ -17,7 +17,7 @@
 | 
 
 class DV_DURATION
-    is_a DV_AMOUNT
+    is_a DV_AMOUNT, Iso8601_duration
 
 feature_group ("access")
 
@@ -62,6 +62,6 @@ feature_group ("access")
         ;
 
 invariant
-    value_valid: valid_iso8601_duration(value);
+    value_valid: Time_definitions.valid_iso8601_duration(value);
 
 end

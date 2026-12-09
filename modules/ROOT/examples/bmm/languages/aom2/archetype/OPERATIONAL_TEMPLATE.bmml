@@ -35,6 +35,6 @@ feature_group ("access")
         ;
 
 invariant
-    specialisation_validity: is_specialised;
+    specialisation_validity: is_specialised();
 
 end

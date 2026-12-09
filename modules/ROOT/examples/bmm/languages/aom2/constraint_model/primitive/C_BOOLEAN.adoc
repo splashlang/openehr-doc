@@ -37,7 +37,7 @@ h|override func
 |*any_allowed* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    result_valid: Result = constraint.is_empty;
+    result_valid: Result = constraint.is_empty();
 
 a|True if any value (i.e. instance) of the reference model type would be allowed. Redefined
 in descendants.

@@ -6,7 +6,7 @@ skinparam groupInheritance 2
 skinparam citedClassColor #FDFDFD
 
 
-package adl2_reference {
+package test_pkg {
 }
 
 ....

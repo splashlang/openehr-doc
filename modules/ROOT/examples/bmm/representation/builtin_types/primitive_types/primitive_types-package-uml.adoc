@@ -30,11 +30,18 @@ Character -[#gray]up-|> Ordered
 
 class String [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_string]] {
         .. access ..
-        is_empty: Boolean
-        is_integer: Boolean
         as_integer: Integer
         contains(other: String): Boolean
+        starts_with(other: String): Boolean
+        count: Integer
+        .. status ..
+        is_empty: Boolean
+        is_integer: Boolean
+        is_justified: Boolean
+        is_upper: Boolean
+        is_lower: Boolean
         .. operators ..
+        is_equal(other: String): Boolean
         append(other: String): String
         less_than(other: String): Boolean
 }
@@ -56,6 +63,7 @@ class Real [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_re
         subtract(other: Real): Real
         multiply(other: Real): Real
         divide(other: Real): Double
+        mod(v: Real): Real
         exponent(other: Double): Double
         less_than(other: Real): Boolean
         negative: Real

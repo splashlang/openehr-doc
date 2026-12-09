@@ -1,0 +1,19 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|builtin   *class Pair<T, U>*
+
+
+h|
+2+^h|*access*
+
+h|1
+|*first*: T
+a|Return first element.
+
+h|1
+|*second*: U
+a|Return second element.
+
+|===

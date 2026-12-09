@@ -68,7 +68,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_interval[Interval]<T>):
 a|True if current interval properly contains `other`? True if all points of `other` are
 inside the current interval.
 
-h|func
+h|override func
 |*is_equal* ( +
 other: xref:representation:builtin_types-gen.adoc#_class_any[Any]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if current object’s interval is semantically same as other.
@@ -84,9 +84,6 @@ h|
 
 h|
 2+a|limits_consistent: (¬ upper_unbounded ∧ ¬ lower_unbounded) ⇒ lower <= upper;
-
-h|
-2+a|limits_comparable: (¬ upper_unbounded ∧ ¬ lower_unbounded) ⇒ lower.strictly_comparable_to(upper);
 
 
 |===

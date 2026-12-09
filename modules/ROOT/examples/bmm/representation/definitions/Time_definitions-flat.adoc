@@ -1,0 +1,219 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|builtin   *class Time_definitions*
+
+h|*Description*
+2+a|Definitions for date/time classes. Note that the timezone limits are set by
+where the international dateline is. Thus, time in New Zealand is quoted
+using +12:00, not -12:00.
+
+h|
+2+^h|*definitions*
+
+h|const +
+  
+|*Seconds_in_minute*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
+  60
+a|Number of seconds in a minute.
+
+h|const +
+  
+|*Minutes_in_hour*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
+  60
+a|Number of minutes in an hour.
+
+h|const +
+  
+|*Hours_in_day*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
+  24
+a|Number of clock hours in a day.
+
+h|const +
+  
+|*Days_in_year*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
+  365
+a|Number of days in a normal year.
+
+h|const +
+  
+|*Days_in_leap_year*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
+  366
+a|Calendar days in a standard leap year.
+
+h|const +
+  
+|*Max_days_in_year*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
+  366
+a|Maximum number of days in a year, accounting for leap years.
+
+h|const +
+  
+|*Days_in_week*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
+  7
+a|Number of days in a week.
+
+h|const +
+  
+|*Months_in_year*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
+  12
+a|Number of months in a year.
+
+h|const +
+  
+|*Max_days_in_month*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
+  31
+a|Maximum number of days in any month.
+
+h|const +
+  
+|*Average_days_in_month*: xref:representation:builtin_types-gen.adoc#_class_real[Real] = +
+  30.42
+a|Used for conversions of durations containing months to days and/or seconds.
+
+h|const +
+  
+|*Average_days_in_year*: xref:representation:builtin_types-gen.adoc#_class_real[Real] = +
+  365.24
+a|Used for conversions of durations containing years to days and/or seconds.
+
+h|const +
+  
+|*Nominal_days_in_month*: xref:representation:builtin_types-gen.adoc#_class_real[Real] = +
+  30.42
+a|Nominal days in a month, used for conversions.
+
+h|const +
+  
+|*Nominal_days_in_year*: xref:representation:builtin_types-gen.adoc#_class_real[Real] = +
+  365.24
+a|Nominal days in a year, used for conversions.
+
+h|const +
+  
+|*Min_timezone_hour*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
+  12
+a|Minimum hour value of a timezone according to ISO 8601.
+
+h|const +
+  
+|*Max_timezone_hour*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
+  14
+a|Maximum hour value of a timezone according to ISO 8601.
+
+h|func
+|*valid_year* ( +
+year: xref:representation:builtin_types-gen.adoc#_class_integer[Integer]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return true if `year` is greater than zero
+
+h|func
+|*valid_month* ( +
+month: xref:representation:builtin_types-gen.adoc#_class_integer[Integer]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return true if `month` is between 1 and 12
+
+h|func
+|*valid_day* ( +
+year: xref:representation:builtin_types-gen.adoc#_class_integer[Integer], +
+month: xref:representation:builtin_types-gen.adoc#_class_integer[Integer], +
+day: xref:representation:builtin_types-gen.adoc#_class_integer[Integer]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return true if `year`, `month` and `day` is a valid combination on the Gregorian calendar.
+
+h|func
+|*valid_hour* ( +
+hour: xref:representation:builtin_types-gen.adoc#_class_integer[Integer], +
+minute: xref:representation:builtin_types-gen.adoc#_class_integer[Integer], +
+second: xref:representation:builtin_types-gen.adoc#_class_integer[Integer]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return true if `hour`, `minute` and `second` is a valid combination
+
+h|func
+|*valid_minute* ( +
+minute: xref:representation:builtin_types-gen.adoc#_class_integer[Integer]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return true if`minute` is a between 0 and 60
+
+h|func
+|*valid_second* ( +
+second: xref:representation:builtin_types-gen.adoc#_class_integer[Integer]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return true if`second` is between 0 and 60
+
+h|func
+|*valid_fractional_second* ( +
+fraction_second: xref:representation:builtin_types-gen.adoc#_class_real[Real]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return true if`fraction_second` is between 0.0 and 1.0
+
+h|func
+|*valid_iso8601_date* ( +
+s: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|String is a valid ISO 8601 date, i.e. takes the complete form:
+
+  * YYYY-MM-DD (extended, preferred) or one of the partial forms YYYY-MM or YYYY
+  * YYYYMMDD (compact) or a partial variant YYYYMM.
+
+  Where:
+
+  * YYYY is the string form of any positive number in the range 0000 - 9999 (zero-filled to four digits)
+  * MM is 01 - 12 (zero-filled to two digits)
+
+DD is 01 - 31 (zero-filled to two digits)
+
+The combinations of YYYY, MM, DD numbers must be correct with respect to the Gregorian calendar.
+
+h|func
+|*valid_iso8601_time* ( +
+s: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|String is a valid ISO 8601 date, i.e. takes the form:
+
+  * hh:mm:ss[(,\|.)s+][Z\|±hh[:mm]] (extended)
+  * hhmmss[(,\|.)s+][Z\|±hh[mm]] (compact)
+  * or one of the partial forms:
+    * hh:mm (extended)
+    * hhmm or hh (compact)
+
+with an additional optional timezone indicator of:
+
+  * Z or ±hh[:mm] (extended) ±hh[mm] (compact)
+
+Where:
+
+* hh is "00" - "23" (0-filled to two digits)
+* mm is "00" - "59" (0-filled to two digits)
+* ss is "00" - "60" (0-filled to two digits)
+* [(,\|.)s+] is an optional string consisting of a comma or decimal point followed by numeric string of 1 or more digits, representing a fractional second
+* Z is a literal meaning UTC (modern replacement for GMT), i.e. timezone +0000
+
+h|func
+|*valid_iso8601_date_time* ( +
+s: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|String is a valid ISO 8601 date-time, i.e. takes the form:
+
+* YYYY-MM-DDThh:mm:ss[(,\|.)s+][Z\|±hh[:mm]] (extended)
+* YYYYMMDDThhmmss[(,\|.)s+][Z\|±hh[mm]] (compact)
+
+or one of the partial forms:
+
+* YYYY-MM-DDThh:mm or YYYY-MM-DDThh (extended)
+* YYYYMMDDThhmm or YYYYMMDDThh (compact)
+
+h|func
+|*valid_iso8601_duration* ( +
+s: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|String is a valid ISO 8601 duration, i.e. takes the form:
+
+  * [nnY][nnM][nnW][nnD][T[nnH][nnM][nnS]]
+
+Where each nn represents a number of years, months, etc. nnW represents a number of 7-day weeks.
+Note: allowing the W designator in the same expression as other designators is an exception to the 
+published standard, but necessary in clinical information (typically for representing pregnancy duration).
+
+Parameters
+s:: 	
+    String is a valid ISO 8601 duration, i.e. takes the form:
+
+   * [nnY][nnM][nnW][nnD][T[nnH][nnM][nnS]]
+
+Where each nn represents a number of years, months, etc. nnW represents a number of 7- day weeks.
+
+Note: allowing the W designator in the same expression as other designators is an exception to the 
+published standard, but necessary in clinical information (typically for representing pregnancy duration).
+
+|===

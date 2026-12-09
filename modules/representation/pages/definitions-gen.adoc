@@ -16,12 +16,19 @@ include::ROOT:example$bmm/representation//definitions/definitions-package-uml.ad
 
 
 include::ROOT:example$bmm/representation/definitions//BASIC_DEFINITIONS-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/representation/definitions//CODE_SET-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/definitions//TREND_KIND-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/representation/definitions//TV-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/definitions//TASK_STATUS-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/representation/definitions//TERMINOLOGY_VALUE_SET-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/definitions//MATH_FUNCTION_KIND-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/definitions//OPENEHR_DEFINITIONS-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/representation/definitions//TERMINOLOGY-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/representation/definitions//TERMINOLOGY_STATUS-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/representation/definitions//TERMINOLOGY_CONCEPT-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/representation/definitions//CODE-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/definitions//VALIDITY_KIND-section.adoc[leveloffset=+1]
-include::ROOT:example$bmm/representation/definitions//Time_Definitions-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/representation/definitions//Time_definitions-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/definitions//VERSION_STATUS-section.adoc[leveloffset=+1]
 
 

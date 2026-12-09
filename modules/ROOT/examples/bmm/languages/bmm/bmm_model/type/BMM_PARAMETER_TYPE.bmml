@@ -70,6 +70,6 @@ feature_group ("access")
         ;
 
 invariant
-    inv_generic_name: name.count = 1 ∧ name.is_upper;
+    inv_generic_name: name.count() = 1 ∧ name.is_upper();
 
 end

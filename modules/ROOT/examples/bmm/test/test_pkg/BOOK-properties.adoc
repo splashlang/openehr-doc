@@ -1,0 +1,30 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *class BOOK*
+
+
+h|
+2+^h|*access*
+
+h|1
+|*author*: xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|
+
+h|1
+|*title*: xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|
+
+h|0..1
+|*chapters*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:test:test_pkg-gen.adoc#_class_chapter[CHAPTER]>
+a|
+
+h|
+2+^h|*infrastructure*
+
+h|1
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
+|===

@@ -14,8 +14,8 @@ feature_group ("operators")
         alias
             "and", "∧";
         post_cond
-            non_contradiction: Result = ¬ (¬ self ∨ ¬ other);
-            valid_result: Result = (other ∧ self);
+            non_contradiction: Result = ¬ (¬ Self ∨ ¬ other);
+            valid_result: Result = (other ∧ Self);
         ;
 
     | 
@@ -25,7 +25,7 @@ feature_group ("operators")
         alias
             "and then";
         post_cond
-            valid_result: Result = ¬ (¬ self ∨ ¬ other);
+            valid_result: Result = ¬ (¬ Self ∨ ¬ other);
         ;
 
     | 
@@ -35,9 +35,9 @@ feature_group ("operators")
         alias
             "or", "∨";
         post_cond
-            non_contradiction: Result = ¬ (¬ self ∧ ¬ other);
-            valid_result: Result = (other ∨ self);
-            reflexivity: Result ⇒ (self ∨ other);
+            non_contradiction: Result = ¬ (¬ Self ∧ ¬ other);
+            valid_result: Result = (other ∨ Self);
+            reflexivity: Result ⇒ (Self ∨ other);
         ;
 
     | 
@@ -47,7 +47,7 @@ feature_group ("operators")
         alias
             "or else";
         post_cond
-            valid_result: Result = ¬ (¬ self ∧ ¬ other);
+            valid_result: Result = ¬ (¬ Self ∧ ¬ other);
         ;
 
     | 
@@ -57,7 +57,7 @@ feature_group ("operators")
         alias
             "xor", "⊻";
         post_cond
-            valid_result: Result = ((self ∨ other) ∧ ¬ (self ∧ other));
+            valid_result: Result = ((Self ∨ other) ∧ ¬ (Self ∧ other));
         ;
 
     | 
@@ -67,7 +67,7 @@ feature_group ("operators")
         alias
             "implies", "⇒";
         post_cond
-            valid_result: Result = (¬ self ∨ other);
+            valid_result: Result = (¬ Self ∨ other);
         ;
 
     | 
@@ -79,8 +79,8 @@ feature_group ("operators")
         ;
 
 invariant
-    involutive_negation: is_equal(¬ (¬ self));
-    non_contradiction: ¬ (self ∧ (¬ self));
-    completeness: self ∨ (¬ self);
+    involutive_negation: is_equal(¬ (¬ Self));
+    non_contradiction: ¬ (Self ∧ (¬ Self));
+    completeness: Self ∨ (¬ Self);
 
 end

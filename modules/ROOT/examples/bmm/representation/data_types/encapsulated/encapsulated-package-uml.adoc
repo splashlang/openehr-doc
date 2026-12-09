@@ -30,10 +30,10 @@ class DV_MULTIMEDIA [[/openehr-doc/latest/representation/data_types-gen.html#_cl
         alternate_text :? String
         uri :? DV_URI
         data :? Array<Octet>
-        media_type : CODE_PHRASE «iana.media-types»
-        compression_algorithm :? CODE_PHRASE «iana.compression-algorithms»
+        media_type : CODE_PHRASE «iana.media_types»
+        compression_algorithm :? CODE_PHRASE «openehr.compression_algorithms»
         integrity_check :? Array<Octet>
-        integrity_check_algorithm :? CODE_PHRASE «iana.integrity-check-algorithms»
+        integrity_check_algorithm :? CODE_PHRASE «openehr.integrity_check_algorithms»
         size : Integer
         is_external: Boolean
         is_inline: Boolean

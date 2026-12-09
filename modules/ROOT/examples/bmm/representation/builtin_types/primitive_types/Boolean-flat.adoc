@@ -17,8 +17,8 @@ other: xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref
  +
  +
   *post_cond* +
-    non_contradiction: Result = ¬ (¬ self ∨ ¬ other); +
-    valid_result: Result = (other ∧ self);
+    non_contradiction: Result = ¬ (¬ Self ∨ ¬ other); +
+    valid_result: Result = (other ∧ Self);
 
 a|Logical conjunction of this with `other`.
 
@@ -29,7 +29,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = ¬ (¬ self ∨ ¬ other);
+    valid_result: Result = ¬ (¬ Self ∨ ¬ other);
 
 a|Boolean semi-strict conjunction with `other`.
 
@@ -40,9 +40,9 @@ other: xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref
  +
  +
   *post_cond* +
-    non_contradiction: Result = ¬ (¬ self ∧ ¬ other); +
-    valid_result: Result = (other ∨ self); +
-    reflexivity: Result ⇒ (self ∨ other);
+    non_contradiction: Result = ¬ (¬ Self ∧ ¬ other); +
+    valid_result: Result = (other ∨ Self); +
+    reflexivity: Result ⇒ (Self ∨ other);
 
 a|Boolean disjunction with `other`.
 
@@ -53,7 +53,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = ¬ (¬ self ∧ ¬ other);
+    valid_result: Result = ¬ (¬ Self ∧ ¬ other);
 
 a|Boolean semi-strict disjunction with `other`.
 
@@ -64,7 +64,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = ((self ∨ other) ∧ ¬ (self ∧ other));
+    valid_result: Result = ((Self ∨ other) ∧ ¬ (Self ∧ other));
 
 a|Boolean exclusive or with `other`.
 
@@ -75,7 +75,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (¬ self ∨ other);
+    valid_result: Result = (¬ Self ∨ other);
 
 a|Boolean implication of `other` (semi-strict)
 
@@ -89,13 +89,13 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|involutive_negation: is_equal(¬ (¬ self));
+2+a|involutive_negation: is_equal(¬ (¬ Self));
 
 h|
-2+a|non_contradiction: ¬ (self ∧ (¬ self));
+2+a|non_contradiction: ¬ (Self ∧ (¬ Self));
 
 h|
-2+a|completeness: self ∨ (¬ self);
+2+a|completeness: Self ∨ (¬ Self);
 
 
 |===

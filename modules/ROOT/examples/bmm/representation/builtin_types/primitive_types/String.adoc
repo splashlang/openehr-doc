@@ -15,14 +15,6 @@ h|
 2+^h|*access*
 
 h|func
-|*is_empty* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
-a|True if string is empty, i.e. equal to "".
-
-h|func
-|*is_integer* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
-a|True if string can be parsed as an integer.
-
-h|func
 |*as_integer* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer]
 a|Return the integer corresponding to the integer value represented in this string.
 
@@ -31,8 +23,47 @@ h|func
 other: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|Return True if this String contains `other` (case-sensitive).
 
+h|func
+|*starts_with* ( +
+other: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return True if this String contains `other` at the start (case-sensitive).
+
+h|func
+|*count* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer]
+a|Return length of this string.
+
+h|
+2+^h|*status*
+
+h|func
+|*is_empty* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if string is empty, i.e. equal to "".
+
+h|func
+|*is_integer* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if string can be parsed as an integer.
+
+h|func
+|*is_justified* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if string has no leading or traiing whitespace.
+
+h|func
+|*is_upper* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return True if this String contains only upper-case characters, potentially including other printable characters.
+
+h|func
+|*is_lower* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return True if this String contains only lower-case characters, potentially including other printable characters.
+
 h|
 2+^h|*operators*
+
+h|override func
+|*is_equal* ( +
+other: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+  *alias* ==
+
+a|Value equality operator
 
 h|func
 |*append* ( +

@@ -15,7 +15,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|inv_signature_no_args: ¬ ∃ signature().arguments;
+2+a|inv_signature_not_routine: ¬ signature() is_a BMM_ROUTINE_TYPE;
 
 
 |===

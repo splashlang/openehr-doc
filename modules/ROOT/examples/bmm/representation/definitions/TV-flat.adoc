@@ -1,0 +1,165 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *class TV*
+
+h|*Description*
+2+a|Terminology validator.
+
+h|
+2+^h|*definitions*
+
+h|const +
+  
+|*Terminology_id_openehr*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "openehr"
+a|
+
+h|const +
+  
+|*Code_set_id_languages*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "iso.iso_639-1"
+a|
+
+h|const +
+  
+|*Code_set_id_character_sets*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "iana.character-sets"
+a|
+
+h|const +
+  
+|*Code_set_id_countries*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "iso.iso_3166-2"
+a|
+
+h|const +
+  
+|*Code_set_id_media_types*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "media_types"
+a|
+
+h|const +
+  
+|*Code_set_id_normal_statuses*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "normal_statuses"
+a|
+
+h|const +
+  
+|*Code_set_id_compression_algorithms*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "compression_algorithms"
+a|
+
+h|const +
+  
+|*Code_set_id_integrity_check_algorithms*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "integrity_check_algorithms"
+a|
+
+h|const +
+  
+|*Value_set_id_term_mapping_purpose*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "term_mapping_purpose"
+a|
+
+h|const +
+  
+|*Value_set_id_composition_category*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "composition_category"
+a|
+
+h|const +
+  
+|*Value_set_id_setting*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "setting"
+a|
+
+h|const +
+  
+|*Value_set_id_null_flavour*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "null_flavour"
+a|
+
+h|const +
+  
+|*Value_set_id_event_math_function*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "event_math_function"
+a|
+
+h|const +
+  
+|*Value_set_id_subject_relationship*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "subject_relationship"
+a|
+
+h|const +
+  
+|*Value_set_id_instruction_transitions*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "instruction_transitions"
+a|
+
+h|const +
+  
+|*Value_set_id_instruction_states*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "instruction_states"
+a|
+
+h|const +
+  
+|*Value_set_id_audit_change_type*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "audit_change_type"
+a|
+
+h|const +
+  
+|*Value_set_id_attestation_reason*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "attestation_reason"
+a|
+
+h|const +
+  
+|*Value_set_id_version_lifecycle_state*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "version_lifecycle_state"
+a|
+
+h|const +
+  
+|*Value_set_id_participation_function*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "participation_function"
+a|
+
+h|const +
+  
+|*Value_set_id_participation_mode*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "participation_mode"
+a|
+
+h|
+2+^h|*access*
+
+h|func
+|*code_set* ( +
+name: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:definitions-gen.adoc#_class_code_set[CODE_SET]
+a|Named code set.
+
+h|func
+|*terminology* ( +
+terminology_name: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:definitions-gen.adoc#_class_terminology[TERMINOLOGY]
+a|Vocabularies of coded terms in a terminology.
+
+h|func
+|*value_set* ( +
+terminology_name: xref:representation:builtin_types-gen.adoc#_class_string[String], +
+value_set_name: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:definitions-gen.adoc#_class_terminology_value_set[TERMINOLOGY_VALUE_SET]
+a|Value sets of coded terms in a terminology.
+
+h|func
+|*has_value_set_code* ( +
+terminology_name: xref:representation:builtin_types-gen.adoc#_class_string[String], +
+value_set_name: xref:representation:builtin_types-gen.adoc#_class_string[String], +
+code: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|
+
+|===

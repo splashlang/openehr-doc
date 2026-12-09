@@ -29,13 +29,22 @@ feature_group ("access")
     prop accuracy :? Any;
 
     | 
-    func magnitude: Ordered_Numeric
-        ;
+    | Magnitude of the quantified value.
+    | 
+     magnitude : Ordered_Numeric;
 
     | 
     | True if accuracy is not known, e.g. due to not being recorded or discernable.
     | 
     func accuracy_unknown: Boolean
+        ;
+
+    | 
+    | Test whether a string value is one of the valid values for the magnitude_status attribute.
+    | 
+    func valid_magnitude_status(s: String): Boolean
+        post_cond
+            result_valid: {"=", "<", ">", "<=", ">=", "~"}.has(s);
         ;
 
 invariant

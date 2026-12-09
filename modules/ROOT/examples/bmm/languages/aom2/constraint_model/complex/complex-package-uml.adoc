@@ -10,7 +10,7 @@ class C_ATTRIBUTE_TUPLE [[/openehr-doc/latest/languages/aom2-gen.html#_class_c_a
         .. access ..
         .. comparison ..
         c_conforms_to(other: C_ATTRIBUTE_TUPLE, ...): Boolean
-        c_congruent_to(other: C_SECOND_ORDER): Boolean
+        c_congruent_to(other: C_ATTRIBUTE_TUPLE): Boolean
 }
 
 C_ATTRIBUTE_TUPLE -[#gray]up-|> C_SECOND_ORDER
@@ -114,13 +114,13 @@ abstract class C_OBJECT [[/openehr-doc/latest/languages/aom2-gen.html#_class_c_o
         node_id : String
         alternative_ids :? List<String>
         specialisation_depth: Integer
-        effective_occurrences(rm_prop_mult: (String, ...): Multiplicity_interval
+        effective_occurrences(rm_prop_mult: (String, String) -> Multiplicity_interval): Multiplicity_interval
         .. status ..
         is_deprecated :? Boolean
         is_prohibited: Boolean
         .. comparison ..
         c_conforms_to(other: C_OBJECT, ...): Boolean
-        c_congruent_to(other: ARCHETYPE_CONSTRAINT): Boolean
+        c_congruent_to(other: C_OBJECT): Boolean
         occurrences_conforms_to(other: C_OBJECT): Boolean
         node_id_conforms_to(other: C_OBJECT): Boolean
         node_reuse_congruent(other: C_OBJECT): Boolean
@@ -142,11 +142,12 @@ class C_ATTRIBUTE [[/openehr-doc/latest/languages/aom2-gen.html#_class_c_attribu
         is_mandatory: Boolean
         rm_attribute_path: String
         is_single: Boolean
-        c_congruent_to(other: ARCHETYPE_CONSTRAINT): Boolean
-        c_conforms_to(other: ARCHETYPE_CONSTRAINT, ...): Boolean
+        c_congruent_to(other: C_ATTRIBUTE): Boolean
+        c_conforms_to(other: C_ATTRIBUTE, ...): Boolean
         is_prohibited: Boolean
         existence_conforms_to(other: C_ATTRIBUTE): Boolean
         cardinality_conforms_to(other: C_ATTRIBUTE): Boolean
+        child_reuse_count(nodeId: String): Integer
 }
 
 C_ATTRIBUTE -[#gray]up-|> ARCHETYPE_CONSTRAINT

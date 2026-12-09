@@ -18,7 +18,7 @@ a|Unique identifier for this Contribution.
 
 h|prop +
   
-|*versions*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]>
+|*versions*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:identification-gen.adoc#_class_uid[UID]>
 a|Set of references to Versions causing changes to this EHR. Each contribution contains a
 list of versions, which may include paths pointing to any number of versionable items,
 i.e. items of types such as `COMPOSITION` and `FOLDER`.

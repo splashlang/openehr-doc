@@ -38,7 +38,11 @@ h|func
 a|Computed version of inheritance precursor, derived as `item.preceding_version_uid`.
 
 h|func
-|*lifecycle_state* : xref:representation:data_types-gen.adoc#_class_dv_coded_text[DV_CODED_TEXT]
+|*lifecycle_state* : xref:representation:data_types-gen.adoc#_class_dv_coded_text[DV_CODED_TEXT] +
+ +
+  *post_cond* +
+    valid_result: Result = item.lifecycle_state;
+
 a|Lifecycle state of the content item in wrapped `ORIGINAL_VERSION`, derived as
 `item.lifecycle_state`; coded by openEHR vocabulary `version lifecycle state`.
 
@@ -48,7 +52,7 @@ a|Original content of this Version.
 
 h|prop +
   
-|*contribution*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]
+|*contribution*: xref:representation:identification-gen.adoc#_class_hier_object_id[HIER_OBJECT_ID]
 a|Contribution in which this version was added.
 
 h|prop +
@@ -71,7 +75,7 @@ h|func
 |*owner_id* : xref:representation:identification-gen.adoc#_class_hier_object_id[HIER_OBJECT_ID] +
  +
   *post_cond* +
-    valid_result: Result.value.is_equal(uid.object_id.value);
+    valid_result: Result.value.is_equal(uid.object_id().value);
 
 a|Copy of the owning `VERSIONED_OBJECT._uid` value; extracted from the local `uid`
 property's `object_id`.

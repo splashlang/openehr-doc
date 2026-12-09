@@ -66,7 +66,7 @@ h|func
  +
  +
   *post_cond* +
-    range_normal: ∃ normal_range ⇒ Result = normal_range.has(self); +
+    range_normal: ∃ normal_range ⇒ Result = normal_range.has(Self); +
     normal_asserted: ∃ normal_status ⇒ normal_status.code_string.is_equal("N");
 
 a|Value is in the normal range, determined by comparison of the value to `normal_range` if
@@ -79,13 +79,13 @@ h|
 2+a|other_reference_ranges_validity: ∃ other_reference_ranges ⇒ ¬ other_reference_ranges.is_empty();
 
 h|
-2+a|is_simple_validity: (¬ ∃ normal_range ∧ ¬ ∃ other_reference_ranges) ⇒ is_simple;
+2+a|is_simple_validity: (¬ ∃ normal_range ∧ ¬ ∃ other_reference_ranges) ⇒ is_simple();
 
 h|
-2+a|normal_status_validity: ∃ normal_status ⇒ code_set(Code_set_id_normal_statuses).has_code(normal_status);
+2+a|normal_status_validity: ∃ normal_status ⇒ TV.code_set(TV.Code_set_id_normal_statuses).has_code(normal_status.code_string);
 
 h|
-2+a|normal_range_and_status_consistency: (∃ normal_range ∧ ∃ normal_status) ⇒ (normal_status.code_string.is_equal("N") ⊻ ¬ normal_range.has(self));
+2+a|normal_range_and_status_consistency: (∃ normal_range ∧ ∃ normal_status) ⇒ (normal_status.code_string.is_equal("N") ⊻ ¬ normal_range.has(Self));
 
 
 |===

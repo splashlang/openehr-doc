@@ -34,6 +34,8 @@ feature_group ("access")
     | Integer, or return 0 if not present.
     | 
     func second: Integer
+        pre_cond
+            seconds_known: ¬ second_unknown();
         ;
 
     | 
@@ -41,8 +43,12 @@ feature_group ("access")
     | Real, or return 0.0 if not present.
     | 
     func fractional_second: Real
-        pre_cond
-            seconds_known: ¬ second_unknown;
+        ;
+
+    | 
+    | True if there are fractional sections in the value string.
+    | 
+    func has_fractional_second: Boolean
         ;
 
     | 
@@ -64,17 +70,11 @@ feature_group ("access")
     func second_unknown: Boolean
         ;
 
-    | 
-    | Return string value in extended format.
-    | 
-    func as_string: String
-        ;
-
 invariant
-    hour_valid: valid_hour(hour, minute, second);
-    minute_valid: ¬ minute_unknown ⇒ valid_minute(minute);
-    second_valid: ¬ second_unknown ⇒ valid_second(second);
-    fractional_second_valid: has_fractional_second ⇒ (¬ second_unknown ∧ valid_fractional_second(fractional_second));
-    partial_validity: minute_unknown ⇒ second_unknown;
+    hour_valid: Time_definitions.valid_hour(hour(), minute(), second());
+    minute_valid: ¬ minute_unknown() ⇒ Time_definitions.valid_minute(minute());
+    second_valid: ¬ second_unknown() ⇒ Time_definitions.valid_second(second());
+    fractional_second_valid: has_fractional_second() ⇒ (¬ second_unknown() ∧ Time_definitions.valid_fractional_second(fractional_second()));
+    partial_validity: minute_unknown() ⇒ second_unknown();
 
 end

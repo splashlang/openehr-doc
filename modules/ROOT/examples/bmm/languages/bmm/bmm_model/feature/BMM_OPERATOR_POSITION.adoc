@@ -9,7 +9,7 @@ h|*Description*
 associated with 1- and 2- degree functions.
 
 h|*Inherit*
-2+|xref:representation:builtin_types-gen.adoc#_class_string[String]
+2+|xref:representation:builtin_types-gen.adoc#_class_string[String],xref:representation:builtin_types-gen.adoc#_class_enumeration[Enumeration]
 
 h|
 2+^h|*values*

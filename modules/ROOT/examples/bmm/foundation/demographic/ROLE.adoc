@@ -23,7 +23,7 @@ a|Valid time interval for this role.
 
 h|prop +
   
-|*performer*: xref:representation:identification-gen.adoc#_class_party_ref[PARTY_REF]
+|*performer*: xref:foundation:demographic-gen.adoc#_class_party_ref[PARTY_REF]
 a|Reference to Version container of Actor playing the role.
 
 h|prop +

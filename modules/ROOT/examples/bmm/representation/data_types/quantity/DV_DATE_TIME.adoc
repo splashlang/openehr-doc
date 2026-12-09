@@ -12,12 +12,12 @@ Used for recording a precise point in real world time, and for approximate time 
 e.g. the origin of a `HISTORY` in an `OBSERVATION` which is only partially known.
 
 h|*Inherit*
-2+|xref:representation:data_types-gen.adoc#_class_dv_temporal[DV_TEMPORAL]
+2+|xref:representation:data_types-gen.adoc#_class_dv_temporal[DV_TEMPORAL],xref:representation:builtin_types-gen.adoc#_class_iso8601_date_time[Iso8601_date_time]
 
 h|
 2+^h|*access*
 
-h|prop +
+h|override prop +
   
 |*value*: xref:representation:builtin_types-gen.adoc#_class_string[String]
 a|ISO8601 date/time string.
@@ -34,7 +34,9 @@ a|Addition of a Duration to this Date/time.
 
 h|func
 |*subtract* ( +
-a_diff: xref:representation:data_types-gen.adoc#_class_dv_duration[DV_DURATION]): xref:representation:data_types-gen.adoc#_class_dv_date_time[DV_DATE_TIME]
+a_diff: xref:representation:data_types-gen.adoc#_class_dv_duration[DV_DURATION]): xref:representation:data_types-gen.adoc#_class_dv_date_time[DV_DATE_TIME] +
+  *alias* -
+
 a|Subtract a Duration from this Date/time.
 
 h|func
@@ -46,7 +48,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|value_valid: valid_iso8601_date_time(value);
+2+a|value_valid: Time_definitions.valid_iso8601_date_time(value);
 
 
 |===

@@ -1,0 +1,37 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *enumeration TERMINOLOGY_STATUS*
+
+h|*Description*
+2+a|Enumeration of possible lifecycle states of any part of the terminology.
+
+h|*Inherit*
+2+|xref:representation:builtin_types-gen.adoc#_class_string[String],xref:representation:builtin_types-gen.adoc#_class_enumeration[Enumeration]
+
+h|
+2+^h|*values*
+
+h|
+|*trial* = trial
+a|
+Terminology element is in Trial state.
+
+
+
+h|
+|*active* = active
+a|
+Terminology element is in Active state, i.e. published and in use.
+
+
+
+h|
+|*retired* = retired
+a|
+Terminology element has been Retired, i.e. deprecated.
+
+
+
+|===

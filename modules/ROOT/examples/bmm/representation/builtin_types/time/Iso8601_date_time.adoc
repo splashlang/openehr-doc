@@ -34,7 +34,7 @@ h|func
 |*month* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
  +
   *pre_cond* +
-    month_known: ¬ month_unknown;
+    month_known: ¬ month_unknown();
 
 a|Extract the month part of the date/time as an Integer, or return 0 if not present.
 
@@ -42,7 +42,7 @@ h|func
 |*day* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
  +
   *pre_cond* +
-    day_known: ¬ day_unknown;
+    day_known: ¬ day_unknown();
 
 a|Extract the day part of the date/time as an Integer, or return 0 if not present.
 
@@ -50,7 +50,7 @@ h|func
 |*hour* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
  +
   *pre_cond* +
-    hour_known: ¬ hour_unknown;
+    hour_known: ¬ hour_unknown();
 
 a|Extract the hour part of the date/time as an Integer, or return 0 if not present.
 
@@ -58,7 +58,7 @@ h|func
 |*minute* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
  +
   *pre_cond* +
-    minute_known: ¬ minute_unknown;
+    minute_known: ¬ minute_unknown();
 
 a|Extract the minute part of the date/time as an Integer, or return 0 if not present.
 
@@ -66,7 +66,7 @@ h|func
 |*second* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
  +
   *pre_cond* +
-    second_known: ¬ second_unknown;
+    second_known: ¬ second_unknown();
 
 a|Extract the integral seconds part of the date/time (i.e. prior to any decimal sign) as an
 Integer, or return 0 if not present.
@@ -77,51 +77,73 @@ a|Extract the fractional seconds part of the date/time (i.e. following to any de
 as a Real, or return 0.0 if not present.
 
 h|func
+|*has_fractional_second* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if there are fractional sections in the value string.
+
+h|func
 |*timezone* : xref:representation:builtin_types-gen.adoc#_class_iso8601_timezone[Iso8601_timezone]
 a|Timezone; may be Void.
 
 h|func
-|*as_string* : xref:representation:builtin_types-gen.adoc#_class_string[String]
-a|Return the string value in extended format.
+|*hour_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Indicates whether `hour` is unknown. If so, the datetime has the same form as a date.
+
+h|func
+|*minute_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Indicates whether `minute` is unknown. If so, the time is of the form "hh".
+
+h|func
+|*second_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Indicates whether `second` is unknown. If so and `month` is known, the time is of the form
+`"hh:mm"` or `"hhmm"`.
+
+h|func
+|*month_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Indicates whether month in year is unknown. If so, the date is of the form `"YYYY"`.
+
+h|func
+|*day_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Indicates whether day in month is unknown. If so, and month is known, the date is of the
+form `"YYYY-MM"` or `"YYYYMM"`.
 
 h|*Invariants*
 2+a|
 
 h|
-2+a|year_valid: valid_year(year);
+2+a|year_valid: Time_definitions.valid_year(year());
 
 h|
-2+a|month_valid: valid_month(month);
+2+a|month_valid: Time_definitions.valid_month(month());
 
 h|
-2+a|day_valid: valid_day(year, month, day);
+2+a|day_valid: Time_definitions.valid_day(year(), month(), day());
 
 h|
-2+a|hour_valid: valid_hour(hour, minute, second);
+2+a|hour_valid: Time_definitions.valid_hour(hour(), minute(), second());
 
 h|
-2+a|minute_valid: ¬ minute_unknown ⇒ valid_minute(minute);
+2+a|minute_valid: ¬ minute_unknown() ⇒ Time_definitions.valid_minute(minute());
 
 h|
-2+a|second_valid: ¬ second_unknown ⇒ valid_second(second);
+2+a|second_valid: ¬ second_unknown() ⇒ Time_definitions.valid_second(second());
 
 h|
-2+a|fractional_second_valid: has_fractional_second ⇒ (¬ second_unknown ∧ valid_fractional_second(fractional_second));
+2+a|fractional_second_valid: has_fractional_second() ⇒ (¬ second_unknown() ∧ Time_definitions.valid_fractional_second(fractional_second()));
 
 h|
-2+a|partial_validity_year: ¬ month_unknown;
+2+a|partial_validity_year: ¬ month_unknown();
 
 h|
-2+a|partial_validity_month: ¬ month_unknown;
+2+a|partial_validity_month: ¬ month_unknown();
 
 h|
-2+a|partial_validity_day: ¬ day_unknown;
+2+a|partial_validity_day: ¬ day_unknown();
 
 h|
-2+a|partial_validity_hour: ¬ hour_unknown;
+2+a|partial_validity_hour: ¬ hour_unknown();
 
 h|
-2+a|partial_validity_minute: minute_unknown ⇒ second_unknown;
+2+a|partial_validity_minute: minute_unknown() ⇒ second_unknown();
 
 
 |===

@@ -75,7 +75,7 @@ h|
 2+a|links_valid: ∃ links ⇒ ¬ links.is_empty();
 
 h|
-2+a|archetyped_valid: is_archetype_root ⊻ ¬ ∃ archetype_details;
+2+a|archetyped_valid: is_archetype_root() ⊻ ¬ ∃ archetype_details;
 
 h|
 2+a|archetype_node_id_valid: ¬ archetype_node_id.is_empty();

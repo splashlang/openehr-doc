@@ -8,24 +8,4 @@
 h|
 2+^h|*values*
 
-h|
-|*alpha* = alpha
-a|
-
-h|
-|*beta* = beta
-a|
-
-h|
-|*release_candidate* = release_candidate
-a|
-
-h|
-|*released* = released
-a|
-
-h|
-|*build* = build
-a|
-
 |===

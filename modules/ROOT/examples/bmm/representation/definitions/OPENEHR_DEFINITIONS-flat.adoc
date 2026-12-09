@@ -11,7 +11,7 @@ h|*Inherit*
 2+|xref:representation:definitions-gen.adoc#_class_basic_definitions[BASIC_DEFINITIONS]
 
 h|
-2+^h|*infrastructure*
+2+^h|*access*
 
 h|const +
   
@@ -19,6 +19,9 @@ h|const +
   "local"
 a|Predefined terminology identifier to indicate it is local to the knowledge
 resource in which it occurs, e.g. an archetype.
+
+h|
+2+^h|*infrastructure*
 
 h|const +
   
@@ -55,5 +58,26 @@ h|const +
 |*None_type_name*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
   "None"
 a|Name of the None type.
+
+h|const +
+  
+|*Regex_any_string*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  ".*"
+a|
+
+h|const +
+  
+|*Terminology_separator*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "::"
+a|
+
+h|
+2+^h|*comparison*
+
+h|func
+|*valid_version* ( +
+version: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if version is a valid 3-part version, optionally with trailing
+section such as -alpha, -beta, -rc[.NNN]
 
 |===

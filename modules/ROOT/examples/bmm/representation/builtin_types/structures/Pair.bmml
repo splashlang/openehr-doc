@@ -1,0 +1,21 @@
+
+| 
+| Ordered container that may contain duplicates.
+| 
+
+builtin class Pair<T, U>
+
+feature_group ("access")
+
+    | 
+    | Return first element.
+    | 
+    prop first : T;
+
+    | 
+    | Return second element.
+    | 
+    prop second : U;
+
+
+end

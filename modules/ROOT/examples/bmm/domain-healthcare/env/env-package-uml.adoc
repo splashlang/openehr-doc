@@ -1,0 +1,14 @@
+
+.env Package
+[plantuml,opts=interactive,link=self]
+....
+skinparam groupInheritance 2
+skinparam citedClassColor #FDFDFD
+
+
+class ENV [[/openehr-doc/latest/domain-healthcare/env-gen.html#_class_env]] {
+        .. access ..
+        party_repository(name: String): REGISTRY
+}
+
+....

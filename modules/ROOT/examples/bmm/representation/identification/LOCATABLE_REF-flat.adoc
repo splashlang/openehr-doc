@@ -56,4 +56,9 @@ e.g. `PARTY`, `PERSON`, `GUIDELINE` etc. These class names are from the relevant
 model. The type name `ANY` can be used to indicate that any type is accepted (e.g. if the
 type is unknown).
 
+h|prop +
+  0..1
+|*resolved*: T
+a|Resolved target object.
+
 |===

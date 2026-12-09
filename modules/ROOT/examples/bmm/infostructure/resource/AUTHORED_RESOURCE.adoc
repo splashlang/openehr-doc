@@ -58,19 +58,16 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|original_language_valid: code_set(Code_set_id_languages).has_code(original_language.as_string);
+2+a|original_language_valid: TV.code_set(TV.Code_set_id_languages).has_code(original_language.code_string);
 
 h|
-2+a|current_revision_valid: (∃ current_revision ∧ ¬ is_controlled) ⇒ current_revision.is_equal("(uncontrolled)");
-
-h|
-2+a|translations_valid: ∃ translations ⇒ ¬ translations.is_empty() ∧ ¬ translations.has(orginal_language.code_string);
+2+a|translations_valid: ∃ translations ⇒ ¬ translations.is_empty() ∧ ¬ translations.has_key(original_language.code_string);
 
 h|
 2+a|description_valid: ∃ translations ⇒ ∀ d:description.details ¦ translations.has_key(d.language.code_string);
 
 h|
-2+a|languages_available_valid: languages_available.has(original_language);
+2+a|languages_available_valid: languages_available().has(original_language.code_string);
 
 
 |===

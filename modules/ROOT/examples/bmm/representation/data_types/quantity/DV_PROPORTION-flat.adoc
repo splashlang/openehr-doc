@@ -82,6 +82,11 @@ h|prop +
 a|If `True`, indicates that when this object was created, `accuracy` was recorded as a
 percent value; if `False`, as an absolute quantity value.
 
+h|func
+|*valid_percentage* ( +
+number: xref:representation:builtin_types-gen.adoc#_class_ordered_numeric[Ordered_Numeric]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Test whether a number is a valid percentage, i.e. between 0 and 100.
+
 h|prop +
   0..1
 |*magnitude_status*: xref:representation:builtin_types-gen.adoc#_class_string[String]
@@ -99,6 +104,15 @@ If not present, assumed meaning is `"="` .
 h|func
 |*accuracy_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if accuracy is not known, e.g. due to not being recorded or discernable.
+
+h|func
+|*valid_magnitude_status* ( +
+s: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+ +
+  *post_cond* +
+    result_valid: {"=", "<", ">", "<=", ">=", "~"}.has(s);
+
+a|Test whether a string value is one of the valid values for the magnitude_status attribute.
 
 h|prop +
   0..1
@@ -134,7 +148,7 @@ h|func
  +
  +
   *post_cond* +
-    range_normal: ∃ normal_range ⇒ Result = normal_range.has(self); +
+    range_normal: ∃ normal_range ⇒ Result = normal_range.has(Self); +
     normal_asserted: ∃ normal_status ⇒ normal_status.code_string.is_equal("N");
 
 a|Value is in the normal range, determined by comparison of the value to `normal_range` if
@@ -150,7 +164,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: ¬ (other < self);
+    valid_result: ¬ (other < Self);
 
 a|True if current object less than or equal to `other`.
 
@@ -161,7 +175,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other < self);
+    valid_result: Result = (other < Self);
 
 a|True if current object greater than `other`.
 
@@ -172,7 +186,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other <= self);
+    valid_result: Result = (other <= Self);
 
 a|True if current object greater than or equal to `other`.
 
@@ -180,22 +194,22 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|type_validity: valid_proportion_kind(type);
+2+a|type_validity: PROPORTION_KIND.valid_value(type);
 
 h|
-2+a|precision_validity: precision = 0 ⇒ is_integral;
+2+a|precision_validity: precision = 0 ⇒ is_integral();
 
 h|
-2+a|is_integral_validity: is_integral ⇒ (numerator.floor = numerator ∧ denominator.floor = denominator);
+2+a|is_integral_validity: is_integral() ⇒ (numerator.floor() = numerator ∧ denominator.floor() = denominator);
 
 h|
-2+a|fraction_validity: (type = pk_fraction ∨ type = pk_integer_fraction) ⇒ is_integral;
+2+a|fraction_validity: (type = PROPORTION_KIND.pk_fraction ∨ type = PROPORTION_KIND.pk_integer_fraction) ⇒ is_integral();
 
 h|
-2+a|unitary_validity: type = pk_unitary ⇒ denominator = 1;
+2+a|unitary_validity: type = PROPORTION_KIND.pk_unitary ⇒ denominator = 1;
 
 h|
-2+a|percent_validity: type = pk_percent ⇒ denominator = 100;
+2+a|percent_validity: type = PROPORTION_KIND.pk_percent ⇒ denominator = 100;
 
 h|
 2+a|valid_denominator: denominator ≠ 0.0;

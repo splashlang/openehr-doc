@@ -2,7 +2,7 @@
 [%autowidth.stretch]
 |===
 
-3+^h|  *class POINT_EVENT<T>*
+3+^h|  *class POINT_EVENT<T:ITEM_STRUCTURE>*
 
 h|*Description*
 2+a|Defines a single point event in a series.

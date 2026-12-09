@@ -48,7 +48,7 @@ feature_group ("status")
     | 
     func any_allowed: Boolean
         post_cond
-            result_valid: Result = constraint.is_empty ∨ constraint.count = 1 ∧ constraint.first.is_equal(Regex_any_string);
+            result_valid: Result = constraint.is_empty() ∨ constraint.count() = 1 ∧ constraint.first().is_equal(BASIC_DEFINITIONS.Regex_any_string);
         ;
 
 feature_group ("comparison")

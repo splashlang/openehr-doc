@@ -52,7 +52,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|valid_structure: ∀ i:items ¦ i.type = "ELEMENT";
+2+a|valid_structure: ∀ i:items ¦ i is_a ELEMENT;
 
 
 |===

@@ -20,7 +20,7 @@ abstract class PARTY
 feature_group ("access")
 
     | 
-    | Identities used by the party to identify itself, such as legal name, stage names, aliases,
+    | Identities used by the party to identify it, such as legal name, stage names, aliases,
     | nicknames and so on.
     | 
     prop identities : List<PARTY_IDENTITY>;
@@ -47,18 +47,43 @@ feature_group ("access")
     func type: DV_TEXT
         ;
 
+feature_group ("infrastructure")
+
     | 
-    | References to relationships in which this Party takes part as target.
+    | Parent of this node in a compositional hierarchy.
     | 
-    func reverse_relationships: List<LOCATABLE_REF>
+    prop parent : LOCATABLE;
+
+    | 
+    | The item at a path (relative to this item); only valid for unique paths, i.e. paths that
+    | resolve to a single item.
+    | 
+    func item_at_path(a_path: String): Any
+        ;
+
+    | 
+    | List of items corresponding to a non-unique path.
+    | 
+    func items_at_path(a_path: String): List<Any>
+        ;
+
+    | 
+    | True if the path exists in the data with respect to the current item.
+    | 
+    func path_exists(a_path: String): Boolean
+        ;
+
+    | 
+    | The path to an item relative to the root of this archetyped structure.
+    | 
+    func path_of_item(a_loc: PATHABLE): String
         ;
 
 invariant
-    type_valid: type = name;
+    type_valid: type() = name;
     contacts_valid: ∃ contacts ⇒ ¬ contacts.is_empty();
-    relationships_validity: ∃ relationships ⇒ ¬ relationships.is_empty() ∧ ∀ r:relationships ¦ r.source = self;
-    reverse_relationships_validity: ∃ reverse_relationships ⇒ ¬ reverse_relationships.empty ∧ ∀ r:reverse_relationships ¦ repository("demographics").all_party_relationships.has_object(r) ∧ repository("demographics").all_party_relationships.object(r).target = self;
-    is_archetype_root: is_archetype_root;
+    relationships_validity: ∃ relationships ⇒ ¬ relationships.is_empty() ∧ ∀ r:relationships ¦ r.source.resolved = Self;
+    is_archetype_root: is_archetype_root();
     uid_mandatory: ∃ uid;
 
 end

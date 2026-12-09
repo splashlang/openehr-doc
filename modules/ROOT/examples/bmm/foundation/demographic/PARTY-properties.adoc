@@ -10,7 +10,7 @@ h|
 
 h|1
 |*identities*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:foundation:demographic-gen.adoc#_class_party_identity[PARTY_IDENTITY]>
-a|Identities used by the party to identify itself, such as legal name, stage names, aliases,
+a|Identities used by the party to identify it, such as legal name, stage names, aliases,
 nicknames and so on.
 
 h|0..1
@@ -24,5 +24,12 @@ a|All other details for this Party.
 h|0..1
 |*relationships*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:foundation:demographic-gen.adoc#_class_party_relationship[PARTY_RELATIONSHIP]>
 a|Relationships in which this Party takes part as source.
+
+h|
+2+^h|*infrastructure*
+
+h|1
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
 
 |===

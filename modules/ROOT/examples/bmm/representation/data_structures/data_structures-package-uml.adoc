@@ -7,6 +7,12 @@ skinparam citedClassColor #FDFDFD
 
 
 abstract class ITEM [[/openehr-doc/latest/representation/data_structures-gen.html#_class_item]] {
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 ITEM -[#gray]up-|> LOCATABLE
@@ -47,16 +53,28 @@ ITEM_TREE *--> "0..* items" ITEM
 abstract class DATA_STRUCTURE [[/openehr-doc/latest/representation/data_structures-gen.html#_class_data_structure]] {
         .. access ..
         as_hierarchy: ITEM
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 DATA_STRUCTURE -[#gray]up-|> LOCATABLE
 
 
 abstract class EVENT<T:ITEM_STRUCTURE> [[/openehr-doc/latest/representation/data_structures-gen.html#_class_event]] {
-        .. access ..
+        .. attributes ..
         time : DV_DATE_TIME
-        data : T
+        data : T:ITEM_STRUCTURE
+        .. access ..
         offset: DV_DURATION
+        .. infrastructure ..
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 EVENT -[#gray]up-|> LOCATABLE
@@ -83,7 +101,7 @@ class PARTY_IDENTIFIED [[/openehr-doc/latest/representation/data_structures-gen.
 PARTY_IDENTIFIED -[#gray]up-|> PARTY_PROXY
 
 
-class POINT_EVENT<T> [[/openehr-doc/latest/representation/data_structures-gen.html#_class_point_event]] {
+class POINT_EVENT<T:ITEM_STRUCTURE> [[/openehr-doc/latest/representation/data_structures-gen.html#_class_point_event]] {
 }
 
 POINT_EVENT -[#gray]up-|> EVENT
@@ -95,7 +113,7 @@ class PARTY_SELF [[/openehr-doc/latest/representation/data_structures-gen.html#_
 PARTY_SELF -[#gray]up-|> PARTY_PROXY
 
 
-class INTERVAL_EVENT<T> [[/openehr-doc/latest/representation/data_structures-gen.html#_class_interval_event]] {
+class INTERVAL_EVENT<T:ITEM_STRUCTURE> [[/openehr-doc/latest/representation/data_structures-gen.html#_class_interval_event]] {
         .. access ..
         width : DV_DURATION
         sample_count :? Integer
@@ -137,7 +155,7 @@ HISTORY *--> "0..* events" EVENT
 
 abstract class PARTY_PROXY [[/openehr-doc/latest/representation/data_structures-gen.html#_class_party_proxy]] {
         .. access ..
-        external_ref :? PARTY_REF
+        external_ref :? OBJECT_REF<Any>
 }
 
 class ITEM_TABLE [[/openehr-doc/latest/representation/data_structures-gen.html#_class_item_table]] {

@@ -1,0 +1,132 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *class SOME_TYPE*
+
+
+h|
+2+^h|*access*
+
+h|0..1
+|*standard_quantity_attr*: xref:representation:data_types-gen.adoc#_class_dv_quantity[DV_QUANTITY]
+a|
+
+h|0..1
+|*clinical_quantity_attr_1*: xref:representation:data_types-gen.adoc#_class_dv_quantity[DV_QUANTITY]
+a|
+
+h|0..1
+|*clinical_quantity_attr_2*: xref:representation:data_types-gen.adoc#_class_dv_quantity[DV_QUANTITY]
+a|
+
+h|0..1
+|*clinical_quantity_attr_3*: xref:representation:data_types-gen.adoc#_class_dv_quantity[DV_QUANTITY]
+a|
+
+h|0..1
+|*clinical_quantity_attr_4*: xref:representation:data_types-gen.adoc#_class_data_value[DATA_VALUE]
+a|
+
+h|0..1
+|*clinical_quantity_attr_5*: xref:representation:data_types-gen.adoc#_class_data_value[DATA_VALUE]
+a|
+
+h|0..1
+|*clinical_quantity_attr_6*: xref:representation:data_types-gen.adoc#_class_data_value[DATA_VALUE]
+a|
+
+h|0..1
+|*standard_ordinal_attr*: xref:representation:data_types-gen.adoc#_class_dv_ordinal[DV_ORDINAL]
+a|
+
+h|0..1
+|*clinical_ordinal_attr_1*: xref:representation:data_types-gen.adoc#_class_data_value[DATA_VALUE]
+a|
+
+h|0..1
+|*clinical_ordinal_attr_2*: xref:representation:data_types-gen.adoc#_class_data_value[DATA_VALUE]
+a|
+
+h|0..1
+|*clinical_coded_attr_1*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE]
+a|
+
+h|0..1
+|*clinical_coded_attr_2*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE]
+a|
+
+h|0..1
+|*clinical_coded_attr_3*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE]
+a|
+
+h|0..1
+|*clinical_coded_attr_4*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE]
+a|
+
+h|0..1
+|*standard_coded_text_attr*: xref:representation:data_types-gen.adoc#_class_dv_coded_text[DV_CODED_TEXT]
+a|
+
+h|0..1
+|*standard_coded_text_attr_2*: xref:representation:data_types-gen.adoc#_class_dv_coded_text[DV_CODED_TEXT]
+a|
+
+h|0..1
+|*clinical_coded_text_attr_1*: xref:representation:data_types-gen.adoc#_class_dv_coded_text[DV_CODED_TEXT]
+a|
+
+h|0..1
+|*clinical_coded_text_attr_2*: xref:representation:data_types-gen.adoc#_class_dv_coded_text[DV_CODED_TEXT]
+a|
+
+h|0..1
+|*qty_interval_attr_1*: xref:representation:data_types-gen.adoc#_class_dv_interval[DV_INTERVAL]<xref:representation:data_types-gen.adoc#_class_dv_quantity[DV_QUANTITY]>
+a|
+
+h|0..1
+|*qty_interval_attr_2*: xref:representation:data_types-gen.adoc#_class_dv_interval[DV_INTERVAL]<xref:representation:data_types-gen.adoc#_class_dv_quantity[DV_QUANTITY]>
+a|
+
+h|1
+|*name*: xref:representation:data_types-gen.adoc#_class_dv_text[DV_TEXT]
+a|Runtime name of this fragment, used to build runtime paths. This is the term provided via
+a clinical application or batch process to name this EHR construct: its retention in the
+EHR faithfully preserves the original label by which this entry was known to end users.
+
+h|0..1
+|*links*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:data_marking-gen.adoc#_class_link[LINK]>
+a|Links to other archetyped structures (data whose root object inherits from `ARCHETYPED`,
+such as `ENTRY`, `SECTION` and so on). Links may be to structures in other compositions.
+
+h|0..1
+|*feeder_audit*: xref:representation:data_marking-gen.adoc#_class_feeder_audit[FEEDER_AUDIT]
+a|Audit trail from non-openEHR system of original commit of information forming the content
+of this node, or from a conversion gateway which has synthesised this node.
+
+h|
+2+^h|*infrastructure*
+
+h|1
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
+h|0..1
+|*uid*: xref:representation:identification-gen.adoc#_class_uid_based_id[UID_BASED_ID]
+a|Optional globally unique object identifier for root points of archetyped structures.
+
+h|1
+|*archetype_node_id*: xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Design-time archetype identifier of this node taken from its generating archetype; used to
+build archetype paths. Always in the form of an at-code, e.g. `at0005`. This value enables
+a 'standardised' name for this node to be generated, by referring to the generating
+archetype local terminology.
+
+At an archetype root point, the value of this attribute is always the stringified form of
+the `archetype_id` found in the `archetype_details` object.
+
+h|0..1
+|*archetype_details*: xref:representation:data_marking-gen.adoc#_class_archetyped[ARCHETYPED]
+a|Details of archetyping used on this node.
+
+|===

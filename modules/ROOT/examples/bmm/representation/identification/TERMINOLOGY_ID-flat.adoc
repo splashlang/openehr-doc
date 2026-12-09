@@ -18,9 +18,25 @@ h|*Inherit*
 h|
 2+^h|*access*
 
+h|func
+|*name* : xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Return the terminology id (which includes the version in some cases). Distinct names correspond to distinct (i.e. non-compatible) 
+terminologies. Thus the names "ICD10AM" and "ICD10" refer to distinct terminologies.
+
+h|func
+|*version_id* : xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Version of this terminology, if versioning supported, else the empty string.
+
 h|prop +
   
 |*value*: xref:representation:builtin_types-gen.adoc#_class_string[String]
 a|The value of the id in the form defined below.
+
+h|
+2+^h|*conversion*
+
+h|func
+|*as_string* : xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|
 
 |===

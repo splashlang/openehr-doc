@@ -8,24 +8,4 @@
 h|
 2+^h|*values*
 
-h|
-|*pk_ratio* = 0
-a|
-
-h|
-|*pk_unitary* = 1
-a|
-
-h|
-|*pk_percent* = 2
-a|
-
-h|
-|*pk_fraction* = 3
-a|
-
-h|
-|*pk_integer_fraction* = 4
-a|
-
 |===

@@ -26,7 +26,7 @@ a|Optional archetype (i.e. AQL) or RM path within `target`, used to tag a fine-g
 element.
 
 h|1
-|*owner_id*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]
+|*owner_id*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]<xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]>
 a|Identifier of owner object, such as EHR.
 
 |===

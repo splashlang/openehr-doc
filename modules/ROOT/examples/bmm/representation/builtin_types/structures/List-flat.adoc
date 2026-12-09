@@ -22,6 +22,15 @@ h|func
 a|Return last element.
 
 h|func
+|*item* ( +
+n: xref:representation:builtin_types-gen.adoc#_class_integer[Integer]): V +
+ +
+  *pre_cond* +
+    index_valid: n > 0 ∧ n <= count();
+
+a|Return nth item in container. The value n is 1-based.
+
+h|func
 |*has* ( +
 v: V): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|Test for membership of a value.
@@ -35,41 +44,49 @@ h|func
 a|True if container is empty.
 
 h|
+2+^h|*transform*
+
+h|func
+|*zip* ( +
+other: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_any[Any]>): xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_pair[Pair]<V, xref:representation:builtin_types-gen.adoc#_class_any[Any]>>
+a|
+
+h|
 2+^h|*comparison*
 
 h|func
 |*there_exists* ( +
-test: (V) -> Boolean): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
-  *alias* there exists, ∃
+test: (V) -> xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+  *alias* ∃
 
 a|Existential quantifier applied to container, taking one agent argument test whose signature is (v:T): Boolean.
 
 h|func
 |*for_all* ( +
-test: (V) -> Boolean): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
-  *alias* for all, ∀
+test: (V) -> xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+  *alias* ∀
 
 a|Universal quantifier applied to container, taking one agent argument test whose signature is (v:T): Boolean.
 
 h|func
 |*matching* ( +
-test: (V) -> Boolean): xref:representation:builtin_types-gen.adoc#_class_list[List]<V>
+test: (V) -> xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref:representation:builtin_types-gen.adoc#_class_list[List]<V>
 a|Return a List all items matching the predicate function test which has signature (v:T): Boolean.
 If no matches, an empty List is returned.
 
 h|func
 |*select* ( +
-test: (V) -> Boolean): V
+test: (V) -> xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): V
 a|Return first item matching the predicate function test which has signature (v:T): Boolean, or Void if no match.
 
 h|*Invariants*
 2+a|
 
 h|
-2+a|first_validity: ¬ is_empty ⇒ ∃ first;
+2+a|first_validity: ¬ is_empty() ⇒ ∃ first();
 
 h|
-2+a|last_validity: ¬ is_empty ⇒ ∃ last;
+2+a|last_validity: ¬ is_empty() ⇒ ∃ last();
 
 
 |===

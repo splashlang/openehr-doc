@@ -6,10 +6,11 @@ skinparam groupInheritance 2
 skinparam citedClassColor #FDFDFD
 
 
-class OBJECT_REF [[/openehr-doc/latest/representation/identification-gen.html#_class_object_ref]] {
+class OBJECT_REF<T> [[/openehr-doc/latest/representation/identification-gen.html#_class_object_ref]] {
         .. access ..
         namespace : String
         type : String
+        resolved :? T
 }
 
 OBJECT_REF *--> "1 id" OBJECT_ID
@@ -100,6 +101,9 @@ OBJECT_VERSION_ID -[#gray]up-|> UID_BASED_ID
 
 
 class TERMINOLOGY_ID [[/openehr-doc/latest/representation/identification-gen.html#_class_terminology_id]] {
+        .. access ..
+        name: String
+        version_id: String
 }
 
 TERMINOLOGY_ID -[#gray]up-|> OBJECT_ID
@@ -108,13 +112,9 @@ TERMINOLOGY_ID -[#gray]up-|> OBJECT_ID
 abstract class OBJECT_ID [[/openehr-doc/latest/representation/identification-gen.html#_class_object_id]] {
         .. access ..
         value : String
+        .. conversion ..
+        as_string: String
 }
-
-class PARTY_REF [[/openehr-doc/latest/representation/identification-gen.html#_class_party_ref]] {
-}
-
-PARTY_REF -[#gray]up-|> OBJECT_REF
-
 
 class UUID [[/openehr-doc/latest/representation/identification-gen.html#_class_uuid]] {
 }

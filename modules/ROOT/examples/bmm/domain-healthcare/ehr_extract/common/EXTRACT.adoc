@@ -1,0 +1,89 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *class EXTRACT*
+
+h|*Description*
+2+a|Generic model of an Extract of some information from a repository.
+
+h|*Inherit*
+2+|xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+
+h|
+2+^h|*access*
+
+h|prop +
+  0..1
+|*chapters*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:domain-healthcare:ehr_extract-gen.adoc#_class_extract_chapter[EXTRACT_CHAPTER]>
+a|The content extracted and serialised from the source repository for this Extract.
+
+h|prop +
+  0..1
+|*specification*: xref:domain-healthcare:ehr_extract-gen.adoc#_class_extract_spec[EXTRACT_SPEC]
+a|The specification that this Extract actually conforms to; might not be identical with the
+specification of the corresponding request.
+
+h|prop +
+  0..1
+|*request_id*: xref:representation:identification-gen.adoc#_class_uid[UID]
+a|Reference to causing Request, if any.
+
+h|prop +
+  
+|*time_created*: xref:representation:data_types-gen.adoc#_class_dv_date_time[DV_DATE_TIME]
+a|Creation time of this Extract
+
+h|prop +
+  
+|*system_id*: xref:representation:identification-gen.adoc#_class_hier_object_id[HIER_OBJECT_ID]
+a|Identifier of creating system.
+
+h|prop +
+  
+|*sequence_nr*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer]
+a|Number of this Extract response in sequence of responses to Extract request identified by
+`request_id`. If this is the sole response, or there was no request, value is 1.
+
+h|prop +
+  0..1
+|*participations*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:domain-healthcare:ehr_extract-gen.adoc#_class_extract_participation[EXTRACT_PARTICIPATION]>
+a|Participations relevant to the creation of this Extract.
+
+h|
+2+^h|*infrastructure*
+
+h|override prop +
+  
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
+h|override func
+|*item_at_path* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_any[Any]
+a|The item at a path (relative to this item); only valid for unique paths, i.e. paths that
+resolve to a single item.
+
+h|override func
+|*items_at_path* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_any[Any]>
+a|List of items corresponding to a non-unique path.
+
+h|override func
+|*path_exists* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if the path exists in the data with respect to the current item.
+
+h|override func
+|*path_of_item* ( +
+a_loc: xref:representation:data_marking-gen.adoc#_class_pathable[PATHABLE]): xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|The path to an item relative to the root of this archetyped structure.
+
+h|*Invariants*
+2+a|
+
+h|
+2+a|sequence_nr_valid: sequence_nr >= 1;
+
+
+|===

@@ -8,6 +8,10 @@
 h|
 2+^h|*access*
 
+h|0..1
+|*parent*: xref:languages:aom2-gen.adoc#_class_c_attribute[C_ATTRIBUTE]
+a|
+
 h|1
 |*rm_type_name*: xref:representation:builtin_types-gen.adoc#_class_string[String]
 a|Reference model type that this node corresponds to.
@@ -43,11 +47,6 @@ h|0..1
 a|Optional indicator of order of this node with respect to another sibling. Only meaningful
 in a specialised archetype for a `C_OBJECT` within a `C_ATTRIBUTE` with `is_multiple_ =
 True`.
-
-h|0..1
-|*parent*: xref:languages:aom2-gen.adoc#_class_archetype_constraint[ARCHETYPE_CONSTRAINT]
-a|Parent node, except in the case of the top of a tree, i.e. root `C_COMPLEX_OBJECT` of an
-archetype definition.
 
 h|0..1
 |*soc_parent*: xref:languages:aom2-gen.adoc#_class_c_second_order[C_SECOND_ORDER]

@@ -13,4 +13,11 @@ h|1
 a|The value of the identity. This will often taken the form of a parseable string or a small
 structure of strings.
 
+h|
+2+^h|*infrastructure*
+
+h|1
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
 |===

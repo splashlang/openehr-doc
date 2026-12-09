@@ -6,7 +6,7 @@
 enumeration TASK_STATUS
     base_type String
 
-feature_group ("values")
+values
 
     planned ("planned");
 

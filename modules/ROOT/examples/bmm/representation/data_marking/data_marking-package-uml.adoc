@@ -8,13 +8,14 @@ skinparam citedClassColor #FDFDFD
 
 abstract class PATHABLE [[/openehr-doc/latest/representation/data_marking-gen.html#_class_pathable]] {
         .. infrastructure ..
-        parent: PATHABLE
         item_at_path(a_path: String): Any
         items_at_path(a_path: String): List<Any>
         path_exists(a_path: String): Boolean
-        path_unique(a_path: String): Boolean
         path_of_item(a_loc: PATHABLE): String
+        path_unique(a_path: String): Boolean
 }
+
+PATHABLE *--> "1 parent" PATHABLE
 
 abstract class LOCATABLE [[/openehr-doc/latest/representation/data_marking-gen.html#_class_locatable]] {
         .. infrastructure ..
@@ -41,7 +42,7 @@ class ITEM_TAG [[/openehr-doc/latest/representation/data_marking-gen.html#_class
         value :? String
         target : UID_BASED_ID
         target_path :? String
-        owner_id : OBJECT_REF
+        owner_id : OBJECT_REF<LOCATABLE>
 }
 
 class LINK [[/openehr-doc/latest/representation/data_marking-gen.html#_class_link]] {

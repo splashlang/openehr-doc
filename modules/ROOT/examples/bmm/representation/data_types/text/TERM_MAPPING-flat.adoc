@@ -85,7 +85,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|purpose_valid: ∃ purpose ⇒ terminology(Terminology_id_openehr).has_code_for_group_id(Group_id_term_mapping_purpose, purpose.defining_code);
+2+a|purpose_valid: ∃ purpose ⇒ TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_term_mapping_purpose, purpose.defining_code.code_string);
 
 h|
 2+a|match_valid: is_valid_match_code(match);

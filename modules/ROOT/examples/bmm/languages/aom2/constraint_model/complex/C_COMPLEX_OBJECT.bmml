@@ -27,7 +27,7 @@ feature_group ("status")
     | 
     func any_allowed: Boolean
         post_cond
-            result_valid: Result = attributes.is_empty ∧ ¬ is_prohibited;
+            result_valid: Result = attributes.is_empty() ∧ ¬ is_prohibited();
         ;
 
 

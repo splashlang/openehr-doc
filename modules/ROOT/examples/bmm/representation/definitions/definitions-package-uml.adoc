@@ -14,13 +14,60 @@ class BASIC_DEFINITIONS [[/openehr-doc/latest/representation/definitions-gen.htm
         Regex_any_pattern:String
         Default_encoding:String
         None_type_name:String
+        Regex_any_string:String
+        Terminology_separator:String
+        .. comparison ..
+        valid_version(version: String): Boolean
 }
+
+class CODE_SET [[/openehr-doc/latest/representation/definitions-gen.html#_class_code_set]] {
+        .. access ..
+        name : String
+        openehr_id : String
+        issuer : String
+        external_id :? String
+        has_code(code: String): Boolean
+}
+
+CODE_SET *--> "0..* codes" CODE
+
+CODE_SET *--> "0..1 status" TERMINOLOGY_STATUS
 
 enum TREND_KIND [[/openehr-doc/latest/representation/definitions-gen.html#_class_trend_kind]] {
         .. values ..
         increase
         decrease
         change
+}
+
+class TV [[/openehr-doc/latest/representation/definitions-gen.html#_class_tv]] {
+        .. definitions ..
+        Terminology_id_openehr:String
+        Code_set_id_languages:String
+        Code_set_id_character_sets:String
+        Code_set_id_countries:String
+        Code_set_id_media_types:String
+        Code_set_id_normal_statuses:String
+        Code_set_id_compression_algorithms:String
+        Code_set_id_integrity_check_algorithms:String
+        Value_set_id_term_mapping_purpose:String
+        Value_set_id_composition_category:String
+        Value_set_id_setting:String
+        Value_set_id_null_flavour:String
+        Value_set_id_event_math_function:String
+        Value_set_id_subject_relationship:String
+        Value_set_id_instruction_transitions:String
+        Value_set_id_instruction_states:String
+        Value_set_id_audit_change_type:String
+        Value_set_id_attestation_reason:String
+        Value_set_id_version_lifecycle_state:String
+        Value_set_id_participation_function:String
+        Value_set_id_participation_mode:String
+        .. access ..
+        code_set(name: String): CODE_SET
+        terminology(terminology_name: String): TERMINOLOGY
+        value_set(terminology_name: String, ...): TERMINOLOGY_VALUE_SET
+        has_value_set_code(terminology_name: String, ...): Boolean
 }
 
 enum TASK_STATUS [[/openehr-doc/latest/representation/definitions-gen.html#_class_task_status]] {
@@ -31,6 +78,16 @@ enum TASK_STATUS [[/openehr-doc/latest/representation/definitions-gen.html#_clas
         completed
         abandoned
 }
+
+class TERMINOLOGY_VALUE_SET [[/openehr-doc/latest/representation/definitions-gen.html#_class_terminology_value_set]] {
+        .. access ..
+        name : String
+        openehr_id : String
+}
+
+TERMINOLOGY_VALUE_SET *--> "0..* concepts" TERMINOLOGY_CONCEPT
+
+TERMINOLOGY_VALUE_SET *--> "0..1 status" TERMINOLOGY_STATUS
 
 enum MATH_FUNCTION_KIND [[/openehr-doc/latest/representation/definitions-gen.html#_class_math_function_kind]] {
         .. values ..
@@ -47,12 +104,47 @@ enum MATH_FUNCTION_KIND [[/openehr-doc/latest/representation/definitions-gen.htm
 }
 
 class OPENEHR_DEFINITIONS [[/openehr-doc/latest/representation/definitions-gen.html#_class_openehr_definitions]] {
-        .. infrastructure ..
+        .. access ..
         Local_terminology_id:String
 }
 
 OPENEHR_DEFINITIONS -[#gray]up-|> BASIC_DEFINITIONS
 
+
+class TERMINOLOGY [[/openehr-doc/latest/representation/definitions-gen.html#_class_terminology]] {
+        .. access ..
+        name : String
+        language : String
+        version :? String
+        date :? Iso8601_date
+}
+
+TERMINOLOGY *--> "0..* code_sets" CODE_SET
+
+TERMINOLOGY *--> "0..* value_sets" TERMINOLOGY_VALUE_SET
+
+enum TERMINOLOGY_STATUS [[/openehr-doc/latest/representation/definitions-gen.html#_class_terminology_status]] {
+        .. values ..
+        trial
+        active
+        retired
+}
+
+class TERMINOLOGY_CONCEPT [[/openehr-doc/latest/representation/definitions-gen.html#_class_terminology_concept]] {
+        .. access ..
+        id : String
+        rubric : String
+}
+
+TERMINOLOGY_CONCEPT *--> "0..1 status" TERMINOLOGY_STATUS
+
+class CODE [[/openehr-doc/latest/representation/definitions-gen.html#_class_code]] {
+        .. access ..
+        value : String
+        description :? String
+}
+
+CODE *--> "0..1 status" TERMINOLOGY_STATUS
 
 enum VALIDITY_KIND [[/openehr-doc/latest/representation/definitions-gen.html#_class_validity_kind]] {
         .. values ..
@@ -62,7 +154,7 @@ enum VALIDITY_KIND [[/openehr-doc/latest/representation/definitions-gen.html#_cl
         disallowed
 }
 
-class Time_Definitions [[/openehr-doc/latest/representation/definitions-gen.html#_class_time_definitions]] {
+class Time_definitions [[/openehr-doc/latest/representation/definitions-gen.html#_class_time_definitions]] {
         .. definitions ..
         Seconds_in_minute:Integer
         Minutes_in_hour:Integer
@@ -79,6 +171,17 @@ class Time_Definitions [[/openehr-doc/latest/representation/definitions-gen.html
         Nominal_days_in_year:Real
         Min_timezone_hour:Integer
         Max_timezone_hour:Integer
+        valid_year(year: Integer): Boolean
+        valid_month(month: Integer): Boolean
+        valid_day(year: Integer, ...): Boolean
+        valid_hour(hour: Integer, ...): Boolean
+        valid_minute(minute: Integer): Boolean
+        valid_second(second: Integer): Boolean
+        valid_fractional_second(fraction_second: Real): Boolean
+        valid_iso8601_date(s: String): Boolean
+        valid_iso8601_time(s: String): Boolean
+        valid_iso8601_date_time(s: String): Boolean
+        valid_iso8601_duration(s: String): Boolean
 }
 
 enum VERSION_STATUS [[/openehr-doc/latest/representation/definitions-gen.html#_class_version_status]] {

@@ -16,6 +16,12 @@ class EVENT_CONTEXT [[/openehr-doc/latest/foundation/subject_record-gen.html#_cl
         setting : DV_CODED_TEXT
         other_context :? ITEM_STRUCTURE
         health_care_facility :? PARTY_IDENTIFIED
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 EVENT_CONTEXT -[#gray]up-|> PATHABLE
@@ -24,6 +30,12 @@ EVENT_CONTEXT -[#gray]up-|> PATHABLE
 EVENT_CONTEXT *--> "0..* participations" PARTICIPATION
 
 abstract class CONTENT_ITEM [[/openehr-doc/latest/foundation/subject_record-gen.html#_class_content_item]] {
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 CONTENT_ITEM -[#gray]up-|> LOCATABLE
@@ -45,6 +57,12 @@ class COMPOSITION [[/openehr-doc/latest/foundation/subject_record-gen.html#_clas
         category : DV_CODED_TEXT
         composer : PARTY_PROXY
         is_persistent: Boolean
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 COMPOSITION -[#gray]up-|> LOCATABLE

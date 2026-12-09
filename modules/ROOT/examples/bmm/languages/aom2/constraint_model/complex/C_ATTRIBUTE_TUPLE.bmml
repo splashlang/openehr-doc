@@ -38,7 +38,7 @@ feature_group ("comparison")
     | to the node other. Typically used to test if an inherited node locally contains any
     | constraints.
     | 
-    func c_congruent_to(other: C_SECOND_ORDER): Boolean
+    func c_congruent_to(other: C_ATTRIBUTE_TUPLE): Boolean
         ;
 
 

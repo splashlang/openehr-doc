@@ -6,7 +6,7 @@
 
 
 h|
-2+^h|*access*
+2+^h|*attributes*
 
 h|1
 |*narrative*: xref:representation:data_types-gen.adoc#_class_dv_text[DV_TEXT]

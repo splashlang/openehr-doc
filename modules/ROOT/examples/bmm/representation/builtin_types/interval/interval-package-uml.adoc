@@ -30,6 +30,9 @@ Proper_interval -[#gray]up-|> Interval
 
 
 class Multiplicity_interval [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_multiplicity_interval]] {
+        .. initialisation ..
+        make_open: Multiplicity_interval
+        make_bounded(a_lower: Integer, ...): Multiplicity_interval
         .. access ..
         is_open: Boolean
         is_optional: Boolean
@@ -42,15 +45,15 @@ Multiplicity_interval -[#gray]up-|> Proper_interval
 
 abstract class Interval<T:Ordered> [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_interval]] {
         .. access ..
-        lower :? T
-        upper :? T
+        lower :? T:Ordered
+        upper :? T:Ordered
         lower_unbounded : Boolean
         upper_unbounded : Boolean
         lower_included : Boolean
         upper_included : Boolean
-        has(e: T): Boolean
-        intersects(other: Interval<T>): Boolean
-        contains(other: Interval<T>): Boolean
+        has(e: T:Ordered): Boolean
+        intersects(other: Interval<T:Ordered>): Boolean
+        contains(other: Interval<T:Ordered>): Boolean
         is_equal(other: Any): Boolean
 }
 

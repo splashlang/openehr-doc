@@ -15,6 +15,15 @@ h|*Inherit*
 2+|xref:representation:data_types-gen.adoc#_class_dv_uri[DV_URI]
 
 h|
+2+^h|*definitions*
+
+h|const +
+  
+|*Ehr_scheme*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "ehr"
+a|
+
+h|
 2+^h|*access*
 
 h|prop +
@@ -57,7 +66,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|scheme_valid: scheme.is_equal(Ehr_scheme);
+2+a|scheme_valid: scheme().is_equal(Ehr_scheme);
 
 
 |===

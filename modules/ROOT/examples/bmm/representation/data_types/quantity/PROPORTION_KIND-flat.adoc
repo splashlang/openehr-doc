@@ -8,7 +8,7 @@ h|*Description*
 2+a|Class of enumeration constants defining types of proportion for the `DV_PROPORTION` class.
 
 h|*Inherit*
-2+|xref:representation:builtin_types-gen.adoc#_class_integer[Integer]
+2+|xref:representation:builtin_types-gen.adoc#_class_integer[Integer],xref:representation:builtin_types-gen.adoc#_class_enumeration[Enumeration]
 
 h|
 2+^h|*values*
@@ -98,7 +98,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: ¬ (other < self);
+    valid_result: ¬ (other < Self);
 
 a|True if current object less than or equal to `other`.
 
@@ -109,7 +109,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other < self);
+    valid_result: Result = (other < Self);
 
 a|True if current object greater than `other`.
 
@@ -120,8 +120,24 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other <= self);
+    valid_result: Result = (other <= Self);
 
 a|True if current object greater than or equal to `other`.
+
+h|
+2+^h|*validation*
+
+h|func
+|*value_list* : xref:representation:builtin_types-gen.adoc#_class_list[List]<T>
+a|The values of the enumeration, in order.
+
+h|func
+|*valid_value* ( +
+v: T): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+ +
+  *post_cond* +
+    validity: Result = value_list().has(v);
+
+a|True if `v` is one of the values of the enumeration.
 
 |===

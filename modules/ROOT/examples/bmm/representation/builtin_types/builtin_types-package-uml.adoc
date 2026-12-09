@@ -7,6 +7,16 @@ skinparam citedClassColor #FDFDFD
 
 
 abstract class Any [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_any]] {
+        .. builtin ..
+        generating_type: String
+        .. operators ..
+        is_equal(other: Any): Boolean
+}
+
+abstract class Enumeration<T> [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_enumeration]] {
+        .. validation ..
+        value_list: List<T>
+        valid_value(v: T): Boolean
 }
 
 package primitive_types {

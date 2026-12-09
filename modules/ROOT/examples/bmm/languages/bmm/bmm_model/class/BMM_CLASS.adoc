@@ -83,14 +83,4 @@ h|func
 a|Fully qualified class name, of form: `package.package.CLASS` with package path in lower-
 case and class in original case.
 
-h|*Invariants*
-2+a|
-
-h|
-2+a|inv_constructors: ∀ p:creators ¦ procedures.has(p);
-
-h|
-2+a|inv_converters: ∀ p:converters ¦ creators.has(p) ∧ p.arity() = 1;
-
-
 |===

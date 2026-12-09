@@ -8,7 +8,7 @@ h|*Description*
 2+a|Enumeration representing operators.
 
 h|*Inherit*
-2+|xref:representation:builtin_types-gen.adoc#_class_string[String]
+2+|xref:representation:builtin_types-gen.adoc#_class_string[String],xref:representation:builtin_types-gen.adoc#_class_enumeration[Enumeration]
 
 h|
 2+^h|*values*

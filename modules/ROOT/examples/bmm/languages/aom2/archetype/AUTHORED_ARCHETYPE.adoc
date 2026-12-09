@@ -50,10 +50,10 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|invariant_adl_version_validity: valid_version_id(adl_version);
+2+a|invariant_adl_version_validity: BASIC_DEFINITIONS.valid_version(adl_version);
 
 h|
-2+a|invariant_rm_release: valid_version_id(rm_release);
+2+a|invariant_rm_release: BASIC_DEFINITIONS.valid_version(rm_release);
 
 h|
 2+a|description_validity: ∃ description;

@@ -9,4 +9,21 @@ h|*Description*
 `Object` in an object-oriented technology. Defined here to provide value and reference
 equality semantics.
 
+h|
+2+^h|*builtin*
+
+h|func
+|*generating_type* : xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Output dynamic type of this object, including generics if applicable.
+
+h|
+2+^h|*operators*
+
+h|func
+|*is_equal* ( +
+other: xref:representation:builtin_types-gen.adoc#_class_any[Any]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+  *alias* ==
+
+a|Value equality operator
+
 |===

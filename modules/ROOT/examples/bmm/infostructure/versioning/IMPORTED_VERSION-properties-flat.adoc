@@ -13,7 +13,7 @@ h|1
 a|The `ORIGINAL_VERSION` object that was imported.
 
 h|1
-|*contribution*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]
+|*contribution*: xref:representation:identification-gen.adoc#_class_hier_object_id[HIER_OBJECT_ID]
 a|Contribution in which this version was added.
 
 h|0..1

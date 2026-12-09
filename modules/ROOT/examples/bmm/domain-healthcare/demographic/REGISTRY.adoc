@@ -1,0 +1,50 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *class REGISTRY*
+
+h|*Description*
+2+a|Demographic registry container.
+
+h|*Inherit*
+2+|xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+
+h|
+2+^h|*access*
+
+h|prop +
+  
+|*parties*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]<xref:foundation:demographic-gen.adoc#_class_party[PARTY]>>
+a|The content extracted and serialised from the source repository for this Extract.
+
+h|
+2+^h|*infrastructure*
+
+h|override prop +
+  
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
+h|override func
+|*item_at_path* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_any[Any]
+a|The item at a path (relative to this item); only valid for unique paths, i.e. paths that
+resolve to a single item.
+
+h|override func
+|*items_at_path* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_any[Any]>
+a|List of items corresponding to a non-unique path.
+
+h|override func
+|*path_exists* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if the path exists in the data with respect to the current item.
+
+h|override func
+|*path_of_item* ( +
+a_loc: xref:representation:data_marking-gen.adoc#_class_pathable[PATHABLE]): xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|The path to an item relative to the root of this archetyped structure.
+
+|===

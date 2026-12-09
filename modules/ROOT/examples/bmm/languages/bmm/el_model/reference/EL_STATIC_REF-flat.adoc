@@ -48,7 +48,7 @@ h|func
 |*is_boolean* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    result_validity: Result = eval_type().equal(BMM_MODEL.boolean_type_definition());
+    result_validity: Result = (eval_type().type_name() = "Boolean");
 
 a|True if `eval_type` is notionally Boolean (i.e. a `BMM_SIMPLE_TYPE` with `type_name()`
 = `Boolean`).

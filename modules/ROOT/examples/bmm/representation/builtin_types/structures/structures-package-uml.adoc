@@ -16,6 +16,9 @@ class List<V> [[/openehr-doc/latest/representation/builtin_types-gen.html#_class
         .. access ..
         first: V
         last: V
+        item(n: Integer): V
+        .. transform ..
+        zip(other: List<Any>): List<Pair<V, Any>>
 }
 
 List -[#gray]up-|> Container
@@ -23,8 +26,8 @@ List -[#gray]up-|> Container
 
 class Map<K:Ordered, V> [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_map]] {
         .. access ..
-        has_key: Boolean
-        item: V
+        has_key(a_key: String): Boolean
+        item_at_key(a_key: String): V
 }
 
 Map -[#gray]up-|> Container
@@ -47,5 +50,11 @@ class Set<V> [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_
 
 Set -[#gray]up-|> Container
 
+
+class Pair<T, U> [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_pair]] {
+        .. access ..
+        first : T
+        second : U
+}
 
 ....

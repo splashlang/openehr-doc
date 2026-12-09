@@ -9,7 +9,7 @@ h|*Description*
 prerelease, release, build.
 
 h|*Inherit*
-2+|xref:representation:builtin_types-gen.adoc#_class_string[String]
+2+|xref:representation:builtin_types-gen.adoc#_class_string[String],xref:representation:builtin_types-gen.adoc#_class_enumeration[Enumeration]
 
 h|
 2+^h|*values*
@@ -38,14 +38,6 @@ h|
 2+^h|*access*
 
 h|func
-|*is_empty* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
-a|True if string is empty, i.e. equal to "".
-
-h|func
-|*is_integer* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
-a|True if string can be parsed as an integer.
-
-h|func
 |*as_integer* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer]
 a|Return the integer corresponding to the integer value represented in this string.
 
@@ -54,8 +46,47 @@ h|func
 other: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|Return True if this String contains `other` (case-sensitive).
 
+h|func
+|*starts_with* ( +
+other: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return True if this String contains `other` at the start (case-sensitive).
+
+h|func
+|*count* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer]
+a|Return length of this string.
+
+h|
+2+^h|*status*
+
+h|func
+|*is_empty* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if string is empty, i.e. equal to "".
+
+h|func
+|*is_integer* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if string can be parsed as an integer.
+
+h|func
+|*is_justified* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if string has no leading or traiing whitespace.
+
+h|func
+|*is_upper* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return True if this String contains only upper-case characters, potentially including other printable characters.
+
+h|func
+|*is_lower* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Return True if this String contains only lower-case characters, potentially including other printable characters.
+
 h|
 2+^h|*operators*
+
+h|func
+|*is_equal* ( +
+other: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+  *alias* ==
+
+a|Value equality operator
 
 h|func
 |*append* ( +
@@ -78,7 +109,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: ¬ (other < self);
+    valid_result: ¬ (other < Self);
 
 a|True if current object less than or equal to `other`.
 
@@ -89,7 +120,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other < self);
+    valid_result: Result = (other < Self);
 
 a|True if current object greater than `other`.
 
@@ -100,8 +131,24 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other <= self);
+    valid_result: Result = (other <= Self);
 
 a|True if current object greater than or equal to `other`.
+
+h|
+2+^h|*validation*
+
+h|func
+|*value_list* : xref:representation:builtin_types-gen.adoc#_class_list[List]<T>
+a|The values of the enumeration, in order.
+
+h|func
+|*valid_value* ( +
+v: T): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+ +
+  *post_cond* +
+    validity: Result = value_list().has(v);
+
+a|True if `v` is one of the values of the enumeration.
 
 |===

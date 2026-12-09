@@ -9,6 +9,8 @@ class C_ATTRIBUTE
 
 feature_group ("access")
 
+    prop parent :? C_COMPLEX_OBJECT;
+
     | 
     | Reference model attribute within the enclosing type represented by a `C_OBJECT`.
     | 
@@ -54,7 +56,7 @@ feature_group ("access")
     | 
     func any_allowed: Boolean
         post_cond
-            valid_result: Result = children.is_empty ∧ ¬ is_prohibited;
+            valid_result: Result = children.is_empty() ∧ ¬ is_prohibited();
         ;
 
     | 
@@ -62,7 +64,7 @@ feature_group ("access")
     | 
     func is_mandatory: Boolean
         post_cond
-            valid_result: Result = ∃ existence ∧ existence.is_mandatory;
+            valid_result: Result = ∃ existence ∧ existence.is_mandatory();
         ;
 
     | 
@@ -85,18 +87,18 @@ feature_group ("access")
     | 
     | Typically used to test if an inherited node locally contains any constraints.
     | 
-    func c_congruent_to(other: ARCHETYPE_CONSTRAINT): Boolean
+    func c_congruent_to(other: C_ATTRIBUTE): Boolean
         post_cond
-            valid_result: Result = ¬ ∃ existence ∧ (is_single ∧ other.is_single ∨ is_multiple ∧ other.is_multiple ∧ ¬ ∃ cardinality);
+            valid_result: Result = ¬ ∃ existence ∧ (is_single() ∧ other.is_single() ∨ is_multiple ∧ other.is_multiple ∧ ¬ ∃ cardinality);
         ;
 
     | 
     | True if constraints represented by this node, ignoring any sub-parts, are narrower or the
     | same as other. Typically used during validation of specialised archetype nodes.
     | 
-    func c_conforms_to(other: ARCHETYPE_CONSTRAINT, rmcc: (String, String) -> Boolean): Boolean
+    func c_conforms_to(other: C_ATTRIBUTE, rmcc: (String, String) -> Boolean): Boolean
         post_cond
-            valid_result: Result = existence_conforms_to(other) ∧ (is_single ∧ other.is_single ∨ is_multiple ∧ cardinality_conforms_to(other));
+            valid_result: Result = existence_conforms_to(other) ∧ (is_single() ∧ other.is_single() ∨ is_multiple ∧ cardinality_conforms_to(other));
         ;
 
     | 
@@ -104,7 +106,7 @@ feature_group ("access")
     | 
     func is_prohibited: Boolean
         post_cond
-            valid_result: Result = ∃ existence ∧ existence.is_prohibited;
+            valid_result: Result = ∃ existence ∧ existence.is_prohibited();
         ;
 
     | 
@@ -117,6 +119,12 @@ feature_group ("access")
     | True if the cardinality of this node conforms to other.cardinality, if it exists
     | 
     func cardinality_conforms_to(other: C_ATTRIBUTE): Boolean
+        ;
+
+    | 
+    | Number of children with either [nodeId] or specialisations of [nodeId].
+    | 
+    func child_reuse_count(nodeId: String): Integer
         ;
 
 

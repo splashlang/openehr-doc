@@ -59,7 +59,7 @@ h|func
 |*is_root_scope* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    result_valid: Result = (scope = self);
+    result_valid: Result = (scope = Self);
 
 a|True if this model element is the root of a model structure hierarchy.
 

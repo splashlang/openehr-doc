@@ -9,6 +9,8 @@ abstract class C_OBJECT
 
 feature_group ("access")
 
+    prop parent :? C_ATTRIBUTE;
+
     | 
     | Reference model type that this node corresponds to.
     | 
@@ -82,7 +84,7 @@ feature_group ("status")
     | 
     func is_prohibited: Boolean
         post_cond
-            result_valid: Result = ∃ occurrences ∧ occurrences.is_prohibited;
+            result_valid: Result = ∃ occurrences ∧ occurrences.is_prohibited();
         ;
 
 feature_group ("comparison")
@@ -117,7 +119,7 @@ feature_group ("comparison")
     |  	 * sibling_order is Void or else identical to other.sibling_order
     | 	 * node_id is identical or else is the only child that overlays the parent node
     | 
-    func c_congruent_to(other: ARCHETYPE_CONSTRAINT): Boolean
+    func c_congruent_to(other: C_OBJECT): Boolean
         ;
 
     | 
@@ -138,7 +140,7 @@ feature_group ("comparison")
     | 
     func node_id_conforms_to(other: C_OBJECT): Boolean
         post_cond
-            result_valid: Result = codes_conformant(node_id, other.node_id);
+            result_valid: Result = ADL_CODE_DEFINITIONS.codes_conformant(node_id, other.node_id);
         ;
 
     | 

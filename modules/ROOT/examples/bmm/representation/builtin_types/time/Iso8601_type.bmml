@@ -5,7 +5,7 @@
 | 
 
 abstract class Iso8601_type
-    is_a Temporal, Time_Definitions
+    is_a Temporal
 
 feature_group ("access")
 
@@ -26,6 +26,14 @@ feature_group ("access")
     | separators. This is the preferred format.
     | 
     func is_extended: Boolean
+        ;
+
+feature_group ("conversion")
+
+    | 
+    | Return string value in extended format.
+    | 
+    func as_string: String
         ;
 
 

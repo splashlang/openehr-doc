@@ -15,7 +15,7 @@ id will be the same in all instances of the same container in a distributed envi
 meaning that it can be understood as the uid of the virtual version tree.
 
 h|1
-|*owner_id*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]
+|*owner_id*: xref:representation:identification-gen.adoc#_class_uid[UID]
 a|Reference to object to which this version container belongs, e.g. the id of the containing
 EHR or other relevant owning entity.
 

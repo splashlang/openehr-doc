@@ -12,6 +12,19 @@ h|*Inherit*
 2+|xref:representation:builtin_types-gen.adoc#_class_proper_interval[Proper_interval]
 
 h|
+2+^h|*initialisation*
+
+h|func
+|*make_open* : xref:representation:builtin_types-gen.adoc#_class_multiplicity_interval[Multiplicity_interval]
+a|Make an open interval
+
+h|func
+|*make_bounded* ( +
+a_lower: xref:representation:builtin_types-gen.adoc#_class_integer[Integer], +
+an_upper: xref:representation:builtin_types-gen.adoc#_class_integer[Integer]): xref:representation:builtin_types-gen.adoc#_class_multiplicity_interval[Multiplicity_interval]
+a|Make a bounded interval
+
+h|
 2+^h|*access*
 
 h|func

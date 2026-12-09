@@ -32,7 +32,7 @@ feature_group ("comparison")
     | 
     func there_exists(test: (V) -> Boolean): Boolean
         alias
-            "there exists", "∃";
+            "∃";
         ;
 
     | 
@@ -40,7 +40,7 @@ feature_group ("comparison")
     | 
     func for_all(test: (V) -> Boolean): Boolean
         alias
-            "for all", "∀";
+            "∀";
         ;
 
     | 

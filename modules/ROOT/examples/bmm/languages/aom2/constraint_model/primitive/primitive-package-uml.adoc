@@ -39,8 +39,8 @@ abstract class C_TEMPORAL<T:Temporal> [[/openehr-doc/latest/languages/aom2-gen.h
         .. status ..
         any_allowed: Boolean
         .. comparison ..
-        c_value_conforms_to(other: C_ORDERED<T>): Boolean
-        c_value_congruent_to(other: C_ORDERED<T>): Boolean
+        c_value_conforms_to(other: C_TEMPORAL<T:Temporal>): Boolean
+        c_value_congruent_to(other: C_TEMPORAL<T:Temporal>): Boolean
 }
 
 C_TEMPORAL -[#gray]up-|> C_ORDERED
@@ -186,12 +186,12 @@ C_PRIMITIVE_OBJECT -[#gray]up-|> C_DEFINED_OBJECT
 abstract class C_ORDERED<T:Ordered> [[/openehr-doc/latest/languages/aom2-gen.html#_class_c_ordered]] {
         .. access ..
         constraint :? List<Interval<T>>
-        default_value :? T
-        assumed_value :? T
+        default_value :? T:Ordered
+        assumed_value :? T:Ordered
         any_allowed: Boolean
         .. comparison ..
-        c_value_conforms_to(other: C_ORDERED<T>): Boolean
-        c_value_congruent_to(other: C_ORDERED<T>): Boolean
+        c_value_conforms_to(other: C_ORDERED<T:Ordered>): Boolean
+        c_value_congruent_to(other: C_ORDERED<T:Ordered>): Boolean
 }
 
 C_ORDERED -[#gray]up-|> C_PRIMITIVE_OBJECT

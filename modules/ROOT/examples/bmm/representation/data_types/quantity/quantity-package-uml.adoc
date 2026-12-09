@@ -19,7 +19,10 @@ class DV_DURATION [[/openehr-doc/latest/representation/data_types-gen.html#_clas
 DV_DURATION -[#gray]up-|> DV_AMOUNT
 
 
-class REFERENCE_RANGE<T> [[/openehr-doc/latest/representation/data_types-gen.html#_class_reference_range]] {
+DV_DURATION -[#gray]up-|> Iso8601_duration
+
+
+class REFERENCE_RANGE<T:DV_ORDERED> [[/openehr-doc/latest/representation/data_types-gen.html#_class_reference_range]] {
         .. access ..
         meaning : DV_TEXT
 }
@@ -31,6 +34,7 @@ class DV_QUANTITY [[/openehr-doc/latest/representation/data_types-gen.html#_clas
         magnitude : Real
         units : String
         precision :? Integer
+        property: Terminology_code
         units_system :? String
         units_display_name :? String
         is_integral: Boolean
@@ -52,6 +56,7 @@ abstract class DV_AMOUNT [[/openehr-doc/latest/representation/data_types-gen.htm
         .. access ..
         accuracy :? Real
         accuracy_is_percent :? Boolean
+        valid_percentage(number: Ordered_Numeric): Boolean
 }
 
 DV_AMOUNT -[#gray]up-|> DV_QUANTIFIED
@@ -77,6 +82,9 @@ class DV_DATE_TIME [[/openehr-doc/latest/representation/data_types-gen.html#_cla
 DV_DATE_TIME -[#gray]up-|> DV_TEMPORAL
 
 
+DV_DATE_TIME -[#gray]up-|> Iso8601_date_time
+
+
 class DV_TIME [[/openehr-doc/latest/representation/data_types-gen.html#_class_dv_time]] {
         .. access ..
         value : String
@@ -87,6 +95,9 @@ class DV_TIME [[/openehr-doc/latest/representation/data_types-gen.html#_class_dv
 }
 
 DV_TIME -[#gray]up-|> DV_TEMPORAL
+
+
+DV_TIME -[#gray]up-|> Iso8601_time
 
 
 class DV_SCALE [[/openehr-doc/latest/representation/data_types-gen.html#_class_dv_scale]] {
@@ -109,6 +120,9 @@ class DV_DATE [[/openehr-doc/latest/representation/data_types-gen.html#_class_dv
 }
 
 DV_DATE -[#gray]up-|> DV_TEMPORAL
+
+
+DV_DATE -[#gray]up-|> Iso8601_date
 
 
 abstract class DV_TEMPORAL [[/openehr-doc/latest/representation/data_types-gen.html#_class_dv_temporal]] {
@@ -166,8 +180,9 @@ abstract class DV_QUANTIFIED [[/openehr-doc/latest/representation/data_types-gen
         .. access ..
         magnitude_status :? String
         accuracy :? Any
-        magnitude: Ordered_Numeric
+        magnitude : Ordered_Numeric
         accuracy_unknown: Boolean
+        valid_magnitude_status(s: String): Boolean
 }
 
 DV_QUANTIFIED -[#gray]up-|> DV_ORDERED
@@ -193,6 +208,14 @@ enum PROPORTION_KIND [[/openehr-doc/latest/representation/data_types-gen.html#_c
         pk_percent
         pk_fraction
         pk_integer_fraction
+}
+class "representation.builtin_types.time.\nIso8601_duration" as Iso8601_duration  [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_iso8601_duration]] #FDFDFD {
+}
+class "representation.builtin_types.time.\nIso8601_date_time" as Iso8601_date_time  [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_iso8601_date_time]] #FDFDFD {
+}
+class "representation.builtin_types.time.\nIso8601_time" as Iso8601_time  [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_iso8601_time]] #FDFDFD {
+}
+class "representation.builtin_types.time.\nIso8601_date" as Iso8601_date  [[/openehr-doc/latest/representation/builtin_types-gen.html#_class_iso8601_date]] #FDFDFD {
 }
 abstract class "representation.data_types.\nDATA_VALUE" as DATA_VALUE  [[/openehr-doc/latest/representation/data_types-gen.html#_class_data_value]] #FDFDFD {
 }

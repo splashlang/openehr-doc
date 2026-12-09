@@ -28,4 +28,11 @@ substituted);
 This specification does not currently define the actual structure or semantics of this
 field.
 
+h|
+2+^h|*infrastructure*
+
+h|1
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
 |===

@@ -29,6 +29,6 @@ feature_group ("access")
 
 invariant
     formalism_valid: ¬ formalism.is_empty();
-    size_valid: size >= 0;
+    size_valid: size() >= 0;
 
 end

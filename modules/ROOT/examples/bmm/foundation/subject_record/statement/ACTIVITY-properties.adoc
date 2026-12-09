@@ -31,4 +31,11 @@ valid identifiers of archetypes for Actions corresponding to this Activity speci
 
 Defaults to `/.*/`, meaning any archetype.
 
+h|
+2+^h|*infrastructure*
+
+h|1
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
 |===

@@ -69,7 +69,7 @@ a|Specialisation depth of this artefact. Unspecialised artefacts have depth 0, w
 additional level of specialisation adding 1 to the specialisation_depth.
 
 h|func
-|*node_codes* : xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_string[String]>
+|*id_codes* : xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_string[String]>
 a|For at-coded archetypes: list of all at codes in the terminology., i.e. the 'at' codes in
 an ADL archetype, which are the `node_id` values on `C_OBJECT` descendants. For id-coded
 archetypes: list of all id codes in the terminology., i.e. the 'id' codes in an ADL
@@ -86,22 +86,6 @@ a|List of all value set codes in the terminology defining value sets. These corr
 the 'ac' codes in an ADL archetype.
 
 h|func
-|*has_language* ( +
-a_lang: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
-a|True if language `a_lang` is present in archetype terminology.
-
-h|func
-|*has_terminology* ( +
-a_terminology_id: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
-a|True if there are bindings to terminology `a_terminology_id` present. True if
-terminology `a_terminology' is present in archetype ontology.
-
-h|func
-|*has_term_code* ( +
-a_code: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
-a|True if code `a_code` defined in this terminology.
-
-h|func
 |*term_definition* ( +
 a_lang: xref:representation:builtin_types-gen.adoc#_class_string[String], +
 a_code: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:languages:aom2-gen.adoc#_class_archetype_term[ARCHETYPE_TERM] +
@@ -113,7 +97,7 @@ a|Term definition for a code, in a specified language.
 
 h|func
 |*term_binding* ( +
-a_terminology: xref:representation:builtin_types-gen.adoc#_class_string[String], +
+a_terminology_id: xref:representation:builtin_types-gen.adoc#_class_string[String], +
 a_code: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_uri[Uri] +
  +
   *pre_cond* +
@@ -133,9 +117,49 @@ a_terminology_id: xref:representation:builtin_types-gen.adoc#_class_string[Strin
 a_code: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:languages:aom2-gen.adoc#_class_archetype_term[ARCHETYPE_TERM] +
  +
   *pre_cond* +
-    valid_code: has_terminology_extract(a_terminology_id) ∧ has_terminology_extract_code(a_code);
+    valid_code: has_terminology_extract(a_terminology_id) ∧ has_terminology_extract_code(a_terminology_id, a_code);
 
 a|Return an `ARCHETYPE_TERM` from specified terminology extract, for specified term code.
+
+h|func
+|*languages_available* : xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_string[String]>
+a|List of languages in which terms in this terminology are available.
+
+h|prop +
+  
+|*parent_archetype*: xref:languages:aom2-gen.adoc#_class_archetype[ARCHETYPE]
+a|
+
+h|
+2+^h|*status*
+
+h|func
+|*has_language* ( +
+a_lang: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if language `a_lang` is present in archetype terminology.
+
+h|func
+|*has_terminology* ( +
+a_terminology_id: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if there are bindings to terminology `a_terminology_id` present. True if
+terminology `a_terminology' is present in archetype ontology.
+
+h|func
+|*has_term_definition* ( +
+a_lang: xref:representation:builtin_types-gen.adoc#_class_string[String], +
+a_code: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Term definition for a code, in a specified language.
+
+h|func
+|*has_term_code* ( +
+a_code: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if code `a_code` defined in this terminology.
+
+h|func
+|*has_term_binding* ( +
+a_terminology_id: xref:representation:builtin_types-gen.adoc#_class_string[String], +
+a_code: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if terminlogy has `a_code`..
 
 h|func
 |*has_terminology_extract* ( +
@@ -143,23 +167,25 @@ a_terminology_id: xref:representation:builtin_types-gen.adoc#_class_string[Strin
 a|True if there is a provided terminology extract present.
 
 h|func
-|*languages_available* : xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_string[String]>
-a|List of languages in which terms in this terminology are available.
+|*has_terminology_extract_code* ( +
+a_terminology_id: xref:representation:builtin_types-gen.adoc#_class_string[String], +
+a_code: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if there is a provided terminology extract present.
 
 h|*Invariants*
 2+a|
 
 h|
-2+a|original_language_validity: code_set(Code_set_id_languages).has_concept_id(original_language);
+2+a|original_language_validity: TV.code_set(TV.Code_set_id_languages).has_code(original_language);
 
 h|
-2+a|concept_code_validity: id_codes.has(concept_code);
+2+a|concept_code_validity: id_codes().has(concept_code);
 
 h|
-2+a|term_bindings_validity: ∃ bindings ⇒ ¬ bindings.is_empty();
+2+a|term_bindings_validity: ∃ term_bindings ⇒ ¬ term_bindings.is_empty();
 
 h|
-2+a|parent_archetype_valid: parent_archetype.terminology = Current;
+2+a|parent_archetype_valid: parent_archetype.terminology = Self;
 
 
 |===

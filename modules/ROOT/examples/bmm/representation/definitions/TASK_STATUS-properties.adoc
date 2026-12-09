@@ -8,24 +8,4 @@
 h|
 2+^h|*values*
 
-h|
-|*planned* = planned
-a|
-
-h|
-|*in_progress* = in_progress
-a|
-
-h|
-|*on_hold* = on_hold
-a|
-
-h|
-|*completed* = completed
-a|
-
-h|
-|*abandoned* = abandoned
-a|
-
 |===

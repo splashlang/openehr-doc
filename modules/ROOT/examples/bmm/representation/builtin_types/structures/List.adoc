@@ -21,14 +21,31 @@ h|func
 |*last* : V
 a|Return last element.
 
+h|func
+|*item* ( +
+n: xref:representation:builtin_types-gen.adoc#_class_integer[Integer]): V +
+ +
+  *pre_cond* +
+    index_valid: n > 0 ∧ n <= count();
+
+a|Return nth item in container. The value n is 1-based.
+
+h|
+2+^h|*transform*
+
+h|func
+|*zip* ( +
+other: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_any[Any]>): xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_pair[Pair]<V, xref:representation:builtin_types-gen.adoc#_class_any[Any]>>
+a|
+
 h|*Invariants*
 2+a|
 
 h|
-2+a|first_validity: ¬ is_empty ⇒ ∃ first;
+2+a|first_validity: ¬ is_empty() ⇒ ∃ first();
 
 h|
-2+a|last_validity: ¬ is_empty ⇒ ∃ last;
+2+a|last_validity: ¬ is_empty() ⇒ ∃ last();
 
 
 |===

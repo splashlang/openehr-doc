@@ -1,3 +1,0 @@
-.Healthcare
-* xref:healthcare:ehr_extract-gen.adoc[]
-* xref:healthcare:ehr-gen.adoc[]

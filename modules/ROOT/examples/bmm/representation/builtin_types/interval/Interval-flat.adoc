@@ -85,8 +85,5 @@ h|
 h|
 2+a|limits_consistent: (¬ upper_unbounded ∧ ¬ lower_unbounded) ⇒ lower <= upper;
 
-h|
-2+a|limits_comparable: (¬ upper_unbounded ∧ ¬ lower_unbounded) ⇒ lower.strictly_comparable_to(upper);
-
 
 |===

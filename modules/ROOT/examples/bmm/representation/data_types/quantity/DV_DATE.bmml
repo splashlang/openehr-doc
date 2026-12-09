@@ -6,7 +6,7 @@
 | 
 
 class DV_DATE
-    is_a DV_TEMPORAL
+    is_a DV_TEMPORAL, Iso8601_date
 
 feature_group ("access")
 
@@ -40,6 +40,6 @@ feature_group ("access")
         ;
 
 invariant
-    value_valid: valid_iso8601_date(value);
+    value_valid: Time_definitions.valid_iso8601_date(value);
 
 end

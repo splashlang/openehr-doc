@@ -28,7 +28,6 @@ include::ROOT:example$bmm/representation/identification//GENERIC_ID-section.adoc
 include::ROOT:example$bmm/representation/identification//OBJECT_VERSION_ID-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/identification//TERMINOLOGY_ID-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/identification//OBJECT_ID-section.adoc[leveloffset=+1]
-include::ROOT:example$bmm/representation/identification//PARTY_REF-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/identification//UUID-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/identification//LOCATABLE_REF-section.adoc[leveloffset=+1]
 

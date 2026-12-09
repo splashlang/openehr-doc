@@ -18,7 +18,7 @@ class AUDIT_DETAILS [[/openehr-doc/latest/infostructure/versioning-gen.html#_cla
 class VERSIONED_OBJECT<T> [[/openehr-doc/latest/infostructure/versioning-gen.html#_class_versioned_object]] {
         .. access ..
         uid : HIER_OBJECT_ID
-        owner_id : OBJECT_REF
+        owner_id : UID
         time_created : DV_DATE_TIME
         version_count: Integer
         all_version_ids: List<OBJECT_VERSION_ID>
@@ -72,7 +72,7 @@ REVISION_HISTORY_ITEM *--> "0..* audits" AUDIT_DETAILS
 class CONTRIBUTION [[/openehr-doc/latest/infostructure/versioning-gen.html#_class_contribution]] {
         .. access ..
         uid : HIER_OBJECT_ID
-        versions : List<OBJECT_REF>
+        versions : List<UID>
 }
 
 CONTRIBUTION *--> "1 audit" AUDIT_DETAILS
@@ -85,14 +85,14 @@ class REVISION_HISTORY [[/openehr-doc/latest/infostructure/versioning-gen.html#_
 
 REVISION_HISTORY *--> "0..* items" REVISION_HISTORY_ITEM
 
-abstract class VERSION<T> [[/openehr-doc/latest/infostructure/versioning-gen.html#_class_version]] {
+abstract class VERSION<T:LOCATABLE> [[/openehr-doc/latest/infostructure/versioning-gen.html#_class_version]] {
         .. access ..
-        contribution : OBJECT_REF
+        contribution : HIER_OBJECT_ID
         signature :? String
-        uid: OBJECT_VERSION_ID
-        preceding_version_uid: OBJECT_VERSION_ID
-        data: T
-        lifecycle_state: DV_CODED_TEXT
+        uid : OBJECT_VERSION_ID
+        preceding_version_uid : OBJECT_VERSION_ID
+        data : T:LOCATABLE
+        lifecycle_state : DV_CODED_TEXT
         canonical_form: String
         owner_id: HIER_OBJECT_ID
         is_branch: Boolean

@@ -4,7 +4,7 @@
 | service (as distinct from a particular terminology).
 | 
 
-class CODE_PHRASE
+builtin class CODE_PHRASE
 
 feature_group ("access")
 
@@ -28,6 +28,11 @@ feature_group ("access")
     | both required.
     | 
     prop preferred_term :? String;
+
+feature_group ("conversion")
+
+    func as_string: String
+        ;
 
 invariant
     code_string_valid: ¬ code_string.is_empty();

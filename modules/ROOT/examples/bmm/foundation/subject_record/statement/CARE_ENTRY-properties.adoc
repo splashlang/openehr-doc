@@ -6,7 +6,7 @@
 
 
 h|
-2+^h|*access*
+2+^h|*attributes*
 
 h|0..1
 |*protocol*: xref:representation:data_structures-gen.adoc#_class_item_structure[ITEM_STRUCTURE]
@@ -18,7 +18,7 @@ executable; knowledge references such as a paper in Medline; clinical reasons wi
 larger care process.
 
 h|0..1
-|*guideline_id*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]
+|*guideline_id*: xref:representation:data_types-gen.adoc#_class_dv_uri[DV_URI]
 a|Optional external identifier of guideline creating this Entry if relevant.
 
 |===

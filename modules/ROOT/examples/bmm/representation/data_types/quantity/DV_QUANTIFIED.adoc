@@ -34,12 +34,17 @@ h|prop +
 a|Accuracy of measurement. Exact form of expression determined in descendants.
 
 h|func
-|*magnitude* : xref:representation:builtin_types-gen.adoc#_class_ordered_numeric[Ordered_Numeric]
-a|
-
-h|func
 |*accuracy_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if accuracy is not known, e.g. due to not being recorded or discernable.
+
+h|func
+|*valid_magnitude_status* ( +
+s: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+ +
+  *post_cond* +
+    result_valid: {"=", "<", ">", "<=", ">=", "~"}.has(s);
+
+a|Test whether a string value is one of the valid values for the magnitude_status attribute.
 
 h|*Invariants*
 2+a|

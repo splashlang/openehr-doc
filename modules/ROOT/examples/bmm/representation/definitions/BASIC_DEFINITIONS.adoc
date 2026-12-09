@@ -46,4 +46,25 @@ h|const +
   "None"
 a|Name of the None type.
 
+h|const +
+  
+|*Regex_any_string*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  ".*"
+a|
+
+h|const +
+  
+|*Terminology_separator*: xref:representation:builtin_types-gen.adoc#_class_string[String] = +
+  "::"
+a|
+
+h|
+2+^h|*comparison*
+
+h|func
+|*valid_version* ( +
+version: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if version is a valid 3-part version, optionally with trailing
+section such as -alpha, -beta, -rc[.NNN]
+
 |===

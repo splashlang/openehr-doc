@@ -71,23 +71,52 @@ h|func
 a|True if category is `431\|persistent\|`, False otherwise. Useful for finding
 Compositions in an EHR which are guaranteed to be of interest to most users.
 
+h|
+2+^h|*infrastructure*
+
+h|override prop +
+  
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
+h|override func
+|*item_at_path* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_any[Any]
+a|The item at a path (relative to this item); only valid for unique paths, i.e. paths that
+resolve to a single item.
+
+h|override func
+|*items_at_path* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_any[Any]>
+a|List of items corresponding to a non-unique path.
+
+h|override func
+|*path_exists* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if the path exists in the data with respect to the current item.
+
+h|override func
+|*path_of_item* ( +
+a_loc: xref:representation:data_marking-gen.adoc#_class_pathable[PATHABLE]): xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|The path to an item relative to the root of this archetyped structure.
+
 h|*Invariants*
 2+a|
 
 h|
-2+a|category_validity: terminology(Terminology_id_openehr).has_code_for_group_id(Group_id_composition_category, category.defining_code);
+2+a|category_validity: TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_composition_category, category.defining_code.code_string);
 
 h|
-2+a|territory_valid: code_set(Code_set_id_countries).has_code(territory);
+2+a|territory_valid: TV.code_set(TV.Code_set_id_countries).has_code(territory.code_string);
 
 h|
-2+a|language_valid: code_set(Code_set_id_languages).has_code(language);
+2+a|language_valid: TV.code_set(TV.Code_set_id_languages).has_code(language.code_string);
 
 h|
 2+a|content_valid: ∃ content ⇒ ¬ content.is_empty();
 
 h|
-2+a|is_archetype_root: is_archetype_root;
+2+a|is_archetype_root: is_archetype_root();
 
 
 |===

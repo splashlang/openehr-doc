@@ -1,2 +1,2 @@
 .Test
-* xref:test:adl2_reference-gen.adoc[]
+* xref:test:test_pkg-gen.adoc[]

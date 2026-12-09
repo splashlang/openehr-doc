@@ -99,7 +99,7 @@ h|
 2+a|inv_concept_id_validity: ¬ concept_id.is_empty();
 
 h|
-2+a|inv_release_version_validity: valid_version(release_version);
+2+a|inv_release_version_validity: BASIC_DEFINITIONS.valid_version(release_version);
 
 
 |===

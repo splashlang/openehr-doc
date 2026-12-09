@@ -1,0 +1,58 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *class EHR*
+
+
+h|
+2+^h|*runtime*
+
+h|1
+|*system_id*: xref:representation:identification-gen.adoc#_class_hier_object_id[HIER_OBJECT_ID]
+a|The identifier of the logical EHR management system in which this EHR was created.
+
+h|1
+|*ehr_id*: xref:representation:identification-gen.adoc#_class_hier_object_id[HIER_OBJECT_ID]
+a|The unique identifier of this EHR.
+
+NOTE: is is strongly recommended that a UUID always be used for this field.
+
+h|0..1
+|*contributions*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]<xref:infostructure:versioning-gen.adoc#_class_contribution[CONTRIBUTION]>>
+a|List of contributions causing changes to this EHR. Each contribution contains a list of
+versions, which may include references to any number of `VERSION` instances, i.e. items of
+type `VERSIONED_COMPOSITION` and `VERSIONED_FOLDER`.
+
+h|1
+|*ehr_status*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]<xref:domain-healthcare:ehr-gen.adoc#_class_ehr_status[EHR_STATUS]>
+a|Reference to `EHR_STATUS` object for this EHR.
+
+h|1
+|*ehr_access*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]<xref:domain-healthcare:ehr-gen.adoc#_class_ehr_access[EHR_ACCESS]>
+a|Reference to `EHR_ACCESS` object for this EHR.
+
+h|0..1
+|*compositions*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]<xref:foundation:subject_record-gen.adoc#_class_composition[COMPOSITION]>>
+a|Master list of all Versioned Composition references in this EHR.
+
+h|0..1
+|*directory*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]<xref:domain-healthcare:ehr-gen.adoc#_class_folder[FOLDER]>
+a|Optional directory structure for this EHR. If present, this is a reference to the first
+member of `folders`.
+
+h|1
+|*time_created*: xref:representation:data_types-gen.adoc#_class_dv_date_time[DV_DATE_TIME]
+a|Time of creation of the EHR.
+
+h|0..1
+|*folders*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]<xref:domain-healthcare:ehr-gen.adoc#_class_folder[FOLDER]>>
+a|Optional additional Folder structures for this EHR. If set, the `directory` attribute
+refers to the first member.
+
+h|0..1
+|*tags*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]<xref:representation:data_marking-gen.adoc#_class_item_tag[ITEM_TAG]>>
+a|Optional list of tags associated with this EHR. Tag `target` values can only be within
+the same EHR.
+
+|===

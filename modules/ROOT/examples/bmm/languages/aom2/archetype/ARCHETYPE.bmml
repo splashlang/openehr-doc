@@ -79,7 +79,7 @@ feature_group ("access")
     | 
     func specialisation_depth: Integer
         post_cond
-            valid_result: Result = terminology.specialisation_depth;
+            valid_result: Result = terminology.specialisation_depth();
         ;
 
     | 
@@ -87,11 +87,11 @@ feature_group ("access")
     | 
     func is_specialised: Boolean
         post_cond
-            valid_result: Result ⇒ ∃ parent_archetype_hrid;
+            valid_result: Result ⇒ ∃ parent_archetype_id;
         ;
 
 invariant
-    invariant_concept_valid: terminology.has_term_code(concept_code);
-    invariant_specialisation_validity: is_specialised ⇒ specialisation_depth > 0;
+    invariant_concept_valid: terminology.has_term_code(concept_code());
+    invariant_specialisation_validity: is_specialised() ⇒ specialisation_depth() > 0;
 
 end

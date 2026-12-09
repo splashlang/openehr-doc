@@ -95,15 +95,6 @@ a|Formal signature of this element, in the form:
 
 Specific implementations in descendants.
 
-h|func
-|*is_boolean* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
- +
-  *post_cond* +
-    result_valid: Result = type().equal(BMM_MODEL.boolean_type_definition());
-
-a|True if `type` is notionally Boolean (i.e. a `BMM_SIMPLE_TYPE` with `type_name()` =
-`'Boolean'`).
-
 h|prop +
   
 |*name*: xref:representation:builtin_types-gen.adoc#_class_string[String]
@@ -134,7 +125,7 @@ h|func
 |*is_root_scope* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    result_valid: Result = (scope = self);
+    result_valid: Result = (scope = Self);
 
 a|True if this model element is the root of a model structure hierarchy.
 
@@ -142,7 +133,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|operator_validity: 1 ⇒ 2;
+2+a|operator_validity: ∃ operator_definition ⇒ org.splashform.elModel.expression.ElMatches@71370fec;
 
 h|
 2+a|inv_result_type: type = result.type;

@@ -8,18 +8,4 @@
 h|
 2+^h|*values*
 
-h|
-|*vt_hide* = hide
-a|
-Indicates to a tool to hide the model element to which this marker is attached.
-
-
-
-h|
-|*vt_show* = show
-a|
-Indicates to a tool to show the model element to which this marker is attached.
-
-
-
 |===

@@ -8,16 +8,4 @@
 h|
 2+^h|*values*
 
-h|
-|*plain* = 0
-a|
-
-h|
-|*plain_no_newlines* = 1
-a|
-
-h|
-|*markdown* = 2
-a|
-
 |===

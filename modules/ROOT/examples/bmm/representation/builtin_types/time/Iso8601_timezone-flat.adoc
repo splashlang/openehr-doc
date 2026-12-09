@@ -41,10 +41,6 @@ h|func
 |*is_gmt* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if timezone is UTC, i.e. `+0000`.
 
-h|func
-|*as_string* : xref:representation:builtin_types-gen.adoc#_class_string[String]
-a|Return timezone string in extended format.
-
 h|prop +
   
 |*value*: xref:representation:builtin_types-gen.adoc#_class_string[String]
@@ -59,6 +55,13 @@ h|func
 |*is_extended* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if this ISO8601 string is in the 'extended' form, i.e. uses `'-'` and / or `':'`
 separators. This is the preferred format.
+
+h|
+2+^h|*conversion*
+
+h|func
+|*as_string* : xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Return string value in extended format.
 
 h|
 2+^h|*operators*
@@ -82,7 +85,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: ¬ (other < self);
+    valid_result: ¬ (other < Self);
 
 a|True if current object less than or equal to `other`.
 
@@ -93,7 +96,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other < self);
+    valid_result: Result = (other < Self);
 
 a|True if current object greater than `other`.
 
@@ -104,117 +107,24 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other <= self);
+    valid_result: Result = (other <= Self);
 
 a|True if current object greater than or equal to `other`.
-
-h|
-2+^h|*definitions*
-
-h|const +
-  
-|*Seconds_in_minute*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
-  60
-a|Number of seconds in a minute.
-
-h|const +
-  
-|*Minutes_in_hour*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
-  60
-a|Number of minutes in an hour.
-
-h|const +
-  
-|*Hours_in_day*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
-  24
-a|Number of clock hours in a day.
-
-h|const +
-  
-|*Days_in_year*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
-  365
-a|Number of days in a normal year.
-
-h|const +
-  
-|*Days_in_leap_year*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
-  366
-a|Calendar days in a standard leap year.
-
-h|const +
-  
-|*Max_days_in_year*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
-  366
-a|Maximum number of days in a year, accounting for leap years.
-
-h|const +
-  
-|*Days_in_week*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
-  7
-a|Number of days in a week.
-
-h|const +
-  
-|*Months_in_year*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
-  12
-a|Number of months in a year.
-
-h|const +
-  
-|*Max_days_in_month*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
-  31
-a|Maximum number of days in any month.
-
-h|const +
-  
-|*Average_days_in_month*: xref:representation:builtin_types-gen.adoc#_class_real[Real] = +
-  30.42
-a|Used for conversions of durations containing months to days and/or seconds.
-
-h|const +
-  
-|*Average_days_in_year*: xref:representation:builtin_types-gen.adoc#_class_real[Real] = +
-  365.24
-a|Used for conversions of durations containing years to days and/or seconds.
-
-h|const +
-  
-|*Nominal_days_in_month*: xref:representation:builtin_types-gen.adoc#_class_real[Real] = +
-  30.42
-a|Nominal days in a month, used for conversions.
-
-h|const +
-  
-|*Nominal_days_in_year*: xref:representation:builtin_types-gen.adoc#_class_real[Real] = +
-  365.24
-a|Nominal days in a year, used for conversions.
-
-h|const +
-  
-|*Min_timezone_hour*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
-  12
-a|Minimum hour value of a timezone according to ISO 8601.
-
-h|const +
-  
-|*Max_timezone_hour*: xref:representation:builtin_types-gen.adoc#_class_integer[Integer] = +
-  14
-a|Maximum hour value of a timezone according to ISO 8601.
 
 h|*Invariants*
 2+a|
 
 h|
-2+a|min_hour_valid: sign = -1 ⇒ hour > 0 ∧ hour ≤ Min_timezone_hour;
+2+a|min_hour_valid: sign() = -1 ⇒ hour() > 0 ∧ hour() ≤ Time_definitions.Min_timezone_hour;
 
 h|
-2+a|max_hour_valid: sign = 1 ⇒ hour > 0 ∧ hour ≤ Max_timezone_hour;
+2+a|max_hour_valid: sign() = 1 ⇒ hour() > 0 ∧ hour() ≤ Time_definitions.Max_timezone_hour;
 
 h|
-2+a|minute_valid: ¬ minute_unknown ⇒ valid_minute(minute);
+2+a|minute_valid: ¬ minute_unknown() ⇒ Time_definitions.valid_minute(minute());
 
 h|
-2+a|sign_valid: sign = 1 ∨ sign = -1;
+2+a|sign_valid: sign() = 1 ∨ sign() = -1;
 
 
 |===

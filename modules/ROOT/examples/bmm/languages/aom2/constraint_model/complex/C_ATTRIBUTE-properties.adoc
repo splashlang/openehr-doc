@@ -8,6 +8,10 @@
 h|
 2+^h|*access*
 
+h|0..1
+|*parent*: xref:languages:aom2-gen.adoc#_class_c_complex_object[C_COMPLEX_OBJECT]
+a|
+
 h|1
 |*rm_attribute_name*: xref:representation:builtin_types-gen.adoc#_class_string[String]
 a|Reference model attribute within the enclosing type represented by a `C_OBJECT`.

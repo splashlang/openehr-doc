@@ -26,6 +26,7 @@ include::ROOT:example$bmm/foundation/demographic//AGENT-section.adoc[leveloffset
 include::ROOT:example$bmm/foundation/demographic//ROLE-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/foundation/demographic//CONTACT-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/foundation/demographic//ORGANISATION-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/foundation/demographic//PARTY_REF-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/foundation/demographic//GROUP-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/foundation/demographic//PARTY_RELATIONSHIP-section.adoc[leveloffset=+1]
 

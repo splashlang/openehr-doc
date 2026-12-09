@@ -67,7 +67,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|inv_generic_name: name.count = 1 ∧ name.is_upper;
+2+a|inv_generic_name: name.count() = 1 ∧ name.is_upper();
 
 
 |===

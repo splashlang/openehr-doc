@@ -12,7 +12,7 @@ h|*Inherit*
 2+|xref:foundation:subject_record-gen.adoc#_class_entry[ENTRY]
 
 h|
-2+^h|*access*
+2+^h|*attributes*
 
 h|prop +
   0..1
@@ -26,7 +26,7 @@ larger care process.
 
 h|prop +
   0..1
-|*guideline_id*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]
+|*guideline_id*: xref:representation:data_types-gen.adoc#_class_dv_uri[DV_URI]
 a|Optional external identifier of guideline creating this Entry if relevant.
 
 |===

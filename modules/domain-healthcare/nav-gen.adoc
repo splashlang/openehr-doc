@@ -1,3 +1,5 @@
 .Domain-healthcare
+* xref:domain-healthcare:env-gen.adoc[]
+* xref:domain-healthcare:demographic-gen.adoc[]
 * xref:domain-healthcare:ehr_extract-gen.adoc[]
 * xref:domain-healthcare:ehr-gen.adoc[]

@@ -8,18 +8,4 @@
 h|
 2+^h|*values*
 
-h|
-|*prefix* = prefix
-a|
-Prefix operator position: operator comes before operand.
-
-
-
-h|
-|*infix* = infix
-a|
-Infix operator position: operator comes between left and right operands.
-
-
-
 |===

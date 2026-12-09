@@ -12,7 +12,7 @@ Used for recording a precise point in real world time, and for approximate time 
 e.g. the origin of a `HISTORY` in an `OBSERVATION` which is only partially known.
 
 h|*Inherit*
-2+|xref:representation:data_types-gen.adoc#_class_dv_temporal[DV_TEMPORAL]
+2+|xref:representation:data_types-gen.adoc#_class_dv_temporal[DV_TEMPORAL],xref:representation:builtin_types-gen.adoc#_class_iso8601_date_time[Iso8601_date_time]
 
 h|
 2+^h|*access*
@@ -34,7 +34,9 @@ a|Addition of a Duration to this Date/time.
 
 h|func
 |*subtract* ( +
-a_diff: xref:representation:data_types-gen.adoc#_class_dv_duration[DV_DURATION]): xref:representation:data_types-gen.adoc#_class_dv_date_time[DV_DATE_TIME]
+a_diff: xref:representation:data_types-gen.adoc#_class_dv_duration[DV_DURATION]): xref:representation:data_types-gen.adoc#_class_dv_date_time[DV_DATE_TIME] +
+  *alias* -
+
 a|Subtract a Duration from this Date/time.
 
 h|func
@@ -64,6 +66,15 @@ If not present, assumed meaning is `"="` .
 h|func
 |*accuracy_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if accuracy is not known, e.g. due to not being recorded or discernable.
+
+h|func
+|*valid_magnitude_status* ( +
+s: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+ +
+  *post_cond* +
+    result_valid: {"=", "<", ">", "<=", ">=", "~"}.has(s);
+
+a|Test whether a string value is one of the valid values for the magnitude_status attribute.
 
 h|prop +
   0..1
@@ -110,11 +121,101 @@ h|func
  +
  +
   *post_cond* +
-    range_normal: ∃ normal_range ⇒ Result = normal_range.has(self); +
+    range_normal: ∃ normal_range ⇒ Result = normal_range.has(Self); +
     normal_asserted: ∃ normal_status ⇒ normal_status.code_string.is_equal("N");
 
 a|Value is in the normal range, determined by comparison of the value to `normal_range` if
 present, or by the `normal_status` marker if present.
+
+h|func
+|*year* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer]
+a|Extract the year part of the date as an Integer.
+
+h|func
+|*month* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
+ +
+  *pre_cond* +
+    month_known: ¬ month_unknown();
+
+a|Extract the month part of the date/time as an Integer, or return 0 if not present.
+
+h|func
+|*day* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
+ +
+  *pre_cond* +
+    day_known: ¬ day_unknown();
+
+a|Extract the day part of the date/time as an Integer, or return 0 if not present.
+
+h|func
+|*hour* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
+ +
+  *pre_cond* +
+    hour_known: ¬ hour_unknown();
+
+a|Extract the hour part of the date/time as an Integer, or return 0 if not present.
+
+h|func
+|*minute* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
+ +
+  *pre_cond* +
+    minute_known: ¬ minute_unknown();
+
+a|Extract the minute part of the date/time as an Integer, or return 0 if not present.
+
+h|func
+|*second* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
+ +
+  *pre_cond* +
+    second_known: ¬ second_unknown();
+
+a|Extract the integral seconds part of the date/time (i.e. prior to any decimal sign) as an
+Integer, or return 0 if not present.
+
+h|func
+|*fractional_second* : xref:representation:builtin_types-gen.adoc#_class_real[Real]
+a|Extract the fractional seconds part of the date/time (i.e. following to any decimal sign)
+as a Real, or return 0.0 if not present.
+
+h|func
+|*has_fractional_second* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if there are fractional sections in the value string.
+
+h|func
+|*timezone* : xref:representation:builtin_types-gen.adoc#_class_iso8601_timezone[Iso8601_timezone]
+a|Timezone; may be Void.
+
+h|func
+|*hour_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Indicates whether `hour` is unknown. If so, the datetime has the same form as a date.
+
+h|func
+|*minute_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Indicates whether `minute` is unknown. If so, the time is of the form "hh".
+
+h|func
+|*second_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Indicates whether `second` is unknown. If so and `month` is known, the time is of the form
+`"hh:mm"` or `"hhmm"`.
+
+h|func
+|*month_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Indicates whether month in year is unknown. If so, the date is of the form `"YYYY"`.
+
+h|func
+|*day_unknown* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|Indicates whether day in month is unknown. If so, and month is known, the date is of the
+form `"YYYY-MM"` or `"YYYYMM"`.
+
+h|func
+|*is_partial* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if this date time is partial, i.e. if trailing end (right hand) value(s) is/are
+missing.
+
+h|func
+|*is_extended* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if this ISO8601 string is in the 'extended' form, i.e. uses `'-'` and / or `':'`
+separators. This is the preferred format.
 
 h|
 2+^h|*operators*
@@ -126,7 +227,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: ¬ (other < self);
+    valid_result: ¬ (other < Self);
 
 a|True if current object less than or equal to `other`.
 
@@ -137,7 +238,7 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other < self);
+    valid_result: Result = (other < Self);
 
 a|True if current object greater than `other`.
 
@@ -148,15 +249,22 @@ other: xref:representation:builtin_types-gen.adoc#_class_ordered[Ordered]): xref
  +
  +
   *post_cond* +
-    valid_result: Result = (other <= self);
+    valid_result: Result = (other <= Self);
 
 a|True if current object greater than or equal to `other`.
+
+h|
+2+^h|*conversion*
+
+h|func
+|*as_string* : xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Return string value in extended format.
 
 h|*Invariants*
 2+a|
 
 h|
-2+a|value_valid: valid_iso8601_date_time(value);
+2+a|value_valid: Time_definitions.valid_iso8601_date_time(value);
 
 
 |===

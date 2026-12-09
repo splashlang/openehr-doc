@@ -1,0 +1,23 @@
+
+include::ROOT:partial$includes.adoc[]
+
+= Env Specification
+
+:sectnums:
+
+
+== Env Package
+
+=== Overview 
+
+include::ROOT:example$bmm/domain-healthcare//env/env-package-uml.adoc[]
+
+=== Classes
+
+
+include::ROOT:example$bmm/domain-healthcare/env//ENV-section.adoc[leveloffset=+1]
+
+
+
+
+

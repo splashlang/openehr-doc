@@ -10,6 +10,12 @@ class PARTY_IDENTITY [[/openehr-doc/latest/foundation/demographic-gen.html#_clas
         .. access ..
         details : ITEM_STRUCTURE
         purpose: DV_TEXT
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 PARTY_IDENTITY -[#gray]up-|> LOCATABLE
@@ -30,16 +36,23 @@ VERSIONED_PARTY -[#gray]up-|> VERSIONED_OBJECT
 abstract class ACTOR [[/openehr-doc/latest/foundation/demographic-gen.html#_class_actor]] {
         .. access ..
         languages :? List<DV_TEXT>
-        roles :? List<PARTY_REF>
 }
 
 ACTOR -[#gray]up-|> PARTY
 
 
+ACTOR *--> "0..* roles" PARTY_REF
+
 class ADDRESS [[/openehr-doc/latest/foundation/demographic-gen.html#_class_address]] {
         .. access ..
         details : ITEM_STRUCTURE
         type: DV_TEXT
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 ADDRESS -[#gray]up-|> LOCATABLE
@@ -49,6 +62,12 @@ class CAPABILITY [[/openehr-doc/latest/foundation/demographic-gen.html#_class_ca
         .. access ..
         credentials : ITEM_STRUCTURE
         time_validity :? DV_INTERVAL<DV_DATE>
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 CAPABILITY -[#gray]up-|> LOCATABLE
@@ -58,7 +77,12 @@ abstract class PARTY [[/openehr-doc/latest/foundation/demographic-gen.html#_clas
         .. access ..
         details :? ITEM_STRUCTURE
         type: DV_TEXT
-        reverse_relationships: List<LOCATABLE_REF>
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 PARTY -[#gray]up-|> LOCATABLE
@@ -79,11 +103,12 @@ AGENT -[#gray]up-|> ACTOR
 class ROLE [[/openehr-doc/latest/foundation/demographic-gen.html#_class_role]] {
         .. access ..
         time_validity :? DV_INTERVAL<DV_DATE>
-        performer : PARTY_REF
 }
 
 ROLE -[#gray]up-|> PARTY
 
+
+ROLE *--> "1 performer" PARTY_REF
 
 ROLE *--> "0..* capabilities" CAPABILITY
 
@@ -91,6 +116,12 @@ class CONTACT [[/openehr-doc/latest/foundation/demographic-gen.html#_class_conta
         .. access ..
         time_validity :? DV_INTERVAL<DV_DATE>
         purpose: DV_TEXT
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 CONTACT -[#gray]up-|> LOCATABLE
@@ -104,6 +135,12 @@ class ORGANISATION [[/openehr-doc/latest/foundation/demographic-gen.html#_class_
 ORGANISATION -[#gray]up-|> ACTOR
 
 
+class PARTY_REF [[/openehr-doc/latest/foundation/demographic-gen.html#_class_party_ref]] {
+}
+
+PARTY_REF -[#gray]up-|> OBJECT_REF
+
+
 class GROUP [[/openehr-doc/latest/foundation/demographic-gen.html#_class_group]] {
 }
 
@@ -113,17 +150,27 @@ GROUP -[#gray]up-|> ACTOR
 class PARTY_RELATIONSHIP [[/openehr-doc/latest/foundation/demographic-gen.html#_class_party_relationship]] {
         .. access ..
         details :? ITEM_STRUCTURE
-        target : PARTY_REF
         time_validity :? DV_INTERVAL<DV_DATE>
-        source : PARTY_REF
         type: DV_TEXT
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 PARTY_RELATIONSHIP -[#gray]up-|> LOCATABLE
 
+
+PARTY_RELATIONSHIP *--> "1 target" PARTY_REF
+
+PARTY_RELATIONSHIP *--> "1 source" PARTY_REF
 abstract class "representation.data_marking.\nLOCATABLE" as LOCATABLE  [[/openehr-doc/latest/representation/data_marking-gen.html#_class_locatable]] #FDFDFD {
 }
 class "infostructure.versioning.\nVERSIONED_OBJECT<T>" as VERSIONED_OBJECT<T>  [[/openehr-doc/latest/infostructure/versioning-gen.html#_class_versioned_object]] #FDFDFD {
+}
+class "representation.identification.\nOBJECT_REF<T>" as OBJECT_REF<T>  [[/openehr-doc/latest/representation/identification-gen.html#_class_object_ref]] #FDFDFD {
 }
 
 ....

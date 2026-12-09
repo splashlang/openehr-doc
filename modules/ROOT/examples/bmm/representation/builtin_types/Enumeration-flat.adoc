@@ -1,0 +1,27 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|builtin  abstract  *class Enumeration<T>*
+
+h|*Description*
+2+a|Abstract ancestor of all enumerations, over their base type `T` (`Integer` or `String`):
+each enumeration inherits from it implicitly.
+
+h|
+2+^h|*validation*
+
+h|func
+|*value_list* : xref:representation:builtin_types-gen.adoc#_class_list[List]<T>
+a|The values of the enumeration, in order.
+
+h|func
+|*valid_value* ( +
+v: T): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
+ +
+  *post_cond* +
+    validity: Result = value_list().has(v);
+
+a|True if `v` is one of the values of the enumeration.
+
+|===

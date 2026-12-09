@@ -1,0 +1,50 @@
+
+include::ROOT:partial$includes.adoc[]
+
+= Test_pkg Specification
+
+:sectnums:
+
+
+== Test_pkg Package
+
+=== Overview 
+
+include::ROOT:example$bmm/test//test_pkg/test_pkg-package-uml.adoc[]
+
+=== Classes
+
+
+include::ROOT:example$bmm/test/test_pkg//GENERIC_CHILD_CLOSED-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//CAR-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//ENGINE_PART-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//TEST_ENTRY-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//MIXED_GENERIC_PARAM_TYPE-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//GENERIC_CHILD_OPEN_T-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//GENERIC_PARENT-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//TEST_ELEMENT-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//TEST_ITEM-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//BOOK-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//RANGE_OF_INTERVAL_OF_QUANTITY-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//WHEEL-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//WHOLE-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//CAR_BODY_PART-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//TEST_MAGNITUDE_STATUS-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//GENERIC_CHILD_OPEN_U-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//SOME_TYPE-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//MULTIPLICITY_OBJECT-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//TEST_REFERENCE_RANGE-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//ENGINE_PART_ITEM-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//SUPPLIER-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//NAME_PART-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//SUPPLIER_B-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//RIM-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//TEST_CLUSTER-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//CAR_BODY-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//CHAPTER-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/test/test_pkg//SUPPLIER_A-section.adoc[leveloffset=+1]
+
+
+
+
+

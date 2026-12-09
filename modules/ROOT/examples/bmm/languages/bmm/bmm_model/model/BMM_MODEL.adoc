@@ -16,7 +16,7 @@ h|
 
 h|prop +
   0..1
-|*class_definitions*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_string[String]>
+|*class_definitions*: xref:representation:builtin_types-gen.adoc#_class_map[Map]<xref:representation:builtin_types-gen.adoc#_class_string[String],xref:languages:bmm-gen.adoc#_class_bmm_class[BMM_CLASS]>
 a|All classes in this model, keyed by type name.
 
 h|prop +
@@ -79,7 +79,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|inv_top_level_scope: scope = self;
+2+a|inv_top_level_scope: scope = Self;
 
 
 |===

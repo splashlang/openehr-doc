@@ -20,7 +20,7 @@ feature_group ("access")
     | 
     func eval_type: BMM_PROCEDURE_TYPE
         post_cond
-            result_validity: Result = definition.signature;
+            result_validity: Result = definition.signature();
         ;
 
 

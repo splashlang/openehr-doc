@@ -5,7 +5,7 @@
 | ranges. May be used to represent normal, therapeutic, dangerous, critical etc ranges.
 | 
 
-class REFERENCE_RANGE<T>
+class REFERENCE_RANGE<T:DV_ORDERED>
 
 feature_group ("access")
 
@@ -18,9 +18,9 @@ feature_group ("access")
     | 
     | The data range for this meaning, e.g. critical etc.
     | 
-    prop range : DV_INTERVAL<T>;
+    prop range : DV_INTERVAL<T:DV_ORDERED>;
 
 invariant
-    range_is_simple: (range.lower_unbounded ∨ range.lower.is_simple) ∧ (range.upper_unbounded ∨ range.upper.is_simple);
+    range_is_simple: (range.lower_unbounded ∨ range.lower.is_simple()) ∧ (range.upper_unbounded ∨ range.upper.is_simple());
 
 end

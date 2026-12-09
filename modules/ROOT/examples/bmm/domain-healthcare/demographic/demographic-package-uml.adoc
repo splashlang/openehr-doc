@@ -1,0 +1,25 @@
+
+.demographic Package
+[plantuml,opts=interactive,link=self]
+....
+skinparam groupInheritance 2
+skinparam citedClassColor #FDFDFD
+
+
+class REGISTRY [[/openehr-doc/latest/domain-healthcare/demographic-gen.html#_class_registry]] {
+        .. access ..
+        parties : List<OBJECT_REF<PARTY>>
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
+}
+
+REGISTRY -[#gray]up-|> LOCATABLE
+
+abstract class "representation.data_marking.\nLOCATABLE" as LOCATABLE  [[/openehr-doc/latest/representation/data_marking-gen.html#_class_locatable]] #FDFDFD {
+}
+
+....

@@ -25,7 +25,7 @@ feature_group ("access")
     | 
     func month: Integer
         pre_cond
-            month_known: ¬ month_unknown;
+            month_known: ¬ month_unknown();
         ;
 
     | 
@@ -33,7 +33,7 @@ feature_group ("access")
     | 
     func day: Integer
         pre_cond
-            day_known: ¬ day_unknown;
+            day_known: ¬ day_unknown();
         ;
 
     | 
@@ -55,16 +55,10 @@ feature_group ("access")
     func day_unknown: Boolean
         ;
 
-    | 
-    | Return string value in extended format.
-    | 
-    func as_string: String
-        ;
-
 invariant
-    year_valid: valid_year(year);
-    month_valid: ¬ month_unknown ⇒ valid_month(month);
-    day_valid: ¬ day_unknown ⇒ valid_day(year, month, day);
-    partial_validity: month_unknown ⇒ day_unknown;
+    year_valid: Time_definitions.valid_year(year());
+    month_valid: ¬ month_unknown() ⇒ Time_definitions.valid_month(month());
+    day_valid: ¬ day_unknown() ⇒ Time_definitions.valid_day(year(), month(), day());
+    partial_validity: month_unknown() ⇒ day_unknown();
 
 end

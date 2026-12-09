@@ -21,7 +21,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|value_valid: ¬ value.empty;
+2+a|value_valid: ¬ value.is_empty();
 
 
 |===

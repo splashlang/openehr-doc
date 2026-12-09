@@ -1,0 +1,35 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *class TERMINOLOGY*
+
+
+h|
+2+^h|*access*
+
+h|1
+|*name*: xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Name of this terminology.
+
+h|1
+|*language*: xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Language of this terminology, as an ISO:639 2-letter code.
+
+h|0..1
+|*code_sets*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:definitions-gen.adoc#_class_code_set[CODE_SET]>
+a|Code sets in this Terminology.
+
+h|0..1
+|*value_sets*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:definitions-gen.adoc#_class_terminology_value_set[TERMINOLOGY_VALUE_SET]>
+a|Vocabularies of coded terms in this terminology.
+
+h|0..1
+|*version*: xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Version of this instance of the terminology.
+
+h|0..1
+|*date*: xref:representation:builtin_types-gen.adoc#_class_iso8601_date[Iso8601_date]
+a|Date of issue of this version of the terminology.
+
+|===

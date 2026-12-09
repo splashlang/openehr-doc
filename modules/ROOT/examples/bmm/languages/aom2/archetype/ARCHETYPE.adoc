@@ -78,7 +78,7 @@ h|func
 |*specialisation_depth* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
  +
   *post_cond* +
-    valid_result: Result = terminology.specialisation_depth;
+    valid_result: Result = terminology.specialisation_depth();
 
 a|Specialisation depth of this archetype; larger than 0 if this archetype has a parent.
 Derived from terminology.specialisation_depth.
@@ -87,7 +87,7 @@ h|func
 |*is_specialised* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    valid_result: Result ⇒ ∃ parent_archetype_hrid;
+    valid_result: Result ⇒ ∃ parent_archetype_id;
 
 a|True if this archetype is a specialisation of another.
 
@@ -95,10 +95,10 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|invariant_concept_valid: terminology.has_term_code(concept_code);
+2+a|invariant_concept_valid: terminology.has_term_code(concept_code());
 
 h|
-2+a|invariant_specialisation_validity: is_specialised ⇒ specialisation_depth > 0;
+2+a|invariant_specialisation_validity: is_specialised() ⇒ specialisation_depth() > 0;
 
 
 |===

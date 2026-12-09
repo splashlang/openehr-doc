@@ -27,7 +27,7 @@ h|func
 |*month* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
  +
   *pre_cond* +
-    month_known: ¬ month_unknown;
+    month_known: ¬ month_unknown();
 
 a|Extract the month part of the date as an Integer, or return 0 if not present.
 
@@ -35,7 +35,7 @@ h|func
 |*day* : xref:representation:builtin_types-gen.adoc#_class_integer[Integer] +
  +
   *pre_cond* +
-    day_known: ¬ day_unknown;
+    day_known: ¬ day_unknown();
 
 a|Extract the day part of the date as an Integer, or return 0 if not present.
 
@@ -52,24 +52,20 @@ h|func
 a|Indicates whether day in month is unknown. If so, and month is known, the date is of the
 form `"YYYY-MM"` or `"YYYYMM"`.
 
-h|func
-|*as_string* : xref:representation:builtin_types-gen.adoc#_class_string[String]
-a|Return string value in extended format.
-
 h|*Invariants*
 2+a|
 
 h|
-2+a|year_valid: valid_year(year);
+2+a|year_valid: Time_definitions.valid_year(year());
 
 h|
-2+a|month_valid: ¬ month_unknown ⇒ valid_month(month);
+2+a|month_valid: ¬ month_unknown() ⇒ Time_definitions.valid_month(month());
 
 h|
-2+a|day_valid: ¬ day_unknown ⇒ valid_day(year, month, day);
+2+a|day_valid: ¬ day_unknown() ⇒ Time_definitions.valid_day(year(), month(), day());
 
 h|
-2+a|partial_validity: month_unknown ⇒ day_unknown;
+2+a|partial_validity: month_unknown() ⇒ day_unknown();
 
 
 |===

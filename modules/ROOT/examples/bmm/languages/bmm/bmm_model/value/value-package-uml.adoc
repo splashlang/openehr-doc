@@ -53,7 +53,7 @@ abstract class BMM_LITERAL_VALUE<T:BMM_TYPE> [[/openehr-doc/latest/languages/bmm
         value_literal : String
         value :? Any
         syntax :? String
-        type : T
+        type : T:BMM_TYPE
 }
 
 class BMM_INDEXED_CONTAINER_VALUE<T:BMM_TYPE> [[/openehr-doc/latest/languages/bmm-gen.html#_class_bmm_indexed_container_value]] {

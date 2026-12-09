@@ -38,7 +38,7 @@ feature_group ("status")
     | 
     func any_allowed: Boolean
         post_cond
-            result_valid: Result = precursor ∧ pattern_constraint.is_empty;
+            result_valid: Result = super() ∧ pattern_constraint.is_empty();
         ;
 
 feature_group ("comparison")
@@ -47,14 +47,14 @@ feature_group ("comparison")
     | True if `precursor()` or else `other.pattern_constraint` is empty, or else
     | `pattern_constraint` is a valid (narrower) replacement for `other.pattern_constraint`.
     | 
-    func c_value_conforms_to(other: C_ORDERED<T>): Boolean
+    func c_value_conforms_to(other: C_TEMPORAL<T:Temporal>): Boolean
         ;
 
     | 
     | True if `precursor (other)` and `pattern_constraint_ ~ _other.pattern_constraint`, i.e.
     | either both `Void` or else both non-`Void` and identical.
     | 
-    func c_value_congruent_to(other: C_ORDERED<T>): Boolean
+    func c_value_congruent_to(other: C_TEMPORAL<T:Temporal>): Boolean
         ;
 
 

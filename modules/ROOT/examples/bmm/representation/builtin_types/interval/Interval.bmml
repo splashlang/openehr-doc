@@ -11,12 +11,12 @@ feature_group ("access")
     | 
     | Lower bound. lower bound.
     | 
-    prop lower :? T;
+    prop lower :? T:Ordered;
 
     | 
     | Upper bound. Upper bound.
     | 
-    prop upper :? T;
+    prop upper :? T:Ordered;
 
     | 
     | True if `lower` boundary open (i.e. = `-infinity`). lower boundary open (i.e. =
@@ -47,7 +47,7 @@ feature_group ("access")
     | ((lower_included and v >= lower) or v > lower)) and (upper_unbounded or ((upper_included
     | and v <= upper or v < upper)))
     | 
-    func has(e: T): Boolean
+    func has(e: T:Ordered): Boolean
         post_cond
             valid_result: Result = (lower_unbounded ∨ lower_included ∧ e >= lower) ∨ e > lower ∧ (upper_unbounded ∨ upper_included ∧ e <= upper ∨ e < upper);
         ;
@@ -56,14 +56,14 @@ feature_group ("access")
     | True if there is any overlap between intervals represented by Current and `other`. True
     | if at least one limit of `other` is strictly inside the limits of this interval.
     | 
-    func intersects(other: Interval<T>): Boolean
+    func intersects(other: Interval<T:Ordered>): Boolean
         ;
 
     | 
     | True if current interval properly contains `other`? True if all points of `other` are
     | inside the current interval.
     | 
-    func contains(other: Interval<T>): Boolean
+    func contains(other: Interval<T:Ordered>): Boolean
         ;
 
     | 
@@ -76,6 +76,5 @@ invariant
     lower_included_valid: lower_unbounded ⇒ ¬ lower_included;
     upper_included_valid: upper_unbounded ⇒ ¬ upper_included;
     limits_consistent: (¬ upper_unbounded ∧ ¬ lower_unbounded) ⇒ lower <= upper;
-    limits_comparable: (¬ upper_unbounded ∧ ¬ lower_unbounded) ⇒ lower.strictly_comparable_to(upper);
 
 end

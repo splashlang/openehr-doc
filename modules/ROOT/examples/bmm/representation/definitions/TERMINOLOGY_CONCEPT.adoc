@@ -1,0 +1,29 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *class TERMINOLOGY_CONCEPT*
+
+h|*Description*
+2+a|A single terminology concept in a vocabulary.
+
+h|
+2+^h|*access*
+
+h|prop +
+  
+|*id*: xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|The code of this concept.
+
+h|prop +
+  
+|*rubric*: xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|The rubric, i.e. linguistic expression, of this concept, in the language of this
+terminology instance.
+
+h|prop +
+  0..1
+|*status*: xref:representation:definitions-gen.adoc#_class_terminology_status[TERMINOLOGY_STATUS]
+a|Status of this concept within the vocabulary.
+
+|===

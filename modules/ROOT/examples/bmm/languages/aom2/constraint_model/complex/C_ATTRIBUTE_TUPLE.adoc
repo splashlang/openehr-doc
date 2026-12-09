@@ -31,7 +31,7 @@ h|
 h|override func
 |*c_conforms_to* ( +
 other: xref:languages:aom2-gen.adoc#_class_c_attribute_tuple[C_ATTRIBUTE_TUPLE], +
-rmcc: (String, String) -> Boolean): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+rmcc: (xref:representation:builtin_types-gen.adoc#_class_string[String], xref:representation:builtin_types-gen.adoc#_class_string[String]) -> xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if constraints represented by this node, ignoring any sub-parts, are narrower or the
 same as other. Typically used during validation of specialised archetype nodes.
 
@@ -40,7 +40,7 @@ same as other. Typically used during validation of specialised archetype nodes.
 
 h|override func
 |*c_congruent_to* ( +
-other: xref:languages:aom2-gen.adoc#_class_c_second_order[C_SECOND_ORDER]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+other: xref:languages:aom2-gen.adoc#_class_c_attribute_tuple[C_ATTRIBUTE_TUPLE]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if constraints represented by this node contain no further redefinitions with respect
 to the node other. Typically used to test if an inherited node locally contains any
 constraints.

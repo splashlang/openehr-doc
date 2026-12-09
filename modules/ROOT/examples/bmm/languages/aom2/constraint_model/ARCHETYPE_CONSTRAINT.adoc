@@ -8,9 +8,6 @@ h|*Description*
 2+a|Abstract parent of all constraint model types. Defines conformance and congruence function
 signatures.
 
-h|*Inherit*
-2+|xref:languages:aom2-gen.adoc#_class_adl_code_definitions[ADL_CODE_DEFINITIONS]
-
 h|
 2+^h|*access*
 
@@ -41,7 +38,7 @@ a|Path of this node relative to root of archetype.
 h|func
 |*c_conforms_to* ( +
 other: xref:languages:aom2-gen.adoc#_class_archetype_constraint[ARCHETYPE_CONSTRAINT], +
-rmcc: (String, String) -> Boolean): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+rmcc: (xref:representation:builtin_types-gen.adoc#_class_string[String], xref:representation:builtin_types-gen.adoc#_class_string[String]) -> xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if constraints represented by this node, ignoring any sub-parts, are narrower or the
 same as other. Typically used during validation of specialised archetype nodes.
 
@@ -64,7 +61,7 @@ h|func
 |*is_second_order_constrained* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    valid_result: ∃ soc_parent ∨ (∃ parent ∧ parent.is_second_order_constrained);
+    valid_result: ∃ soc_parent ∨ (∃ parent ∧ parent.is_second_order_constrained());
 
 a|True if there is a second order constraint such as a tuple constraint on this node.
 

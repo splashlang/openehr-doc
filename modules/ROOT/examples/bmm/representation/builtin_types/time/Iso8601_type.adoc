@@ -9,7 +9,7 @@ h|*Description*
 concepts from ISO 8601.
 
 h|*Inherit*
-2+|xref:representation:builtin_types-gen.adoc#_class_temporal[Temporal],xref:representation:definitions-gen.adoc#_class_time_definitions[Time_Definitions]
+2+|xref:representation:builtin_types-gen.adoc#_class_temporal[Temporal]
 
 h|
 2+^h|*access*
@@ -28,5 +28,12 @@ h|func
 |*is_extended* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if this ISO8601 string is in the 'extended' form, i.e. uses `'-'` and / or `':'`
 separators. This is the preferred format.
+
+h|
+2+^h|*conversion*
+
+h|func
+|*as_string* : xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Return string value in extended format.
 
 |===

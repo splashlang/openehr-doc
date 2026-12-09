@@ -1,0 +1,22 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *class MIXED_GENERIC_PARAM_TYPE*
+
+
+h|
+2+^h|*access*
+
+h|0..1
+|*range*: xref:test:test_pkg-gen.adoc#_class_test_reference_range[TEST_REFERENCE_RANGE]<xref:representation:data_types-gen.adoc#_class_dv_interval[DV_INTERVAL]<xref:representation:data_types-gen.adoc#_class_dv_quantity[DV_QUANTITY]>, xref:representation:builtin_types-gen.adoc#_class_integer[Integer], xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:data_types-gen.adoc#_class_dv_quantity[DV_QUANTITY]>, xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:data_types-gen.adoc#_class_dv_interval[DV_INTERVAL]<xref:representation:data_types-gen.adoc#_class_dv_quantity[DV_QUANTITY]>>>
+a|A generic property with four mixed generic parameters.
+
+h|
+2+^h|*infrastructure*
+
+h|1
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
+|===

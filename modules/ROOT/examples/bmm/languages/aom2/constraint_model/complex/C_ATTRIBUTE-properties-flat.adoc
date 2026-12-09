@@ -8,6 +8,10 @@
 h|
 2+^h|*access*
 
+h|0..1
+|*parent*: xref:languages:aom2-gen.adoc#_class_c_complex_object[C_COMPLEX_OBJECT]
+a|
+
 h|1
 |*rm_attribute_name*: xref:representation:builtin_types-gen.adoc#_class_string[String]
 a|Reference model attribute within the enclosing type represented by a `C_OBJECT`.
@@ -40,11 +44,6 @@ h|1
 |*is_multiple*: xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|Flag indicating whether this attribute constraint is on a container (i.e. multiply-valued)
 attribute.
-
-h|0..1
-|*parent*: xref:languages:aom2-gen.adoc#_class_archetype_constraint[ARCHETYPE_CONSTRAINT]
-a|Parent node, except in the case of the top of a tree, i.e. root `C_COMPLEX_OBJECT` of an
-archetype definition.
 
 h|0..1
 |*soc_parent*: xref:languages:aom2-gen.adoc#_class_c_second_order[C_SECOND_ORDER]

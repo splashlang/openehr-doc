@@ -1,0 +1,107 @@
+
+.ehr Package
+[plantuml,opts=interactive,link=self]
+....
+skinparam groupInheritance 2
+skinparam citedClassColor #FDFDFD
+
+
+class FOLDER [[/openehr-doc/latest/domain-healthcare/ehr-gen.html#_class_folder]] {
+        .. access ..
+        items :? List<OBJECT_REF<COMPOSITION>>
+        details :? ITEM_STRUCTURE
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
+}
+
+FOLDER -[#gray]up-|> LOCATABLE
+
+
+FOLDER *--> "0..* folders" FOLDER
+
+class VERSIONED_EHR_STATUS [[/openehr-doc/latest/domain-healthcare/ehr-gen.html#_class_versioned_ehr_status]] {
+}
+
+VERSIONED_EHR_STATUS -[#gray]up-|> VERSIONED_OBJECT
+
+
+class VERSIONED_COMPOSITION [[/openehr-doc/latest/domain-healthcare/ehr-gen.html#_class_versioned_composition]] {
+        .. access ..
+        is_persistent: Boolean
+}
+
+VERSIONED_COMPOSITION -[#gray]up-|> VERSIONED_OBJECT
+
+
+class VERSIONED_FOLDER [[/openehr-doc/latest/domain-healthcare/ehr-gen.html#_class_versioned_folder]] {
+}
+
+VERSIONED_FOLDER -[#gray]up-|> VERSIONED_OBJECT
+
+
+class EHR_STATUS [[/openehr-doc/latest/domain-healthcare/ehr-gen.html#_class_ehr_status]] {
+        .. attributes ..
+        subject : PARTY_SELF
+        is_queryable : Boolean
+        other_details :? ITEM_STRUCTURE
+        .. status ..
+        is_modifiable : Boolean
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
+}
+
+EHR_STATUS -[#gray]up-|> LOCATABLE
+
+
+class VERSIONED_EHR_ACCESS [[/openehr-doc/latest/domain-healthcare/ehr-gen.html#_class_versioned_ehr_access]] {
+}
+
+VERSIONED_EHR_ACCESS -[#gray]up-|> VERSIONED_OBJECT
+
+
+class EHR [[/openehr-doc/latest/domain-healthcare/ehr-gen.html#_class_ehr]] {
+        .. runtime ..
+        system_id : HIER_OBJECT_ID
+        ehr_id : HIER_OBJECT_ID
+        contributions :? List<OBJECT_REF<CONTRIBUTION>>
+        ehr_status : OBJECT_REF<EHR_STATUS>
+        ehr_access : OBJECT_REF<EHR_ACCESS>
+        compositions :? List<OBJECT_REF<COMPOSITION>>
+        directory :? OBJECT_REF<FOLDER>
+        time_created : DV_DATE_TIME
+        folders :? List<OBJECT_REF<FOLDER>>
+        tags :? List<OBJECT_REF<ITEM_TAG>>
+}
+
+class EHR_ACCESS [[/openehr-doc/latest/domain-healthcare/ehr-gen.html#_class_ehr_access]] {
+        .. access ..
+        scheme: String
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
+}
+
+EHR_ACCESS -[#gray]up-|> LOCATABLE
+
+
+EHR_ACCESS *--> "0..1 settings" ACCESS_CONTROL_SETTINGS
+
+abstract class ACCESS_CONTROL_SETTINGS [[/openehr-doc/latest/domain-healthcare/ehr-gen.html#_class_access_control_settings]] {
+}
+abstract class "representation.data_marking.\nLOCATABLE" as LOCATABLE  [[/openehr-doc/latest/representation/data_marking-gen.html#_class_locatable]] #FDFDFD {
+}
+class "infostructure.versioning.\nVERSIONED_OBJECT<T>" as VERSIONED_OBJECT<T>  [[/openehr-doc/latest/infostructure/versioning-gen.html#_class_versioned_object]] #FDFDFD {
+}
+
+....

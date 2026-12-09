@@ -7,6 +7,8 @@ skinparam citedClassColor #FDFDFD
 
 
 class DV_EHR_URI [[/openehr-doc/latest/representation/data_types-gen.html#_class_dv_ehr_uri]] {
+        .. definitions ..
+        Ehr_scheme:String
 }
 
 DV_EHR_URI -[#gray]up-|> DV_URI

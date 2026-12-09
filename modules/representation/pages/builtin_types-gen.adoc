@@ -16,6 +16,7 @@ include::ROOT:example$bmm/representation//builtin_types/builtin_types-package-um
 
 
 include::ROOT:example$bmm/representation/builtin_types//Any-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/representation/builtin_types//Enumeration-section.adoc[leveloffset=+1]
 
 
 
@@ -59,6 +60,7 @@ include::ROOT:example$bmm/representation/builtin_types/structures/List-section.a
 include::ROOT:example$bmm/representation/builtin_types/structures/Map-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/builtin_types/structures/Container-section.adoc[leveloffset=+1]
 include::ROOT:example$bmm/representation/builtin_types/structures/Set-section.adoc[leveloffset=+1]
+include::ROOT:example$bmm/representation/builtin_types/structures/Pair-section.adoc[leveloffset=+1]
 
 
 

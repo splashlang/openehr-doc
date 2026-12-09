@@ -16,7 +16,7 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|inv_is_specialised: is_specialised;
+2+a|inv_is_specialised: is_specialised();
 
 
 |===

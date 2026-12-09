@@ -30,7 +30,7 @@ feature_group ("access")
     | 
     | Concrete type of this literal.
     | 
-    prop type : T;
+    prop type : T:BMM_TYPE;
 
 
 end

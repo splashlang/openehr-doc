@@ -50,7 +50,7 @@ a|True if this Version was created from more than just the preceding (checked ou
 
 h|prop +
   
-|*contribution*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]
+|*contribution*: xref:representation:identification-gen.adoc#_class_hier_object_id[HIER_OBJECT_ID]
 a|Contribution in which this version was added.
 
 h|prop +
@@ -73,7 +73,7 @@ h|func
 |*owner_id* : xref:representation:identification-gen.adoc#_class_hier_object_id[HIER_OBJECT_ID] +
  +
   *post_cond* +
-    valid_result: Result.value.is_equal(uid.object_id.value);
+    valid_result: Result.value.is_equal(uid.object_id().value);
 
 a|Copy of the owning `VERSIONED_OBJECT._uid` value; extracted from the local `uid`
 property's `object_id`.
@@ -89,7 +89,7 @@ h|
 2+a|attestations_valid: ∃ attestations ⇒ ¬ attestations.is_empty();
 
 h|
-2+a|is_merged_validity: ¬ ∃ other_input_version_ids ⊻ is_merged;
+2+a|is_merged_validity: ¬ ∃ other_input_version_uids ⊻ is_merged();
 
 h|
 2+a|other_input_version_uids_valid: ∃ other_input_version_uids ⇒ ¬ other_input_version_uids.is_empty();

@@ -49,6 +49,13 @@ other: xref:representation:builtin_types-gen.adoc#_class_real[Real]): xref:repre
 
 a|Real number division.
 
+h|func
+|*mod* ( +
+v: xref:representation:builtin_types-gen.adoc#_class_real[Real]): xref:representation:builtin_types-gen.adoc#_class_real[Real] +
+  *alias* %
+
+a|Real number modulo.
+
 h|override func
 |*exponent* ( +
 other: xref:representation:builtin_types-gen.adoc#_class_double[Double]): xref:representation:builtin_types-gen.adoc#_class_double[Double] +

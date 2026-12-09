@@ -45,7 +45,7 @@ feature_group ("access")
     | 
     func is_abstract: Boolean
         post_cond
-            valid_result: Result = container_type.is_abstract;
+            valid_result: Result = container_class.is_abstract;
         ;
 
     | 
@@ -53,7 +53,7 @@ feature_group ("access")
     | 
     func flattened_type_list: List<String>
         post_cond
-            valid_result: Result = item_type.flattened_type_list;
+            valid_result: Result = item_type.flattened_type_list();
         ;
 
     | 
@@ -67,7 +67,7 @@ feature_group ("access")
     | 
     func is_primitive: Boolean
         post_cond
-            valid_result: Result = item_type.is_primitive;
+            valid_result: Result = item_type.is_primitive();
         ;
 
     | 

@@ -1,0 +1,11 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *enumeration TERMINOLOGY_STATUS*
+
+
+h|
+2+^h|*values*
+
+|===

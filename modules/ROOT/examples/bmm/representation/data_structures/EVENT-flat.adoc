@@ -13,7 +13,7 @@ h|*Inherit*
 2+|xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
 
 h|
-2+^h|*access*
+2+^h|*attributes*
 
 h|prop +
   
@@ -30,6 +30,9 @@ h|prop +
   0..1
 |*state*: xref:representation:data_structures-gen.adoc#_class_item_structure[ITEM_STRUCTURE]
 a|Optional state data for this event.
+
+h|
+2+^h|*access*
 
 h|func
 |*offset* : xref:representation:data_types-gen.adoc#_class_dv_duration[DV_DURATION] +
@@ -71,6 +74,32 @@ h|
 2+^h|*infrastructure*
 
 h|prop +
+  
+|*parent*: xref:representation:data_structures-gen.adoc#_class_history[HISTORY]<T>
+a|Parent of this node in a compositional hierarchy.
+
+h|func
+|*item_at_path* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_any[Any]
+a|The item at a path (relative to this item); only valid for unique paths, i.e. paths that
+resolve to a single item.
+
+h|func
+|*items_at_path* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_any[Any]>
+a|List of items corresponding to a non-unique path.
+
+h|func
+|*path_exists* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if the path exists in the data with respect to the current item.
+
+h|func
+|*path_of_item* ( +
+a_loc: xref:representation:data_marking-gen.adoc#_class_pathable[PATHABLE]): xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|The path to an item relative to the root of this archetyped structure.
+
+h|prop +
   0..1
 |*uid*: xref:representation:identification-gen.adoc#_class_uid_based_id[UID_BASED_ID]
 a|Optional globally unique object identifier for root points of archetyped structures.
@@ -92,48 +121,19 @@ h|prop +
 a|Details of archetyping used on this node.
 
 h|func
-|*parent* : xref:representation:data_marking-gen.adoc#_class_pathable[PATHABLE]
-a|Parent of this node in a compositional hierarchy.
-
-h|func
-|*item_at_path* ( +
-a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_any[Any] +
- +
-  *pre_cond* +
-    path_valid: path_unique(a_path);
-
-a|The item at a path (relative to this item); only valid for unique paths, i.e. paths that
-resolve to a single item.
-
-h|func
-|*items_at_path* ( +
-a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_any[Any]>
-a|List of items corresponding to a non-unique path.
-
-h|func
-|*path_exists* ( +
+|*path_unique* ( +
 a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *pre_cond* +
-    path_valid: ¬ a_path.is_empty;
+    path_valid: ¬ a_path.is_empty();
 
-a|True if the path exists in the data with respect to the current item.
-
-h|func
-|*path_unique* ( +
-a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
 a|True if the path corresponds to a single item in the data.
-
-h|func
-|*path_of_item* ( +
-a_loc: xref:representation:data_marking-gen.adoc#_class_pathable[PATHABLE]): xref:representation:builtin_types-gen.adoc#_class_string[String]
-a|The path to an item relative to the root of this archetyped structure.
 
 h|*Invariants*
 2+a|
 
 h|
-2+a|offset_validity1: ∃ offset ∧ offset = time.diff(parent.origin);
+2+a|offset_validity1: ∃ offset() ∧ offset() = time.diff(parent.origin);
 
 
 |===

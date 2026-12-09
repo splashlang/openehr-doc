@@ -60,11 +60,40 @@ a|Parties involved in the healthcare event. These would normally include the phy
 and often the patient (but not the latter if the clinical session is a pathology test for
 example).
 
+h|
+2+^h|*infrastructure*
+
+h|override prop +
+  
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
+h|override func
+|*item_at_path* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_any[Any]
+a|The item at a path (relative to this item); only valid for unique paths, i.e. paths that
+resolve to a single item.
+
+h|override func
+|*items_at_path* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_any[Any]>
+a|List of items corresponding to a non-unique path.
+
+h|override func
+|*path_exists* ( +
+a_path: xref:representation:builtin_types-gen.adoc#_class_string[String]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean]
+a|True if the path exists in the data with respect to the current item.
+
+h|override func
+|*path_of_item* ( +
+a_loc: xref:representation:data_marking-gen.adoc#_class_pathable[PATHABLE]): xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|The path to an item relative to the root of this archetyped structure.
+
 h|*Invariants*
 2+a|
 
 h|
-2+a|setting_valid: terminology(Terminology_id_openehr).has_code_for_group_id(Group_id_setting, setting.defining_code);
+2+a|setting_valid: TV.has_value_set_code(TV.Terminology_id_openehr, TV.Value_set_id_setting, setting.defining_code.code_string);
 
 h|
 2+a|participations_validity: ∃ participations ⇒ ¬ participations.is_empty();

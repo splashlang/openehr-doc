@@ -9,6 +9,7 @@ skinparam citedClassColor #FDFDFD
 class TERM_MAPPING [[/openehr-doc/latest/representation/data_types-gen.html#_class_term_mapping]] {
         .. access ..
         match : Character
+        target : CODE_PHRASE
         narrower: Boolean
         broader: Boolean
         equivalent: Boolean
@@ -17,8 +18,6 @@ class TERM_MAPPING [[/openehr-doc/latest/representation/data_types-gen.html#_cla
 }
 
 TERM_MAPPING *--> "0..1 purpose" DV_CODED_TEXT
-
-TERM_MAPPING *--> "1 target" CODE_PHRASE
 
 enum TEXT_FORMAT_TYPES [[/openehr-doc/latest/representation/data_types-gen.html#_class_text_format_types]] {
         .. values ..
@@ -32,6 +31,8 @@ class DV_TEXT [[/openehr-doc/latest/representation/data_types-gen.html#_class_dv
         value : String
         hyperlink :? DV_URI
         formatting :? String
+        language :? CODE_PHRASE
+        encoding :? CODE_PHRASE
 }
 
 DV_TEXT -[#gray]up-|> DATA_VALUE
@@ -39,25 +40,22 @@ DV_TEXT -[#gray]up-|> DATA_VALUE
 
 DV_TEXT *--> "0..* mappings" TERM_MAPPING
 
-DV_TEXT *--> "0..1 language" CODE_PHRASE
-
-DV_TEXT *--> "0..1 encoding" CODE_PHRASE
-
 class CODE_PHRASE [[/openehr-doc/latest/representation/data_types-gen.html#_class_code_phrase]] {
         .. access ..
         terminology_id : TERMINOLOGY_ID
         code_string : String
         preferred_term :? String
+        .. conversion ..
+        as_string: String
 }
 
 class DV_CODED_TEXT [[/openehr-doc/latest/representation/data_types-gen.html#_class_dv_coded_text]] {
         .. access ..
+        defining_code : CODE_PHRASE
 }
 
 DV_CODED_TEXT -[#gray]up-|> DV_TEXT
 
-
-DV_CODED_TEXT *--> "1 defining_code" CODE_PHRASE
 
 class DV_PARAGRAPH [[/openehr-doc/latest/representation/data_types-gen.html#_class_dv_paragraph]] {
         .. access ..

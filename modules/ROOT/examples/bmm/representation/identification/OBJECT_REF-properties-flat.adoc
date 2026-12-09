@@ -2,7 +2,7 @@
 [%autowidth.stretch]
 |===
 
-3+^h|  *class OBJECT_REF*
+3+^h|  *class OBJECT_REF<T>*
 
 
 h|
@@ -30,5 +30,9 @@ type is unknown).
 h|1
 |*id*: xref:representation:identification-gen.adoc#_class_object_id[OBJECT_ID]
 a|Globally unique id of an object, regardless of where it is stored.
+
+h|0..1
+|*resolved*: T
+a|Resolved target object.
 
 |===

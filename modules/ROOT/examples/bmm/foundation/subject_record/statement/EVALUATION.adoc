@@ -16,11 +16,16 @@ h|*Inherit*
 2+|xref:foundation:subject_record-gen.adoc#_class_care_entry[CARE_ENTRY]
 
 h|
-2+^h|*access*
+2+^h|*attributes*
 
 h|prop +
   
 |*data*: xref:representation:data_structures-gen.adoc#_class_item_structure[ITEM_STRUCTURE]
 a|The data of this evaluation, in the form of a spatial data structure.
+
+h|prop +
+  
+|*time_asserted*: xref:representation:data_types-gen.adoc#_class_dv_date_time[DV_DATE_TIME]
+a|The time at which the contents of this Evaluation were asserted in a care context.
 
 |===

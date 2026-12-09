@@ -22,7 +22,7 @@ h|0..1
 a|One or more formal identifiers (possibly computable).
 
 h|0..1
-|*external_ref*: xref:representation:identification-gen.adoc#_class_party_ref[PARTY_REF]
+|*external_ref*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]<xref:representation:builtin_types-gen.adoc#_class_any[Any]>
 a|Optional reference to more detailed demographic or identification information for this
 party, in an external system.
 

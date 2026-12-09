@@ -15,4 +15,16 @@ Lexical form: `name [ '(' version ')' ]`.
 h|*Inherit*
 2+|xref:representation:identification-gen.adoc#_class_object_id[OBJECT_ID]
 
+h|
+2+^h|*access*
+
+h|func
+|*name* : xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Return the terminology id (which includes the version in some cases). Distinct names correspond to distinct (i.e. non-compatible) 
+terminologies. Thus the names "ICD10AM" and "ICD10" refer to distinct terminologies.
+
+h|func
+|*version_id* : xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|Version of this terminology, if versioning supported, else the empty string.
+
 |===

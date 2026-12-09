@@ -43,15 +43,6 @@ a|Formal signature of this element, in the form:
 
 Specific implementations in descendants.
 
-h|func
-|*is_boolean* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
- +
-  *post_cond* +
-    result_valid: Result = type().equal(BMM_MODEL.boolean_type_definition());
-
-a|True if `type` is notionally Boolean (i.e. a `BMM_SIMPLE_TYPE` with `type_name()` =
-`'Boolean'`).
-
 h|prop +
   0..1
 |*documentation*: xref:representation:builtin_types-gen.adoc#_class_map[Map]<xref:representation:builtin_types-gen.adoc#_class_string[String],xref:representation:builtin_types-gen.adoc#_class_any[Any]>
@@ -77,7 +68,7 @@ h|func
 |*is_root_scope* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    result_valid: Result = (scope = self);
+    result_valid: Result = (scope = Self);
 
 a|True if this model element is the root of a model structure hierarchy.
 

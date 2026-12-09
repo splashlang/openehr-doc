@@ -8,20 +8,4 @@
 h|
 2+^h|*values*
 
-h|
-|*mandatory* = mandatory
-a|
-
-h|
-|*optional* = optional
-a|
-
-h|
-|*prohibited* = prohibited
-a|
-
-h|
-|*disallowed* = disallowed
-a|
-
 |===

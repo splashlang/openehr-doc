@@ -10,6 +10,32 @@ builtin class String
 feature_group ("access")
 
     | 
+    | Return the integer corresponding to the integer value represented in this string.
+    | 
+    func as_integer: Integer
+        ;
+
+    | 
+    | Return True if this String contains `other` (case-sensitive).
+    | 
+    func contains(other: String): Boolean
+        ;
+
+    | 
+    | Return True if this String contains `other` at the start (case-sensitive).
+    | 
+    func starts_with(other: String): Boolean
+        ;
+
+    | 
+    | Return length of this string.
+    | 
+    func count: Integer
+        ;
+
+feature_group ("status")
+
+    | 
     | True if string is empty, i.e. equal to "".
     | 
     func is_empty: Boolean
@@ -22,18 +48,32 @@ feature_group ("access")
         ;
 
     | 
-    | Return the integer corresponding to the integer value represented in this string.
+    | True if string has no leading or traiing whitespace.
     | 
-    func as_integer: Integer
+    func is_justified: Boolean
         ;
 
     | 
-    | Return True if this String contains `other` (case-sensitive).
+    | Return True if this String contains only upper-case characters, potentially including other printable characters.
     | 
-    func contains(other: String): Boolean
+    func is_upper: Boolean
+        ;
+
+    | 
+    | Return True if this String contains only lower-case characters, potentially including other printable characters.
+    | 
+    func is_lower: Boolean
         ;
 
 feature_group ("operators")
+
+    | 
+    | Value equality operator
+    | 
+    func is_equal(other: String): Boolean
+        alias
+            "==";
+        ;
 
     | 
     | Concatenation operator - causes `other` to be appended to this string.

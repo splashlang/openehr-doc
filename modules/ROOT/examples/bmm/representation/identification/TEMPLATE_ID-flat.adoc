@@ -28,4 +28,11 @@ h|prop +
 |*value*: xref:representation:builtin_types-gen.adoc#_class_string[String]
 a|The value of the id in the form defined below.
 
+h|
+2+^h|*conversion*
+
+h|func
+|*as_string* : xref:representation:builtin_types-gen.adoc#_class_string[String]
+a|
+
 |===

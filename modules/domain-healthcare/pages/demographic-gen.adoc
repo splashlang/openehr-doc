@@ -1,0 +1,23 @@
+
+include::ROOT:partial$includes.adoc[]
+
+= Demographic Specification
+
+:sectnums:
+
+
+== Demographic Package
+
+=== Overview 
+
+include::ROOT:example$bmm/domain-healthcare//demographic/demographic-package-uml.adoc[]
+
+=== Classes
+
+
+include::ROOT:example$bmm/domain-healthcare/demographic//REGISTRY-section.adoc[leveloffset=+1]
+
+
+
+
+

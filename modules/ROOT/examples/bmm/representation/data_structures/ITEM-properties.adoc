@@ -5,4 +5,11 @@
 3+^h| abstract  *class ITEM*
 
 
+h|
+2+^h|*infrastructure*
+
+h|1
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
 |===

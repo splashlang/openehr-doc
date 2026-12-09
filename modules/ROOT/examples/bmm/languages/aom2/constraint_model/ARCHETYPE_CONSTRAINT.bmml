@@ -6,7 +6,6 @@ import org.openehr:representation ;
 | 
 
 abstract class ARCHETYPE_CONSTRAINT
-    is_a ADL_CODE_DEFINITIONS
 
 feature_group ("access")
 
@@ -65,7 +64,7 @@ feature_group ("access")
     | 
     func is_second_order_constrained: Boolean
         post_cond
-            valid_result: ∃ soc_parent ∨ (∃ parent ∧ parent.is_second_order_constrained);
+            valid_result: ∃ soc_parent ∨ (∃ parent ∧ parent.is_second_order_constrained());
         ;
 
     | 

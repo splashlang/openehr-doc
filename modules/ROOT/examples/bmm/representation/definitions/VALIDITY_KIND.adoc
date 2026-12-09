@@ -12,7 +12,7 @@ attribute in a class in a reference model. For example to indicate validity of D
 fields.
 
 h|*Inherit*
-2+|xref:representation:builtin_types-gen.adoc#_class_string[String]
+2+|xref:representation:builtin_types-gen.adoc#_class_string[String],xref:representation:builtin_types-gen.adoc#_class_enumeration[Enumeration]
 
 h|
 2+^h|*values*

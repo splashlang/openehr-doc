@@ -8,16 +8,4 @@
 h|
 2+^h|*values*
 
-h|
-|*increase* = increase
-a|
-
-h|
-|*decrease* = decrease
-a|
-
-h|
-|*change* = change
-a|
-
 |===

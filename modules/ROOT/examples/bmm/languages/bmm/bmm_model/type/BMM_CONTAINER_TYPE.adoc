@@ -46,7 +46,7 @@ h|override func
 |*is_abstract* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    valid_result: Result = container_type.is_abstract;
+    valid_result: Result = container_class.is_abstract;
 
 a|True if the container class is abstract.
 
@@ -54,7 +54,7 @@ h|override func
 |*flattened_type_list* : xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:builtin_types-gen.adoc#_class_string[String]> +
  +
   *post_cond* +
-    valid_result: Result = item_type.flattened_type_list;
+    valid_result: Result = item_type.flattened_type_list();
 
 a|Flattened list of type names of `item_type`, i.e. `item_type.flattened_type_list_()`.
 
@@ -66,7 +66,7 @@ h|override func
 |*is_primitive* : xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *post_cond* +
-    valid_result: Result = item_type.is_primitive;
+    valid_result: Result = item_type.is_primitive();
 
 a|True if `item_type` is primitive.
 

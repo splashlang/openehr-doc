@@ -1,0 +1,11 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *enumeration NAME_PART*
+
+
+h|
+2+^h|*values*
+
+|===

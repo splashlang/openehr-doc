@@ -35,22 +35,28 @@ class ARCHETYPE_TERMINOLOGY [[/openehr-doc/latest/languages/aom2-gen.html#_class
         term_bindings :? Map<String, Map<String, Uri>>
         terminology_extracts :? Map<String, Map<String, ARCHETYPE_TERM>>
         specialisation_depth: Integer
-        node_codes: List<String>
+        id_codes: List<String>
         value_codes: List<String>
         value_set_codes: List<String>
-        has_language(a_lang: String): Boolean
-        has_terminology(a_terminology_id: String): Boolean
-        has_term_code(a_code: String): Boolean
         term_definition(a_lang: String, ...): ARCHETYPE_TERM
-        term_binding(a_terminology: String, ...): Uri
+        term_binding(a_terminology_id: String, ...): Uri
         terminologies_available: List<String>
         terminology_extract_term(a_terminology_id: String, ...): ARCHETYPE_TERM
-        has_terminology_extract(a_terminology_id: String): Boolean
         languages_available: List<String>
+        .. status ..
+        has_language(a_lang: String): Boolean
+        has_terminology(a_terminology_id: String): Boolean
+        has_term_definition(a_lang: String, ...): Boolean
+        has_term_code(a_code: String): Boolean
+        has_term_binding(a_terminology_id: String, ...): Boolean
+        has_terminology_extract(a_terminology_id: String): Boolean
+        has_terminology_extract_code(a_terminology_id: String, ...): Boolean
 }
 
 ARCHETYPE_TERMINOLOGY *--> "1 owner_archetype" ARCHETYPE
 
 ARCHETYPE_TERMINOLOGY *--> "0..* value_sets" VALUE_SET
+
+ARCHETYPE_TERMINOLOGY *--> "1 parent_archetype" ARCHETYPE
 
 ....

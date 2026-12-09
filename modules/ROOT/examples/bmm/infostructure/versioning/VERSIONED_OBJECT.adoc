@@ -19,7 +19,7 @@ meaning that it can be understood as the uid of the virtual version tree.
 
 h|prop +
   
-|*owner_id*: xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]
+|*owner_id*: xref:representation:identification-gen.adoc#_class_uid[UID]
 a|Reference to object to which this version container belongs, e.g. the id of the containing
 EHR or other relevant owning entity.
 
@@ -55,7 +55,7 @@ h|func
 a_version_uid: xref:representation:identification-gen.adoc#_class_object_version_id[OBJECT_VERSION_ID]): xref:infostructure:versioning-gen.adoc#_class_version[VERSION]<T> +
  +
   *pre_cond* +
-    version_valid: has_version_id(a_ver_id);
+    version_valid: has_version_id(a_version_uid);
 
 a|Return the version with `uid` = `a_version_uid`.
 
@@ -73,7 +73,7 @@ h|func
 a_version_uid: xref:representation:identification-gen.adoc#_class_object_version_id[OBJECT_VERSION_ID]): xref:representation:builtin_types-gen.adoc#_class_boolean[Boolean] +
  +
   *pre_cond* +
-    version_valid: has_version_id(a_ver_id);
+    version_valid: has_version_id(a_version_uid);
 
 a|True if version with `a_version_uid` is an `ORIGINAL_VERSION`.
 
@@ -93,7 +93,7 @@ h|func
 |*trunk_lifecycle_state* : xref:representation:data_types-gen.adoc#_class_dv_coded_text[DV_CODED_TEXT] +
  +
   *post_cond* +
-    validity: Result = latest_trunk_version.lifecycle_state;
+    validity: Result = latest_trunk_version().lifecycle_state;
 
 a|Return the lifecycle state from the latest trunk version. Useful for determining if the
 version container is logically deleted.
@@ -102,19 +102,19 @@ h|*Invariants*
 2+a|
 
 h|
-2+a|version_count_valid: version_count >= 0;
+2+a|version_count_valid: version_count() >= 0;
 
 h|
-2+a|all_version_ids_valid: all_version_ids.count = version_count;
+2+a|all_version_ids_valid: all_version_ids().count() = version_count();
 
 h|
-2+a|all_versions_valid: all_versions.count = version_count;
+2+a|all_versions_valid: all_versions().count() = version_count();
 
 h|
-2+a|latest_version_valid: version_count > 0 ⇒ ∃ latest_version;
+2+a|latest_version_valid: version_count() > 0 ⇒ ∃ latest_version();
 
 h|
-2+a|uid_validity: extension.is_empty();
+2+a|uid_validity: uid.extension().is_empty();
 
 
 |===

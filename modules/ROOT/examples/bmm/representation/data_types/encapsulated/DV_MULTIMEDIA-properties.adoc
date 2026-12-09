@@ -22,12 +22,12 @@ h|0..1
 a|The actual data found at `uri`, if supplied inline.
 
 h|1
-|*media_type*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «iana.media-types»
+|*media_type*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «iana.media_types»
 a|Data media type coded from openEHR code set media types (interface for the IANA MIME types
 code set).
 
 h|0..1
-|*compression_algorithm*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «iana.compression-algorithms»
+|*compression_algorithm*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «openehr.compression_algorithms»
 a|Compression type, a coded value from the openEHR Integrity check code set. Void means no
 compression.
 
@@ -36,7 +36,7 @@ h|0..1
 a|Binary cryptographic integrity checksum.
 
 h|0..1
-|*integrity_check_algorithm*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «iana.integrity-check-algorithms»
+|*integrity_check_algorithm*: xref:representation:data_types-gen.adoc#_class_code_phrase[CODE_PHRASE] «openehr.integrity_check_algorithms»
 a|Type of integrity check, a coded value from the openEHR `Integrity check` code set.
 
 h|0..1

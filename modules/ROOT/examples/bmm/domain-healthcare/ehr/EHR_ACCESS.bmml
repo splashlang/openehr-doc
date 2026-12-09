@@ -1,0 +1,69 @@
+import org.openehr:representation ;
+import org.openehr:foundation ;
+
+| 
+| EHR-wide access control object. All access decisions to data in the EHR must be made in
+| accordance with the policies and rules in this object.
+| 
+| NOTE: It is strongly recommended that the inherited attribute `uid` be populated in
+| `EHR_ACCESS` objects, using the UID copied from the `object_id()` of the `uid` field
+| of the enclosing `VERSION` object. + For example, the `ORIGINAL_VERSION.uid`
+| `87284370-2D4B-4e3d-A3F3-F303D2F4F34B::uk.nhs.ehr1::2` would be copied to the `uid`
+| field of the `EHR_ACCESS` object.
+| 
+
+class EHR_ACCESS
+    is_a LOCATABLE
+
+feature_group ("access")
+
+    | 
+    | Access control settings for the EHR. Instance is a subtype of the type
+    | `ACCESS_CONTROL_SETTINGS`, allowing for the use of different access control schemes.
+    | 
+    prop settings :? ACCESS_CONTROL_SETTINGS;
+
+    | 
+    | The name of the access control scheme in use; corresponds to the concrete instance of the
+    | settings attribute.
+    | 
+    func scheme: String
+        ;
+
+feature_group ("infrastructure")
+
+    | 
+    | Parent of this node in a compositional hierarchy.
+    | 
+    prop parent : LOCATABLE;
+
+    | 
+    | The item at a path (relative to this item); only valid for unique paths, i.e. paths that
+    | resolve to a single item.
+    | 
+    func item_at_path(a_path: String): Any
+        ;
+
+    | 
+    | List of items corresponding to a non-unique path.
+    | 
+    func items_at_path(a_path: String): List<Any>
+        ;
+
+    | 
+    | True if the path exists in the data with respect to the current item.
+    | 
+    func path_exists(a_path: String): Boolean
+        ;
+
+    | 
+    | The path to an item relative to the root of this archetyped structure.
+    | 
+    func path_of_item(a_loc: PATHABLE): String
+        ;
+
+invariant
+    scheme_valid: ¬ scheme().is_empty();
+    is_archetype_root: is_archetype_root();
+
+end

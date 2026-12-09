@@ -13,7 +13,7 @@ h|0..1
 a|The detailed description of the relationship.
 
 h|1
-|*target*: xref:representation:identification-gen.adoc#_class_party_ref[PARTY_REF]
+|*target*: xref:foundation:demographic-gen.adoc#_class_party_ref[PARTY_REF]
 a|Target of relationship.
 
 h|0..1
@@ -21,7 +21,14 @@ h|0..1
 a|Valid time interval for this relationship.
 
 h|1
-|*source*: xref:representation:identification-gen.adoc#_class_party_ref[PARTY_REF]
+|*source*: xref:foundation:demographic-gen.adoc#_class_party_ref[PARTY_REF]
 a|Source of relationship.
+
+h|
+2+^h|*infrastructure*
+
+h|1
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
 
 |===

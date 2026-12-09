@@ -8,6 +8,10 @@
 h|
 2+^h|*access*
 
+h|0..1
+|*parent*: xref:languages:aom2-gen.adoc#_class_c_attribute[C_ATTRIBUTE]
+a|
+
 h|1
 |*rm_type_name*: xref:representation:builtin_types-gen.adoc#_class_string[String]
 a|Reference model type that this node corresponds to.

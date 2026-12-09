@@ -30,12 +30,12 @@ feature_group ("access")
     | Default value set in a template, and present in an operational template. Generally limited
     | to leaf and near-leaf nodes.
     | 
-    prop default_value :? T;
+    prop default_value :? T:Ordered;
 
     | 
     | Value to be assumed if none sent in data.
     | 
-    prop assumed_value :? T;
+    prop assumed_value :? T:Ordered;
 
     | 
     | True if any value (i.e. instance) of the reference model type would be allowed. Redefined
@@ -43,7 +43,7 @@ feature_group ("access")
     | 
     func any_allowed: Boolean
         post_cond
-            result_valid: Result = constraint.is_empty;
+            result_valid: Result = constraint.is_empty();
         ;
 
 feature_group ("comparison")
@@ -52,14 +52,14 @@ feature_group ("comparison")
     | True if `other.any_allowed` or else for every constraint in the `constraint` list
     | there is a constraint in `other.constraint` that contains it.
     | 
-    func c_value_conforms_to(other: C_ORDERED<T>): Boolean
+    func c_value_conforms_to(other: C_ORDERED<T:Ordered>): Boolean
         ;
 
     | 
     | True if the items in `constraint` are equal in number and identical pair-wise with those
     | in `other.constraint`.
     | 
-    func c_value_congruent_to(other: C_ORDERED<T>): Boolean
+    func c_value_congruent_to(other: C_ORDERED<T:Ordered>): Boolean
         ;
 
 

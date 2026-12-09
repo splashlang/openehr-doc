@@ -22,11 +22,17 @@ OBSERVATION -[#gray]up-|> CARE_ENTRY
 
 
 class ISM_TRANSITION [[/openehr-doc/latest/foundation/subject_record-gen.html#_class_ism_transition]] {
-        .. access ..
+        .. attributes ..
         current_state : DV_CODED_TEXT
         transition :? DV_CODED_TEXT
         careflow_step :? DV_CODED_TEXT
         reason :? List<DV_TEXT>
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 ISM_TRANSITION -[#gray]up-|> PATHABLE
@@ -37,6 +43,12 @@ class ACTIVITY [[/openehr-doc/latest/foundation/subject_record-gen.html#_class_a
         description : ITEM_STRUCTURE
         timing :? DV_PARSABLE
         action_archetype_id : String
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 ACTIVITY -[#gray]up-|> LOCATABLE
@@ -60,6 +72,12 @@ class INSTRUCTION_DETAILS [[/openehr-doc/latest/foundation/subject_record-gen.ht
         instruction_id : LOCATABLE_REF
         activity_id : String
         wf_details :? ITEM_STRUCTURE
+        .. infrastructure ..
+        parent : LOCATABLE
+        item_at_path(a_path: String): Any
+        items_at_path(a_path: String): List<Any>
+        path_exists(a_path: String): Boolean
+        path_of_item(a_loc: PATHABLE): String
 }
 
 INSTRUCTION_DETAILS -[#gray]up-|> PATHABLE
@@ -88,29 +106,30 @@ enum INSTRUCTION_EXECUTION_TRANSITION [[/openehr-doc/latest/foundation/subject_r
 }
 
 class EVALUATION [[/openehr-doc/latest/foundation/subject_record-gen.html#_class_evaluation]] {
-        .. access ..
+        .. attributes ..
         data : ITEM_STRUCTURE
+        time_asserted : DV_DATE_TIME
 }
 
 EVALUATION -[#gray]up-|> CARE_ENTRY
 
 
 abstract class CARE_ENTRY [[/openehr-doc/latest/foundation/subject_record-gen.html#_class_care_entry]] {
-        .. access ..
+        .. attributes ..
         protocol :? ITEM_STRUCTURE
-        guideline_id :? OBJECT_REF
+        guideline_id :? DV_URI
 }
 
 CARE_ENTRY -[#gray]up-|> ENTRY
 
 
 abstract class ENTRY [[/openehr-doc/latest/foundation/subject_record-gen.html#_class_entry]] {
-        .. access ..
+        .. attributes ..
         subject : PARTY_PROXY
         provider :? PARTY_PROXY
         language : CODE_PHRASE «iso.iso_639-1»
         encoding : CODE_PHRASE «iana.character-sets»
-        workflow_id :? OBJECT_REF
+        workflow_id :? HIER_OBJECT_ID
         subject_is_self: Boolean
 }
 
@@ -120,7 +139,7 @@ ENTRY -[#gray]up-|> CONTENT_ITEM
 ENTRY *--> "0..* other_participations" PARTICIPATION
 
 class INSTRUCTION [[/openehr-doc/latest/foundation/subject_record-gen.html#_class_instruction]] {
-        .. access ..
+        .. attributes ..
         narrative : DV_TEXT
         expiry_time :? DV_DATE_TIME
         wf_definition :? DV_PARSABLE
@@ -132,7 +151,7 @@ INSTRUCTION -[#gray]up-|> CARE_ENTRY
 INSTRUCTION *--> "0..* activities" ACTIVITY
 
 class ACTION [[/openehr-doc/latest/foundation/subject_record-gen.html#_class_action]] {
-        .. access ..
+        .. attributes ..
         time : DV_DATE_TIME
         description : ITEM_STRUCTURE
 }
@@ -145,7 +164,7 @@ ACTION *--> "1 ism_transition" ISM_TRANSITION
 ACTION *--> "0..1 instruction_details" INSTRUCTION_DETAILS
 
 class ADMIN_ENTRY [[/openehr-doc/latest/foundation/subject_record-gen.html#_class_admin_entry]] {
-        .. access ..
+        .. attributes ..
         data : ITEM_STRUCTURE
 }
 

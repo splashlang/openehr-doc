@@ -8,44 +8,4 @@
 h|
 2+^h|*values*
 
-h|
-|*actual* = actual
-a|
-
-h|
-|*minimum* = minimum
-a|
-
-h|
-|*maximum* = maximum
-a|
-
-h|
-|*mean* = mean
-a|
-
-h|
-|*mode* = mode
-a|
-
-h|
-|*median* = median
-a|
-
-h|
-|*increase* = increase
-a|
-
-h|
-|*decrease* = decrease
-a|
-
-h|
-|*change* = change
-a|
-
-h|
-|*total* = total
-a|
-
 |===

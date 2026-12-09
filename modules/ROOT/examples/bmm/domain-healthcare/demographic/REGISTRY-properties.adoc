@@ -1,0 +1,22 @@
+
+[%autowidth.stretch]
+|===
+
+3+^h|  *class REGISTRY*
+
+
+h|
+2+^h|*access*
+
+h|1
+|*parties*: xref:representation:builtin_types-gen.adoc#_class_list[List]<xref:representation:identification-gen.adoc#_class_object_ref[OBJECT_REF]<xref:foundation:demographic-gen.adoc#_class_party[PARTY]>>
+a|The content extracted and serialised from the source repository for this Extract.
+
+h|
+2+^h|*infrastructure*
+
+h|1
+|*parent*: xref:representation:data_marking-gen.adoc#_class_locatable[LOCATABLE]
+a|Parent of this node in a compositional hierarchy.
+
+|===
