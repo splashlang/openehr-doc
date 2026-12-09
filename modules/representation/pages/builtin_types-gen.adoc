@@ -1,7 +1,7 @@
 
 include::ROOT:partial$includes.adoc[]
 
-= Builtin_types Specification
+= Builtin_types
 
 :sectnums:
 

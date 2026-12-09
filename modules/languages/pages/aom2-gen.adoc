@@ -1,7 +1,7 @@
 
 include::ROOT:partial$includes.adoc[]
 
-= Aom2 Specification
+= Aom2
 
 :sectnums:
 

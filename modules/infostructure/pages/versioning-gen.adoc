@@ -1,7 +1,7 @@
 
 include::ROOT:partial$includes.adoc[]
 
-= Versioning Specification
+= Versioning
 
 :sectnums:
 

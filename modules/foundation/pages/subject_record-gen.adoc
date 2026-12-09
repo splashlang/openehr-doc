@@ -1,7 +1,7 @@
 
 include::ROOT:partial$includes.adoc[]
 
-= Subject_record Specification
+= Subject_record
 
 :sectnums:
 

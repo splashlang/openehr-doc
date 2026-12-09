@@ -1,7 +1,7 @@
 
 include::ROOT:partial$includes.adoc[]
 
-= Definitions Specification
+= Definitions
 
 :sectnums:
 

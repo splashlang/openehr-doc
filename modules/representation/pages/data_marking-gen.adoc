@@ -1,7 +1,7 @@
 
 include::ROOT:partial$includes.adoc[]
 
-= Data_marking Specification
+= Data_marking
 
 :sectnums:
 
